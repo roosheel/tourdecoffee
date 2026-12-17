@@ -1,6 +1,5 @@
 import { lazy, Suspense } from "react";
-import Hero from "../components/Hero";
-import PhotoBand from "../components/PhotoBand";
+import Opening from "../components/Opening";
 import Marquee from "../components/Marquee";
 import About from "../components/About";
 import Schedule from "../components/Schedule";
@@ -21,8 +20,7 @@ export default function HomePage() {
 
   return (
     <main>
-      <Hero />
-      <PhotoBand />
+      <Opening />
       <Marquee text={TICKER_TOP} duration={45} />
       <About />
       <Schedule />

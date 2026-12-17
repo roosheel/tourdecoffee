@@ -21,7 +21,7 @@ A GitHub Actions job runs `npm run sync` every day. When Strava has a new run,
 the job commits the data and redeploys. The build then redraws everything
 that depends on the runs:
 
-- **The emblem** in the hero: every route, drawn in the order it was run.
+- **The emblem** at the top of the home page: every route, drawn in the order it was run.
 - **A page per run** at `run/<id>/`, with its own link preview.
 - **The calendar** at `calendar/`, with every completed run on its day.
 - **A receipt image per run** (1080 x 1920) for Instagram stories.
@@ -33,12 +33,23 @@ None of these files are committed. They are made from `src/data.js` and
 The sync job needs three repository secrets: `STRAVA_CLIENT_ID`,
 `STRAVA_CLIENT_SECRET` and `STRAVA_REFRESH_TOKEN`.
 
+## The opening
+
+The home page starts with the crew photo. Scrolling closes an iris on the
+photo, onto the meeting point, and then draws every route out of that point.
+Scrolling back reverses it. The code is `src/components/Opening.jsx`; the
+timing is `src/lib/opening.js`.
+
+The effect needs a screen at least 34rem tall and a visitor who has not asked
+for reduced motion. Otherwise the photo, the name and the finished emblem
+follow one another with nothing pinned.
+
 ## Where things live
 
 | To change | Edit |
 | --- | --- |
 | Schedule, links, meeting point, ticker text | `src/content/club.js` |
-| Photos under the hero | `src/content/site.js` |
+| Crew photos at the top of the home page | `src/content/site.js` |
 | Colors, fonts, spacing | `src/styles/tokens.css` |
 | Shop notes, ratings, neighborhoods | `src/annotations.json`, then `npm run sync` |
 | Run data | Do not edit `src/data.js`. The sync rewrites it. |

@@ -67,27 +67,13 @@ function CalendarDay({ day, weekday, view, today }) {
 }
 
 /** The month's completed runs as a list: on a phone the grid shows only dots. */
-function MonthRuns({ view, onShowMonth }) {
+function MonthRuns({ view }) {
   const found = runsInMonth(logged, view);
   const title = monthTitle(view);
   const miles = found.reduce((sum, { run }) => sum + run.distance, 0);
 
   if (found.length === 0) {
-    // After the last synced run, say where the log ends instead of showing nothing.
-    const pastTheLog = lastRunMonth && compareMonths(view, lastRunMonth) > 0;
-    return (
-      <p className="month-runs__empty">
-        No runs are logged in {title}.{" "}
-        {pastTheLog && (
-          <>
-            The log ends on {lastRun.date}.{" "}
-            <button type="button" className="link" onClick={() => onShowMonth(lastRunMonth)}>
-              Go to {monthTitle(lastRunMonth)}
-            </button>
-          </>
-        )}
-      </p>
-    );
+    return <p className="month-runs__empty">No runs are logged in {title}.</p>;
   }
 
   return (
@@ -122,6 +108,10 @@ export default function Calendar() {
   const first = firstRunMonth ?? thisMonth;
   const last = shiftMonth(thisMonth, MONTHS_AHEAD);
   const title = monthTitle(view);
+  // A month that has started but is after the last synced run would look
+  // empty for no reason, so the calendar says where the log ends.
+  const pastTheLog =
+    lastRunMonth && compareMonths(view, lastRunMonth) > 0 && compareMonths(view, thisMonth) <= 0;
 
   return (
     <div className="calendar">
@@ -148,6 +138,16 @@ export default function Calendar() {
           <ChevronRight size={16} aria-hidden="true" />
         </button>
       </div>
+
+      {pastTheLog && (
+        <p className="calendar__status">
+          Completed runs are logged up to {lastRun.date}. Newer runs show here after the next
+          Strava sync.{" "}
+          <button type="button" className="link" onClick={() => setView(lastRunMonth)}>
+            Go to {monthTitle(lastRunMonth)}
+          </button>
+        </p>
+      )}
 
       <table className="calendar__grid">
         <caption className="visually-hidden">Runs in {title}</caption>
@@ -191,7 +191,7 @@ export default function Calendar() {
         )}
       </div>
 
-      <MonthRuns view={view} onShowMonth={setView} />
+      <MonthRuns view={view} />
 
       <p className="calendar__note">
         Theme runs happen on select Sundays and the time varies, so they are not on the calendar

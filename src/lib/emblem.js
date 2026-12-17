@@ -1,6 +1,6 @@
 // The emblem: every run the club has logged, drawn in one frame around the
 // meeting point. This module builds the drawing's data; it does not draw.
-// The hero canvas, the poster and the preview images all read its output.
+// The canvas in the opening, the poster and the preview images all read its output.
 
 import { boundsOf, createProjection, simplify } from "./geo.js";
 import { groupRunsByShop } from "./shops.js";

@@ -134,6 +134,16 @@
   font-size: var(--text-small);
 }
 
+/* Says where the log ends, above a month that has no synced runs yet. */
+.calendar__status {
+  margin-bottom: var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border: var(--hairline);
+  color: var(--ink-soft);
+  font-size: var(--text-small);
+  text-align: center;
+}
+
 /* The month's runs as a ledger under the grid. */
 .month-runs {
   margin-top: var(--space-7);

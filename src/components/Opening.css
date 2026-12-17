@@ -1,0 +1,271 @@
+/* The opening: the crew photo first, then the emblem that scroll draws out
+   of it. Three layouts, set by Opening.jsx as a modifier class:
+
+   --split    wide screens. Photo on the left edge, name and pitch on the right.
+   --stacked  phones and tablets. Photo across the top, name and tally under it.
+   --static   reduced motion or a very short screen. Nothing is pinned; the
+              photo, the name and the finished emblem follow one another.
+
+   In --split and --stacked the stage is pinned for one scroll distance.
+   The photo and the emblem share one cell, the plate, so the photo can
+   close onto the emblem's meeting point. */
+
+.opening {
+  /* Scroll distance that drives the iris and the drawing. */
+  --opening-scrub: 170svh;
+  /* Height of the row under the plate that holds the name and the tally. */
+  --opening-copy: 7.5rem;
+  background: var(--paper);
+}
+
+.opening__stage {
+  display: grid;
+  padding-top: var(--header-height);
+  background: var(--paper);
+}
+
+/* Pinning ----------------------------------------------------------------- */
+
+.opening--split .opening__track,
+.opening--stacked .opening__track {
+  height: calc(100svh + var(--opening-scrub));
+}
+
+.opening--split .opening__stage,
+.opening--stacked .opening__stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+}
+
+/* The plate --------------------------------------------------------------- */
+
+/* The photo's frame. It never gets narrower than 4:5 or wider than 2:1,
+   the range in which the photo's crop keeps the whole crew in view. */
+.opening__still {
+  position: relative;
+  z-index: 1; /* above the emblem it covers */
+  grid-area: plate;
+  width: min(100%, 2 * var(--plate-h));
+  height: var(--plate-h);
+  overflow: hidden;
+}
+
+.opening__photo,
+.opening__zoom {
+  position: absolute;
+  inset: 0;
+}
+
+/* The ink line on the rim of the iris. Closed, it is the same size as the
+   ring on the emblem's meeting point, which takes over from it. */
+.opening__iris-edge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.opening__emblem {
+  display: flex;
+  justify-content: center;
+  grid-area: plate;
+}
+
+/* In a pinned plate the emblem is as tall as the plate allows. */
+.opening--split .opening__emblem .emblem,
+.opening--stacked .opening__emblem .emblem {
+  width: auto;
+  height: 100%;
+}
+
+/* Copy -------------------------------------------------------------------- */
+
+.opening__title {
+  min-width: 0;
+}
+
+.opening__title img {
+  height: auto;
+}
+
+/* The cue and the tally take turns in one cell. */
+.opening__slot {
+  display: grid;
+  align-items: center;
+  min-width: 0;
+}
+
+.opening__cue,
+.opening__tally {
+  grid-area: 1 / 1;
+  min-width: 0;
+  transition:
+    opacity var(--duration) var(--ease),
+    visibility var(--duration);
+}
+
+.opening__cue[aria-hidden="true"],
+.opening__tally[aria-hidden="true"] {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.opening__cue {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.pitch {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 34rem;
+}
+
+.pitch__lede {
+  font-size: var(--text-lede);
+  line-height: 1.5;
+}
+
+.pitch__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+/* Stacked and static: photo on top, name beside the tally ------------------ */
+
+.opening--stacked .opening__stage {
+  --plate-h: min(125vw, 100svh - var(--header-height) - var(--opening-copy));
+  grid-template-areas:
+    "plate"
+    "copy";
+  grid-template-rows: var(--plate-h) var(--opening-copy);
+  align-content: start;
+  justify-items: center;
+}
+
+.opening--stacked .opening__emblem {
+  height: var(--plate-h);
+  padding-block: var(--space-3);
+}
+
+.opening--static .opening__stage {
+  --plate-h: min(90vw, 85svh);
+  grid-template-areas:
+    "plate"
+    "copy"
+    "emblem";
+  justify-items: center;
+  row-gap: var(--space-5);
+}
+
+.opening--static .opening__emblem {
+  grid-area: emblem;
+  width: min(18rem, 70vw);
+}
+
+.opening--stacked .opening__copy,
+.opening--static .opening__copy {
+  display: grid;
+  grid-area: copy;
+  grid-template-columns: auto minmax(0, 14rem);
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  width: 100%;
+  padding-inline: var(--gutter);
+}
+
+.opening--stacked .opening__title img,
+.opening--static .opening__title img {
+  width: clamp(5.5rem, 30vw, 7.5rem);
+}
+
+/* A receipt beside the name: small rows, no note. */
+.opening--stacked .tally,
+.opening--static .tally {
+  padding-top: var(--space-2);
+  font-size: var(--text-small);
+}
+
+.opening--stacked .opening__cue .next-run {
+  flex-direction: column;
+  gap: 0;
+  font-size: var(--text-small);
+  line-height: 1.45;
+}
+
+.opening__after {
+  display: grid;
+  justify-items: center;
+  padding-block: var(--space-7) var(--section-y);
+  text-align: center;
+}
+
+.opening__after .pitch {
+  justify-items: center;
+}
+
+.opening__after .next-run,
+.opening__after .pitch__actions {
+  justify-content: center;
+}
+
+@media (max-width: 30rem) {
+  .opening__after .pitch__actions {
+    flex-direction: column;
+    justify-self: stretch;
+  }
+}
+
+/* Split: photo down the left edge, copy on the right ----------------------- */
+
+.opening--split .opening__stage {
+  --plate-h: min(62.5vw, 100svh - var(--header-height));
+  grid-template-areas: "plate copy";
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  align-items: center;
+}
+
+.opening--split .opening__emblem {
+  height: var(--plate-h);
+  padding-block: var(--space-5);
+}
+
+.opening--split .opening__copy {
+  display: grid;
+  grid-area: copy;
+  gap: var(--space-5);
+  justify-items: start;
+  padding-inline: var(--space-7) var(--gutter);
+}
+
+/* Both buttons stay on one line in the narrowest split column. */
+.opening--split .pitch__actions .btn {
+  padding-inline: 1.5rem;
+}
+
+/* The name gives way before the pitch does on a short screen. */
+.opening--split .opening__title img {
+  width: min(22rem, 100%, 38svh);
+}
+
+.opening--split .opening__slot {
+  align-items: start;
+  width: min(24rem, 100%);
+  margin-top: var(--space-3);
+}
+
+/* The line that explains the drawing needs a taller screen. */
+@media (max-height: 50rem) {
+  .opening--split .tally__note {
+    display: none;
+  }
+}

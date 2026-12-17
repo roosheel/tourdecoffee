@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { describeNextRun, nextUsualRun } from "../lib/schedule";
 import { SCHEDULE, TIME_ZONE } from "../content/site";
+import "./NextRun.css";
 
 /**
  * One line that says when the club next meets on its fixed weekly slots.

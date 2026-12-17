@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Writes src/generated/emblem.json: every route, simplified and laid out
-// in one frame, ready for the hero canvas. Runs before `vite` (see the
+// in one frame, ready for the canvas in the opening. Runs before `vite` (see the
 // predev and build scripts in package.json). The file is derived data
 // and is not committed.
 

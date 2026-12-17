@@ -46,7 +46,7 @@ export default function Journal() {
   const sectionRef = useRef(null);
   const routeOf = useRoutes();
 
-  // A visitor who followed a link to one run lands on the journal, not the hero.
+  // A visitor who followed a link to one run lands on the journal, not at the top of the page.
   useEffect(() => {
     if (runFromAddress() !== null) sectionRef.current?.scrollIntoView();
   }, []);

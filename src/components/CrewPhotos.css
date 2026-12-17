@@ -1,17 +1,10 @@
-.photo-band {
-  padding-bottom: var(--section-y);
-}
-
-.photo-band__frame {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  max-height: 80svh;
-  width: 100%;
-  overflow: hidden;
+.crew-photos {
+  position: absolute;
+  inset: 0;
   background: var(--panel);
 }
 
-.photo-band__photo {
+.crew-photos__photo {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -21,11 +14,11 @@
   transition: opacity var(--duration-slow) ease;
 }
 
-.photo-band__photo--current {
+.crew-photos__photo--current {
   opacity: 1;
 }
 
-.photo-band__indicators {
+.crew-photos__indicators {
   position: absolute;
   bottom: var(--space-4);
   left: 50%;
@@ -34,12 +27,12 @@
   translate: -50% 0;
 }
 
-.photo-band__indicator {
+.crew-photos__indicator {
   width: 1.75rem;
   padding-block: var(--space-2);
 }
 
-.photo-band__indicator::before {
+.crew-photos__indicator::before {
   content: "";
   display: block;
   height: 1px;
@@ -48,6 +41,6 @@
   transition: opacity var(--duration-fast) ease-out;
 }
 
-.photo-band__indicator[aria-pressed="true"]::before {
+.crew-photos__indicator[aria-pressed="true"]::before {
   opacity: 1;
 }
