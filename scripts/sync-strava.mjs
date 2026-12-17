@@ -14,8 +14,10 @@
  *   npm run sync              # uses summary polylines (fast, one API call)
  *   npm run sync -- --detailed # fetches full polylines per activity (slower, prettier routes)
  *
- * Credentials come from a .env file at the project root. The refresh token must
- * carry the `activity:read_all` scope — plain `read` cannot list activities.
+ * Credentials come from a .env file at the project root, or from real
+ * environment variables (that is how the scheduled GitHub Actions job passes
+ * them; see .github/workflows/sync-strava.yml). The refresh token must carry
+ * the `activity:read_all` scope — plain `read` cannot list activities.
  * Coffee-shop metadata (name, hood, stars, note) lives in src/annotations.json
  * and is merged in automatically — edit that file, not data.js.
  */
@@ -34,19 +36,21 @@ const ENV_PATH = join(ROOT, ".env");
 
 const DETAILED = process.argv.includes("--detailed");
 
+// Strava has announced a move to https://api-v3.strava.com (available from
+// January 4, 2027). When the old address is retired, change it here.
+const STRAVA_API = "https://www.strava.com/api/v3";
+const STRAVA_TOKEN_URL = "https://www.strava.com/oauth/token";
+
 // ---------------------------------------------------------------------------
 // Helpers
 // ---------------------------------------------------------------------------
 
-/** Tiny .env loader — no dependencies needed. */
+/**
+ * Tiny .env loader — no dependencies needed. The file is optional: a variable
+ * that is already set in the environment (as in CI) is left alone.
+ */
 function loadEnv() {
-  if (!existsSync(ENV_PATH)) {
-    console.error(
-      "Missing .env file. Copy .env.example and fill in your Strava credentials:\n" +
-        "  cp .env.example .env"
-    );
-    process.exit(1);
-  }
+  if (!existsSync(ENV_PATH)) return;
   for (const line of readFileSync(ENV_PATH, "utf-8").split("\n")) {
     const trimmed = line.trim();
     if (!trimmed || trimmed.startsWith("#")) continue;
@@ -54,7 +58,7 @@ function loadEnv() {
     if (eq === -1) continue;
     const key = trimmed.slice(0, eq).trim();
     const val = trimmed.slice(eq + 1).trim().replace(/^["']|["']$/g, "");
-    process.env[key] = val;
+    if (!process.env[key]) process.env[key] = val;
   }
 }
 
@@ -137,12 +141,14 @@ async function refreshAccessToken() {
     process.env;
   if (!STRAVA_CLIENT_ID || !STRAVA_CLIENT_SECRET || !STRAVA_REFRESH_TOKEN) {
     console.error(
-      "Missing one or more env vars: STRAVA_CLIENT_ID, STRAVA_CLIENT_SECRET, STRAVA_REFRESH_TOKEN"
+      "Missing one or more of STRAVA_CLIENT_ID, STRAVA_CLIENT_SECRET, STRAVA_REFRESH_TOKEN.\n" +
+        "  Locally: cp .env.example .env and fill in the values.\n" +
+        "  In GitHub Actions: add them as repository secrets."
     );
     process.exit(1);
   }
 
-  const data = curlJson("https://www.strava.com/oauth/token", {
+  const data = curlJson(STRAVA_TOKEN_URL, {
     method: "POST",
     body: {
       client_id: STRAVA_CLIENT_ID,
@@ -158,12 +164,22 @@ async function refreshAccessToken() {
 
   // Strava may rotate the refresh token — persist it back to .env
   if (data.refresh_token && data.refresh_token !== STRAVA_REFRESH_TOKEN) {
-    const envContent = readFileSync(ENV_PATH, "utf-8").replace(
-      /STRAVA_REFRESH_TOKEN=.*/,
-      `STRAVA_REFRESH_TOKEN=${data.refresh_token}`
-    );
-    writeFileSync(ENV_PATH, envContent);
-    console.log("  ↳ Strava rotated your refresh token — .env updated.");
+    if (existsSync(ENV_PATH)) {
+      const envContent = readFileSync(ENV_PATH, "utf-8").replace(
+        /STRAVA_REFRESH_TOKEN=.*/,
+        `STRAVA_REFRESH_TOKEN=${data.refresh_token}`
+      );
+      writeFileSync(ENV_PATH, envContent);
+      console.log("  ↳ Strava rotated your refresh token — .env updated.");
+    } else {
+      // No .env means CI, which has nowhere to keep the new token and must
+      // never print it. This sync still works; the next one may not.
+      console.warn(
+        "::warning title=Strava refresh token rotated::Strava issued a new refresh token " +
+          "that this job cannot store. If the next sync fails to authenticate, re-authorize " +
+          "(steps in .env.example) and update the STRAVA_REFRESH_TOKEN secret."
+      );
+    }
   }
 
   return data.access_token;
@@ -171,7 +187,7 @@ async function refreshAccessToken() {
 
 /** Fetch the activities list (runs with polylines). */
 function fetchActivities(token, page = 1, perPage = 50) {
-  const url = `https://www.strava.com/api/v3/athlete/activities?page=${page}&per_page=${perPage}`;
+  const url = `${STRAVA_API}/athlete/activities?page=${page}&per_page=${perPage}`;
   return curlJson(url, {
     headers: { Authorization: `Bearer ${token}` },
   });
@@ -180,10 +196,9 @@ function fetchActivities(token, page = 1, perPage = 50) {
 /** Fetch a single activity's detailed polyline. */
 function fetchDetailedPolyline(token, activityId) {
   try {
-    const data = curlJson(
-      `https://www.strava.com/api/v3/activities/${activityId}`,
-      { headers: { Authorization: `Bearer ${token}` } }
-    );
+    const data = curlJson(`${STRAVA_API}/activities/${activityId}`, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
     return data.map?.polyline || null;
   } catch {
     return null; // fall back to summary
@@ -322,8 +337,8 @@ async function main() {
   writeFileSync(ROUTES_PATH, JSON.stringify(routesMap));
   console.log(`Wrote ${Object.keys(routesMap).length} route geometries to src/routes.json`);
 
-  const dataJs = `// Auto-synced from Strava — last updated ${new Date().toISOString()}
-// Manual annotations: edit src/annotations.json and re-run \`npm run sync\`
+  const stamp = `// Auto-synced from Strava — last updated ${new Date().toISOString()}\n`;
+  const body = `// Manual annotations: edit src/annotations.json and re-run \`npm run sync\`
 // Route geometry lives in src/routes.json (loaded lazily by the map).
 
 // Starting point: Apple Store, 5th Ave
@@ -359,8 +374,15 @@ export const MARQUEE_BOTTOM = "COFFEE SHOPS OF NYC \\u00b7 EVERY RUN A NEW SPOT 
 export const MAP_RADIUS = 50;
 `;
 
-  writeFileSync(DATA_PATH, dataJs);
-  console.log(`Wrote ${runs.length} runs to src/data.js`);
+  // The stamp is the first line. When everything after it is unchanged, the
+  // file is left alone, so a sync that finds no new runs produces no diff.
+  const previous = existsSync(DATA_PATH) ? readFileSync(DATA_PATH, "utf-8") : "";
+  if (previous.slice(previous.indexOf("\n") + 1) === body) {
+    console.log(`No changes: src/data.js already holds these ${runs.length} runs.`);
+  } else {
+    writeFileSync(DATA_PATH, stamp + body);
+    console.log(`Wrote ${runs.length} runs to src/data.js`);
+  }
 
   // 8. Scaffold annotations for new runs
   let newCount = 0;
