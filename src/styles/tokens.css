@@ -1,0 +1,82 @@
+/* ==========================================================================
+   Design tokens
+   Palette, typefaces, sizes, spacing and timing all resolve to a value in
+   this file. Change the look here, not in the components. (The only color
+   literals elsewhere are black and white shadows and photo scrims.)
+   ========================================================================== */
+
+:root {
+  /* Color: black type on white paper. Orange is the single accent and is
+     reserved for marks (routes, ratings, the active run), not for body text. */
+  --paper: #ffffff;
+  --panel: #f6f6f6;
+  --ink: #000000;
+  --ink-soft: #3e4c4a;
+  --muted: #6f6f6f;
+  --rule: #dddddd;
+  --accent: #e8913a;
+  --accent-ink: #a85a0c; /* orange dark enough for small text on paper */
+
+  /* Dark surfaces: the mobile menu, the merch band, the hero scrim. */
+  --night: #222222;
+  --on-night: #fffefa;
+  --on-night-muted: #b5b5b5;
+  --on-night-rule: rgb(255 254 250 / 0.28);
+  --scrim: linear-gradient(rgb(0 0 0 / 0.42), rgb(0 0 0 / 0.5));
+
+  /* Type: typewriter body, Bodoni display, small tracked sans for controls. */
+  --font-body: "Courier Prime", "Courier New", Courier, monospace;
+  --font-display: "Bodoni Moda Variable", "Bodoni 72", Didot, Georgia, serif;
+  --font-label: "Montserrat Variable", "Helvetica Neue", Arial, sans-serif;
+
+  /* Bodoni Moda thins its hairlines as type gets larger. Pinning the optical
+     size keeps headlines readable instead of letting strokes vanish. */
+  --display-optical-size: 22;
+
+  --text-label: 0.6875rem; /* 11px */
+  --text-small: 0.8125rem; /* 13px */
+  --text-body: 0.9375rem;  /* 15px */
+  --text-lede: 1.125rem;   /* 18px */
+  --text-title: 1.375rem;  /* 22px */
+  --text-display: clamp(1.75rem, 1.35rem + 1.7vw, 2.625rem);
+  --text-figure: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);
+  --text-menu: clamp(2rem, 1.4rem + 3vw, 2.5rem);
+
+  --leading-tight: 1.15;
+  --leading-body: 1.65;
+  --track-label: 0.2em;
+  --track-display: 0.04em;
+  --measure: 58ch;
+
+  /* Space: a 4px base. Sections breathe; components stay tight. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --section-y: clamp(3.5rem, 2.5rem + 4.5vw, 6rem);
+  --gutter: clamp(1.25rem, 5.9vw, 5.3rem);
+  --container: 70rem;
+
+  /* Lines and layers */
+  --hairline: 1px solid var(--rule);
+  --header-height: 5.5rem;
+  --z-header: 100;
+  --z-menu: 200;
+  --z-map-overlay: 1000; /* above Leaflet's own panes */
+
+  /* Motion */
+  --ease: cubic-bezier(0.55, 0, 0.1, 1);
+  --duration-fast: 150ms;
+  --duration: 350ms;
+  --duration-slow: 1200ms;
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --header-height: 4rem;
+  }
+}

@@ -12,7 +12,9 @@
     "sync:instagram": "node scripts/sync-instagram.mjs"
   },
   "dependencies": {
-    "framer-motion": "^12.34.3",
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "@fontsource/courier-prime": "^5.3.1",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",

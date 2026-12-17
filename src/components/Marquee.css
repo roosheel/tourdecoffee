@@ -1,0 +1,23 @@
+.marquee {
+  overflow: hidden;
+  padding-block: var(--space-4);
+  border-block: var(--hairline);
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.marquee__track {
+  display: inline-flex;
+  white-space: pre;
+  animation: marquee var(--marquee-duration, 45s) linear infinite;
+}
+
+.marquee--reverse .marquee__track {
+  animation-direction: reverse;
+}
+
+@keyframes marquee {
+  to {
+    translate: -50% 0;
+  }
+}

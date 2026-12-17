@@ -1,53 +1,39 @@
-import { useState, useEffect, lazy, Suspense } from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import Schedule from './components/Schedule';
-import CoffeeLog from './components/CoffeeLog';
-import Marquee from './components/Marquee';
-import Stats from './components/Stats';
-import Instagram from './components/Instagram';
-import Merch from './components/Merch';
-import Footer from './components/Footer';
-import { MARQUEE_BOTTOM } from './data';
+import { lazy, Suspense } from "react";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Marquee from "./components/Marquee";
+import About from "./components/About";
+import Schedule from "./components/Schedule";
+import Stats from "./components/Stats";
+import CoffeeLog from "./components/CoffeeLog";
+import Instagram from "./components/Instagram";
+import Merch from "./components/Merch";
+import Footer from "./components/Footer";
+import { MARQUEE_BOTTOM, MARQUEE_TOP } from "./data";
+import "./App.css";
 
-// The Journal pulls in Leaflet + react-leaflet (the heaviest dependencies on the
-// page). Load it in its own chunk so the initial bundle stays lean.
-const Journal = lazy(() => import('./components/Journal'));
+// The journal pulls in Leaflet and react-leaflet, the heaviest dependencies
+// on the page. It loads in its own chunk so the first paint stays light.
+const Journal = lazy(() => import("./components/Journal"));
 
 export default function App() {
-  const [scrolled, setScrolled] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 50);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
-  const navigateTo = (id) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  };
-
   return (
     <>
-      <Navbar scrolled={scrolled} onNav={navigateTo} />
-      <Hero onNav={navigateTo} />
-      <About />
-      <Schedule />
-      <Suspense fallback={<div style={{ minHeight: 480 }} />}>
-        <Journal />
-      </Suspense>
-      <Stats />
-
-      <div className="marquee-wrap blue">
-        <Marquee speed={28} direction="right">
-          <span style={{ padding: "0 6px" }}>{MARQUEE_BOTTOM}</span>
-        </Marquee>
-      </div>
-
-      <CoffeeLog />
-      <Instagram />
-      <Merch />
+      <Navbar />
+      <main>
+        <Hero />
+        <Marquee text={MARQUEE_TOP} duration={45} />
+        <About />
+        <Schedule />
+        <Suspense fallback={<section id="journal" className="section journal-loading" aria-busy="true" />}>
+          <Journal />
+        </Suspense>
+        <Stats />
+        <Marquee text={MARQUEE_BOTTOM} duration={60} reverse />
+        <CoffeeLog />
+        <Instagram />
+        <Merch />
+      </main>
       <Footer />
     </>
   );
