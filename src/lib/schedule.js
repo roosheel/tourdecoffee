@@ -1,4 +1,5 @@
-// Works out the next fixed weekly run from the schedule in content/club.js.
+// Reads the weekly schedule in content/club.js: the next fixed run, the
+// slot for a weekday, and the pattern in words.
 
 const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
@@ -42,4 +43,27 @@ export function nextUsualRun(schedule, timeZone, now = new Date()) {
 export function describeNextRun({ slot, daysAway }) {
   const when = daysAway === 0 ? "today" : daysAway === 1 ? "tomorrow" : slot.day;
   return `${when} at ${slot.time}`;
+}
+
+const isFixed = (slot) => Number.isInteger(slot.weekday);
+
+/** The fixed slot on a weekday (0 is Sunday), or undefined. */
+export function slotOn(schedule, weekday) {
+  return schedule.find((slot) => slot.weekday === weekday);
+}
+
+/** Fixed slots grouped by start time: [{ time, days: ["Mon", "Wed"] }]. */
+export function weeklyPattern(schedule) {
+  const groups = new Map();
+  for (const slot of schedule.filter(isFixed)) {
+    groups.set(slot.time, [...(groups.get(slot.time) ?? []), slot.day.slice(0, 3)]);
+  }
+  return [...groups].map(([time, days]) => ({ time, days }));
+}
+
+/** "Mon and Wed at 6:30am, Fri at 7:30am" */
+export function describeWeek(schedule) {
+  return weeklyPattern(schedule)
+    .map(({ time, days }) => `${days.join(" and ")} at ${time}`)
+    .join(", ");
 }

@@ -1,4 +1,5 @@
-import { LINKS } from "../content/site";
+import { describeWeek } from "../lib/schedule";
+import { LINKS, MEETING_PLACE, SCHEDULE } from "../content/site";
 import "./Footer.css";
 
 export default function Footer() {
@@ -7,7 +8,9 @@ export default function Footer() {
       <div className="container">
         <p className="site-footer__name">Tour de Coffee</p>
         <p>New York City</p>
-        <p>Apple Store cube, 5th Ave. Mon and Wed at 6:30am, Fri at 7:30am.</p>
+        <p>
+          {MEETING_PLACE}. {describeWeek(SCHEDULE)}.
+        </p>
         <ul className="site-footer__links">
           <li>
             <a className="label" href={LINKS.instagram} target="_blank" rel="noopener noreferrer">

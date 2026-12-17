@@ -2,6 +2,7 @@
 
 import { readFileSync } from "node:fs";
 import { boundsOf, createProjection, fitInside, simplify } from "../../../src/lib/geo.js";
+import { weeklyPattern } from "../../../src/lib/schedule.js";
 import { COLOR, FONT } from "../tokens.mjs";
 
 export const esc = (value) =>
@@ -133,11 +134,7 @@ export function routeFigure(route, box, { lineWidth, markerRadius }) {
 
 /** "MON + WED 6:30AM" style lines, one per start time, from the schedule. */
 export function scheduleLines(schedule) {
-  const byTime = new Map();
-  for (const slot of schedule.filter((s) => Number.isInteger(s.weekday))) {
-    byTime.set(slot.time, [...(byTime.get(slot.time) ?? []), slot.day.slice(0, 3)]);
-  }
-  return [...byTime].map(([time, days]) => `${days.join(" + ")} ${time}`.toUpperCase());
+  return weeklyPattern(schedule).map(({ time, days }) => `${days.join(" + ")} ${time}`.toUpperCase());
 }
 
 export const svgDocument = (width, height, body) =>
