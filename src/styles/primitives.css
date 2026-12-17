@@ -139,6 +139,26 @@
   color: var(--night);
 }
 
+/* Square icon button: previous and next ------------------------------------- */
+
+.step-btn {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: var(--hairline);
+  transition: border-color var(--duration-fast) ease-out;
+}
+
+.step-btn:hover:not(:disabled) {
+  border-color: var(--ink);
+}
+
+.step-btn:disabled {
+  color: var(--rule);
+}
+
 /* Search field ------------------------------------------------------------ */
 
 .field {
