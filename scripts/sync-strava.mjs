@@ -339,7 +339,7 @@ export const coffeeLog = ${JSON.stringify(coffeeLog, null, 2)};
 export const schedule = [
   { day: "MON", full: "Monday", time: "6:30am", type: "regular" },
   { day: "WED", full: "Wednesday", time: "6:30am", type: "regular" },
-  { day: "FRI", full: "Friday", time: "6:30am", type: "regular" },
+  { day: "FRI", full: "Friday", time: "7:30am", type: "regular" },
   { day: "SUN", full: "Select Sundays", time: "varies", type: "theme" },
 ];
 
