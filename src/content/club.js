@@ -9,6 +9,11 @@ export const SITE_URL = "https://roosheel.github.io/tourdecoffee/";
 // Where every run starts: the Apple Store cube on 5th Ave. [lat, lng]
 export const MEETING_POINT = [40.7638, -73.9722];
 export const MEETING_PLACE = "Apple Store cube, 5th Ave";
+// The short name, for the map label and one-line mentions. Never "the cube"
+// alone: to many New Yorkers that is the sculpture at Astor Place.
+export const MEETING_SPOT = "5th Ave cube";
+// The pace the group usually runs, so a new runner knows what to expect.
+export const USUAL_PACE = "10 min/mi";
 export const TIME_ZONE = "America/New_York";
 
 // Weekly slots. `weekday` is 0 for Sunday to 6 for Saturday. A slot with
