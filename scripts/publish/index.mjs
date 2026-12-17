@@ -53,7 +53,7 @@ write(
   "index.html",
   withPageMeta(appHtml, {
     title: `${CLUB_NAME} | ${CITY} run club`,
-    description: `We meet at the Apple Store cube on 5th Ave early in the morning and run to a different coffee shop every time. ${totals.runs} runs and ${totals.miles.toFixed(1)} miles so far.`,
+    description: `We meet at the Apple Store on 5th Ave early in the morning and run to a different coffee shop every time. ${totals.runs} runs and ${totals.miles.toFixed(1)} miles so far.`,
     url: SITE_URL,
     image: `${SITE_URL}og.png`,
     imageAlt: `Line drawing of all ${totals.runs} ${CLUB_NAME} runs, which together trace the shape of Manhattan.`,
@@ -66,7 +66,7 @@ write(
   `${CALENDAR_PATH}index.html`,
   withPageMeta(appHtml, {
     title: `Calendar | ${CLUB_NAME}`,
-    description: `${describeWeek(SCHEDULE)}, at the Apple Store cube on 5th Ave. All ${totals.runs} completed runs are on the day they were run.`,
+    description: `${describeWeek(SCHEDULE)}, at the Apple Store on 5th Ave. All ${totals.runs} completed runs are on the day they were run.`,
     url: `${SITE_URL}${CALENDAR_PATH}`,
     image: `${SITE_URL}og.png`,
     imageAlt: `Line drawing of all ${totals.runs} ${CLUB_NAME} runs, which together trace the shape of Manhattan.`,

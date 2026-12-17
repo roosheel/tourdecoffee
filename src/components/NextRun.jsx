@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { describeNextRun, nextUsualRun } from "../lib/schedule";
-import { SCHEDULE, TIME_ZONE } from "../content/site";
+import { MEETING_SPOT, SCHEDULE, TIME_ZONE } from "../content/site";
 import "./NextRun.css";
 
 /**
@@ -15,7 +15,9 @@ export default function NextRun() {
   return (
     <p className="next-run">
       <span className="label label--accent">Next usual run</span>
-      <span>{describeNextRun(next)}, at the cube.</span>
+      <span>
+        {describeNextRun(next)}, at the {MEETING_SPOT}.
+      </span>
     </p>
   );
 }

@@ -10,7 +10,7 @@ export default function CalendarPage() {
     <main className="calendar-page">
       <div className="container">
         <SectionHeader title="Calendar" level={1}>
-          {describeWeek(SCHEDULE)}, at the Apple Store cube on 5th Ave. Every run we have completed
+          {describeWeek(SCHEDULE)}, at the Apple Store on 5th Ave. Every run we have completed
           is on the day we ran it.
         </SectionHeader>
         <Calendar />

@@ -13,7 +13,7 @@ export * from "./club.js";
 export const CREW_PHOTOS = [
   {
     src: crewAtTheCube,
-    alt: "The Tour de Coffee crew on the steps of the Apple Store cube on 5th Ave before a morning run",
+    alt: "The Tour de Coffee crew on the steps of the Apple Store on 5th Ave before a morning run",
     position: "48% 90%",
   },
 ];

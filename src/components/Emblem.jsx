@@ -1,3 +1,4 @@
+import { MEETING_SPOT } from "../content/site";
 import "./Emblem.css";
 
 const percent = (value, of) => `${(value / of) * 100}%`;
@@ -27,7 +28,7 @@ export function EmblemDrawing({ emblem, canvasRef, originRef }) {
         className="emblem__origin"
         style={{ left: percent(origin[0], width), top: percent(origin[1], height) }}
       >
-        <span className="emblem__origin-name label">The cube</span>
+        <span className="emblem__origin-name label">{MEETING_SPOT}</span>
       </span>
     </div>
   );

@@ -15,7 +15,7 @@ const instagramPosts = [
     id: "crew-applestore",
     src: "instagram/crew-applestore.jpg",
     permalink: "https://www.instagram.com/tourdecoffee_runclub/",
-    caption: "The 6:30am crew at the cube",
+    caption: "The 6:30am crew at the Apple Store",
   },
 ];
 
