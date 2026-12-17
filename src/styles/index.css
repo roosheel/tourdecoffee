@@ -1,0 +1,11 @@
+/* Fonts are self-hosted through Fontsource, so the page makes no
+   third-party font request. */
+@import "@fontsource/courier-prime/latin-400.css";
+@import "@fontsource/courier-prime/latin-400-italic.css";
+@import "@fontsource/courier-prime/latin-700.css";
+@import "@fontsource-variable/bodoni-moda/opsz.css";
+@import "@fontsource-variable/montserrat/wght.css";
+
+@import "./tokens.css";
+@import "./base.css";
+@import "./primitives.css";

@@ -1,0 +1,99 @@
+/* Header: nav split around a centered logo. Clear over the hero photo,
+   solid paper once the page scrolls. */
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: var(--z-header);
+  color: var(--on-night);
+  transition:
+    background-color var(--duration) var(--ease),
+    color var(--duration) var(--ease),
+    box-shadow var(--duration) var(--ease);
+}
+
+.site-header--solid {
+  background: var(--paper);
+  color: var(--ink-soft);
+  box-shadow: 0 1px 0 var(--rule);
+}
+
+.site-header__bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: var(--space-6);
+  height: var(--header-height);
+  padding-inline: var(--gutter);
+}
+
+.site-header__brand img {
+  width: auto;
+  height: 4.25rem;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.site-nav--right {
+  justify-content: flex-end;
+}
+
+.site-nav__link {
+  display: block;
+  padding-block: var(--space-2);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity var(--duration-fast) ease-out;
+}
+
+/* Spotlight: hovering one link dims its neighbours. */
+.site-nav:hover .site-nav__link:not(:hover) {
+  opacity: 0.45;
+}
+
+.site-nav__cta {
+  color: inherit;
+}
+
+.site-header:not(.site-header--solid) .site-nav__cta:hover {
+  background: var(--on-night);
+  border-color: var(--on-night);
+  color: var(--night);
+}
+
+.site-header__menu-toggle {
+  display: none;
+  justify-self: end;
+  padding: var(--space-2);
+  margin-right: calc(-1 * var(--space-2));
+}
+
+/* Between tablet and laptop widths the links stay and the button goes;
+   the same link is in the hero just below. */
+@media (max-width: 78rem) {
+  .site-nav__item--cta {
+    display: none;
+  }
+}
+
+@media (max-width: 60rem) {
+  .site-header__bar {
+    grid-template-columns: auto 1fr;
+  }
+
+  .site-nav {
+    display: none;
+  }
+
+  .site-header__brand img {
+    height: 3rem;
+  }
+
+  .site-header__menu-toggle {
+    display: inline-flex;
+  }
+}

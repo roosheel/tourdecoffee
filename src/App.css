@@ -1,0 +1,4 @@
+/* Holds the journal's place, and its #journal anchor, until its chunk loads. */
+.journal-loading {
+  min-height: 48rem;
+}

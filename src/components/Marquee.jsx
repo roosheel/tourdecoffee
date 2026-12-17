@@ -1,21 +1,24 @@
-export default function Marquee({ children, speed = 25, direction = "left" }) {
-  const animDir = direction === "right" ? "marqueeReverse" : "marquee";
+import { cx } from "../lib/cx";
+import "./Marquee.css";
+
+const COPIES_PER_GROUP = 3;
+
+/**
+ * A slow one-line ticker. The text is laid out twice so the loop has no
+ * seam; the second copy is hidden from screen readers.
+ */
+export default function Marquee({ text, duration = 45, reverse = false }) {
+  const line = text.repeat(COPIES_PER_GROUP);
+
   return (
-    <div style={{ overflow: "hidden", whiteSpace: "nowrap" }}>
-      <div style={{
-        display: "inline-block",
-        animation: `${animDir} ${speed}s linear infinite`,
-      }}>
-        {children}
-        {children}
-        {children}
+    <div
+      className={cx("marquee", reverse && "marquee--reverse")}
+      style={{ "--marquee-duration": `${duration}s` }}
+    >
+      <div className="marquee__track label">
+        <span>{line}</span>
+        <span aria-hidden="true">{line}</span>
       </div>
-      <style>{`
-        @keyframes marqueeReverse {
-          0% { transform: translateX(-33.33%); }
-          100% { transform: translateX(0); }
-        }
-      `}</style>
     </div>
   );
 }

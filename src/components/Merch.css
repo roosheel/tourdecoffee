@@ -1,0 +1,18 @@
+.merch {
+  text-align: center;
+}
+
+.merch__cup {
+  width: 9rem;
+  height: auto;
+  margin: 0 auto var(--space-5);
+}
+
+.merch__status {
+  margin-bottom: var(--space-4);
+  color: var(--accent);
+}
+
+.merch .section-header {
+  margin-bottom: var(--space-6);
+}

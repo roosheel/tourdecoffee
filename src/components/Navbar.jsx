@@ -1,78 +1,73 @@
-import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import tdcLogo from '../assets/tdc-logo.png';
+import { useRef, useState } from "react";
+import { Plus } from "lucide-react";
+import MobileMenu from "./MobileMenu";
+import { useScrolled } from "../hooks/useScrolled";
+import { cx } from "../lib/cx";
+import { LINKS, NAV_ITEMS } from "../content/site";
+import cupLogo from "../assets/tdc-logo.png";
+import "./Navbar.css";
 
-const NAV_ITEMS = ["about", "schedule", "journal", "stats", "log", "instagram", "merch"];
+const MENU_ID = "site-menu";
 
-export default function Navbar({ scrolled, onNav }) {
-  const [mobileOpen, setMobileOpen] = useState(false);
+function NavList({ side }) {
+  return (
+    <ul className={cx("site-nav", `site-nav--${side}`)}>
+      {NAV_ITEMS.filter((item) => item.side === side).map((item) => (
+        <li key={item.id}>
+          <a className="site-nav__link label" href={`#${item.id}`}>
+            {item.label}
+          </a>
+        </li>
+      ))}
+      {side === "right" && (
+        <li className="site-nav__item--cta">
+          <a
+            className="site-nav__cta btn btn--small"
+            href={LINKS.strava}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Join on Strava
+          </a>
+        </li>
+      )}
+    </ul>
+  );
+}
 
-  const handleNav = (id) => {
-    onNav(id);
-    setMobileOpen(false);
+export default function Navbar() {
+  const scrolled = useScrolled();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const toggleRef = useRef(null);
+
+  const closeMenu = () => {
+    setMenuOpen(false);
+    toggleRef.current?.focus();
   };
 
   return (
     <>
-      <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
-        <div className="navbar-inner">
-          <motion.img
-            onClick={() => handleNav("top")}
-            src={tdcLogo}
-            alt="TDC"
-            style={{ height: 52, cursor: "pointer" }}
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          />
-          <div className="nav-links">
-            {NAV_ITEMS.map((item, i) => (
-              <motion.span
-                key={item}
-                onClick={() => handleNav(item)}
-                className="nav-link"
-                initial={{ opacity: 0, y: -8 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.05, duration: 0.3 }}
-              >
-                {item}
-              </motion.span>
-            ))}
-          </div>
+      <header className={cx("site-header", scrolled && "site-header--solid")}>
+        <nav className="site-header__bar" aria-label="Primary">
+          <NavList side="left" />
+          <a className="site-header__brand" href="#top" aria-label="Tour de Coffee, back to top">
+            <img src={cupLogo} alt="" width={480} height={480} />
+          </a>
+          <NavList side="right" />
           <button
-            className={`hamburger ${mobileOpen ? 'open' : ''}`}
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle menu"
+            ref={toggleRef}
+            type="button"
+            className="site-header__menu-toggle"
+            aria-label="Open menu"
+            aria-expanded={menuOpen}
+            aria-controls={MENU_ID}
+            onClick={() => setMenuOpen(true)}
           >
-            <span />
-            <span />
-            <span />
+            <Plus size={26} strokeWidth={1.25} aria-hidden="true" />
           </button>
-        </div>
-      </nav>
-      <AnimatePresence>
-        {mobileOpen && (
-          <motion.div
-            className="mobile-menu open"
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.2 }}
-          >
-            {NAV_ITEMS.map((item, i) => (
-              <motion.div
-                key={item}
-                className="mobile-menu-link"
-                onClick={() => handleNav(item)}
-                initial={{ opacity: 0, x: -16 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: i * 0.05 }}
-              >
-                {item}
-              </motion.div>
-            ))}
-          </motion.div>
-        )}
-      </AnimatePresence>
+        </nav>
+      </header>
+      <MobileMenu id={MENU_ID} open={menuOpen} onClose={closeMenu} />
     </>
   );
 }

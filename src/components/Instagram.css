@@ -1,0 +1,60 @@
+.instagram__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+/* One or two posts: keep them at a sensible size and center them. */
+.instagram__grid:has(> :last-child:nth-child(-n + 2)) {
+  grid-template-columns: repeat(auto-fit, minmax(0, 24rem));
+  justify-content: center;
+}
+
+.instagram__post {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.instagram__post img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.instagram__caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: var(--space-7) var(--space-4) var(--space-4);
+  background: linear-gradient(transparent, rgb(0 0 0 / 0.6));
+  color: var(--on-night);
+  font-size: var(--text-small);
+  line-height: 1.4;
+  opacity: 0;
+  transition: opacity var(--duration-fast) ease-out;
+}
+
+.instagram__post:hover .instagram__caption,
+.instagram__post:focus-visible .instagram__caption {
+  opacity: 1;
+}
+
+/* Touch screens have no hover, so the caption stays on. */
+@media (hover: none) {
+  .instagram__caption {
+    opacity: 1;
+  }
+}
+
+.instagram__follow {
+  margin-top: var(--space-7);
+  text-align: center;
+}
+
+@media (max-width: 40rem) {
+  .instagram__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
