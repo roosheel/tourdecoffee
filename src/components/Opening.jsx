@@ -26,7 +26,7 @@ function Pitch() {
     <div className="pitch">
       <p className="label">NYC run club, est. whenever</p>
       <p className="pitch__lede">
-        We meet at the Apple Store cube on 5th Ave early in the morning and run to a different
+        We meet at the Apple Store on 5th Ave early in the morning and run to a different
         coffee shop every single time. That&rsquo;s the whole thing.
       </p>
       <NextRun />

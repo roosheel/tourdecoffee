@@ -10,7 +10,7 @@ export default function Schedule() {
     <section id="schedule" className="section schedule">
       <div className="container">
         <SectionHeader title="When to show up">
-          {describeWeek(SCHEDULE)}, at the Apple Store cube on 5th Ave. We average about{" "}
+          {describeWeek(SCHEDULE)}, at the Apple Store on 5th Ave. We average about{" "}
           {USUAL_PACE}. All paces welcome.
         </SectionHeader>
         <a className="btn" href={`${import.meta.env.BASE_URL}${CALENDAR_PATH}`}>
