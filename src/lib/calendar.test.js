@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { compareMonths, dayKey, monthTitle, monthWeeks, parseRunDate, runsByDay, shiftMonth, todayIn } from "./calendar.js";
+import { compareMonths, dayKey, monthTitle, monthWeeks, parseRunDate, runsByDay, runsInMonth, shiftMonth, todayIn } from "./calendar.js";
 
 test("December 2026 starts on a Tuesday and fills five weeks", () => {
   const weeks = monthWeeks({ year: 2026, month: 12 });
@@ -53,4 +53,14 @@ test("runsByDay groups runs under sortable keys", () => {
   assert.deepEqual(days.get("2026-07-12").map((run) => run.id), [2, 1]);
   assert.equal(dayKey({ year: 2025, month: 1, day: 8 }), "2025-01-08");
   assert.equal(monthTitle({ year: 2026, month: 7 }), "July 2026");
+});
+
+test("runsInMonth lists one month's runs, oldest first", () => {
+  const days = runsByDay([
+    { id: 5, date: "Jul 12, 2026" },
+    { id: 4, date: "Jul 1, 2026" },
+    { id: 3, date: "Jun 30, 2026" },
+  ]);
+  assert.deepEqual(runsInMonth(days, { year: 2026, month: 7 }).map(({ day, run }) => [day, run.id]), [[1, 4], [12, 5]]);
+  assert.deepEqual(runsInMonth(days, { year: 2026, month: 8 }), []);
 });

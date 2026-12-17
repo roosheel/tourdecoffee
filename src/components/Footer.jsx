@@ -1,4 +1,5 @@
 import { describeWeek } from "../lib/schedule";
+import { CALENDAR_PATH } from "../lib/routes";
 import { LINKS, MEETING_PLACE, SCHEDULE } from "../content/site";
 import "./Footer.css";
 
@@ -12,6 +13,11 @@ export default function Footer() {
           {MEETING_PLACE}. {describeWeek(SCHEDULE)}.
         </p>
         <ul className="site-footer__links">
+          <li>
+            <a className="label" href={`${import.meta.env.BASE_URL}${CALENDAR_PATH}`}>
+              Calendar
+            </a>
+          </li>
           <li>
             <a className="label" href={LINKS.instagram} target="_blank" rel="noopener noreferrer">
               Instagram

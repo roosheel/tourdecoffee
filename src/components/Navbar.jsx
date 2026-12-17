@@ -3,18 +3,20 @@ import { Plus } from "lucide-react";
 import MobileMenu from "./MobileMenu";
 import { useScrolled } from "../hooks/useScrolled";
 import { cx } from "../lib/cx";
+import { sectionHref } from "../lib/routes";
 import { LINKS, NAV_ITEMS } from "../content/site";
 import cupLogo from "../assets/tdc-logo.png";
 import "./Navbar.css";
 
 const MENU_ID = "site-menu";
+const BASE = import.meta.env.BASE_URL;
 
-function NavList({ side }) {
+function NavList({ side, view }) {
   return (
     <ul className={cx("site-nav", `site-nav--${side}`)}>
       {NAV_ITEMS.filter((item) => item.side === side).map((item) => (
         <li key={item.id}>
-          <a className="site-nav__link label" href={`#${item.id}`}>
+          <a className="site-nav__link label" href={sectionHref(item.id, view, BASE)}>
             {item.label}
           </a>
         </li>
@@ -35,7 +37,8 @@ function NavList({ side }) {
   );
 }
 
-export default function Navbar() {
+/** `view` is the page being shown ("home" or "calendar"). */
+export default function Navbar({ view }) {
   const scrolled = useScrolled();
   const [menuOpen, setMenuOpen] = useState(false);
   const toggleRef = useRef(null);
@@ -49,11 +52,11 @@ export default function Navbar() {
     <>
       <header className={cx("site-header", scrolled && "site-header--solid")}>
         <nav className="site-header__bar" aria-label="Primary">
-          <NavList side="left" />
-          <a className="site-header__brand" href="#top" aria-label="Tour de Coffee, back to top">
+          <NavList side="left" view={view} />
+          <a className="site-header__brand" href={sectionHref("top", view, BASE)} aria-label="Tour de Coffee, home">
             <img src={cupLogo} alt="" width={480} height={480} />
           </a>
-          <NavList side="right" />
+          <NavList side="right" view={view} />
           <button
             ref={toggleRef}
             type="button"
@@ -67,7 +70,7 @@ export default function Navbar() {
           </button>
         </nav>
       </header>
-      <MobileMenu id={MENU_ID} open={menuOpen} onClose={closeMenu} />
+      <MobileMenu id={MENU_ID} open={menuOpen} onClose={closeMenu} view={view} />
     </>
   );
 }

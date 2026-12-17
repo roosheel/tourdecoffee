@@ -76,3 +76,13 @@ export function runsByDay(runs) {
   }
   return days;
 }
+
+/** The runs logged in one month, oldest first: [{ day, run }]. */
+export function runsInMonth(days, { year, month }) {
+  const found = [];
+  for (const day of monthWeeks({ year, month }).flat()) {
+    if (day === null) continue;
+    for (const run of days.get(dayKey({ year, month, day })) ?? []) found.push({ day, run });
+  }
+  return found;
+}

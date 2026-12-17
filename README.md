@@ -23,6 +23,7 @@ that depends on the runs:
 
 - **The emblem** in the hero: every route, drawn in the order it was run.
 - **A page per run** at `run/<id>/`, with its own link preview.
+- **The calendar** at `calendar/`, with every completed run on its day.
 - **A receipt image per run** (1080 x 1920) for Instagram stories.
 - **The poster** (18 x 24 in at 300 dpi), linked from the merch section.
 
@@ -46,6 +47,7 @@ The sync job needs three repository secrets: `STRAVA_CLIENT_ID`,
 src/
   content/     hand-edited facts about the club
   lib/         pure logic shared by the app and the build scripts (tested)
+  pages/       the home page and the calendar page
   components/  one folder of React components, each with its own CSS
   styles/      tokens, base rules, shared primitives
   generated/   derived at build time, not committed

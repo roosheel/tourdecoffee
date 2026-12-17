@@ -2,6 +2,7 @@
 // Runs after `vite build`. From the run data it writes, into dist/:
 //
 //   og.png                      link preview for the home page
+//   calendar/index.html         the calendar page
 //   run/<id>/index.html         a page per run, with its own preview tags
 //   run/<id>/card.png           that run's link preview (1200 x 630)
 //   run/<id>/receipt.png        that run's story image (1080 x 1920)
@@ -21,7 +22,9 @@ import { POSTER_SIZE, posterSvg } from "./svg/poster.mjs";
 import { RECEIPT_SIZE, receiptSvg } from "./svg/receipt.mjs";
 import { printable } from "./svg/kit.mjs";
 import { runImages, runPath, shopName } from "../../src/lib/runs.js";
-import { CITY, CLUB_NAME, SITE_URL } from "../../src/content/club.js";
+import { CALENDAR_PATH } from "../../src/lib/routes.js";
+import { describeWeek } from "../../src/lib/schedule.js";
+import { CITY, CLUB_NAME, SCHEDULE, SITE_URL } from "../../src/content/club.js";
 
 const DIST = `${ROOT}dist/`;
 const CUP_LOGO = `${ROOT}src/assets/tdc-logo.png`;
@@ -52,6 +55,19 @@ write(
     title: `${CLUB_NAME} | ${CITY} run club`,
     description: `We meet at the Apple Store cube on 5th Ave early in the morning and run to a different coffee shop every time. ${totals.runs} runs and ${totals.miles.toFixed(1)} miles so far.`,
     url: SITE_URL,
+    image: `${SITE_URL}og.png`,
+    imageAlt: `Line drawing of all ${totals.runs} ${CLUB_NAME} runs, which together trace the shape of Manhattan.`,
+    imageSize: CARD_SIZE,
+  }),
+);
+
+// --- Calendar page -----------------------------------------------------------
+write(
+  `${CALENDAR_PATH}index.html`,
+  withPageMeta(appHtml, {
+    title: `Calendar | ${CLUB_NAME}`,
+    description: `${describeWeek(SCHEDULE)}, at the Apple Store cube on 5th Ave. All ${totals.runs} completed runs are on the day they were run.`,
+    url: `${SITE_URL}${CALENDAR_PATH}`,
     image: `${SITE_URL}og.png`,
     imageAlt: `Line drawing of all ${totals.runs} ${CLUB_NAME} runs, which together trace the shape of Manhattan.`,
     imageSize: CARD_SIZE,
@@ -90,4 +106,4 @@ write("poster/tour-de-coffee.png", toPng(poster, POSTER_SIZE.width));
 write("poster/preview.png", toPng(poster, POSTER_PREVIEW_WIDTH));
 
 const seconds = ((Date.now() - startedAt) / 1000).toFixed(1);
-console.log(`Published ${published} run pages with cards and receipts, the home preview and the poster in ${seconds}s`);
+console.log(`Published ${published} run pages with cards and receipts, the calendar page, the home preview and the poster in ${seconds}s`);
