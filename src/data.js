@@ -1,9 +1,8 @@
 // Auto-synced from Strava — last updated 2026-07-13T00:59:33.021Z
 // Manual annotations: edit src/annotations.json and re-run `npm run sync`
-// Route geometry lives in src/routes.json (loaded lazily by the map).
-
-// Starting point: Apple Store, 5th Ave
-export const START_COORDS = [40.7638, -73.9722];
+// Route geometry lives in public/routes.json (loaded lazily by the map).
+// Club facts that are not Strava data (schedule, links, meeting point)
+// live in src/content/club.js. Do not add them here: this file is rewritten.
 
 // Run data synced from Strava (route geometry is in routes.json, keyed by id)
 export const runs = [
@@ -3912,26 +3911,3 @@ export const coffeeLog = [
     "dt": "Jan 8"
   }
 ];
-
-// Schedule data
-export const schedule = [
-  { day: "MON", full: "Monday", time: "6:30am", type: "regular" },
-  { day: "WED", full: "Wednesday", time: "6:30am", type: "regular" },
-  { day: "FRI", full: "Friday", time: "7:30am", type: "regular" },
-  { day: "SUN", full: "Select Sundays", time: "varies", type: "theme" },
-];
-
-// About stats
-export const stats = [
-  { num: "3x", label: "per week" },
-  { num: "50+", label: "shops hit" },
-  { num: "5-20", label: "runners" },
-  { num: "6:30", label: "am sharp" },
-];
-
-// Marquee text
-export const MARQUEE_TOP = "RUN \u00b7 COFFEE \u00b7 REPEAT \u00b7 NYC \u00b7 5TH AVE \u00b7 6:30AM \u00b7 ALL PACES \u00b7 ALL PEOPLE \u00b7 ";
-export const MARQUEE_BOTTOM = "COFFEE SHOPS OF NYC \u00b7 EVERY RUN A NEW SPOT \u00b7 LATTE LOVERS WELCOME \u00b7 NO PACE TOO SLOW \u00b7 SUNRISE MILES \u00b7 CROISSANTS MANDATORY \u00b7 ";
-
-// Map circle radius
-export const MAP_RADIUS = 50;

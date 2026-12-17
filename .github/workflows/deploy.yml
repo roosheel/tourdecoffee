@@ -38,6 +38,10 @@ jobs:
 
       - run: npm ci
 
+      - run: npm test
+
+      # Builds the app, then writes a page, a preview card and a receipt for
+      # every run, plus the poster (scripts/publish).
       - run: npm run build
 
       - uses: actions/upload-pages-artifact@v3

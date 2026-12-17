@@ -17,12 +17,10 @@
   --accent: #e8913a;
   --accent-ink: #a85a0c; /* orange dark enough for small text on paper */
 
-  /* Dark surfaces: the mobile menu, the merch band, the hero scrim. */
+  /* Dark surfaces: the mobile menu and the merch band. */
   --night: #222222;
   --on-night: #fffefa;
   --on-night-muted: #b5b5b5;
-  --on-night-rule: rgb(255 254 250 / 0.28);
-  --scrim: linear-gradient(rgb(0 0 0 / 0.42), rgb(0 0 0 / 0.5));
 
   /* Type: typewriter body, Bodoni display, small tracked sans for controls. */
   --font-body: "Courier Prime", "Courier New", Courier, monospace;

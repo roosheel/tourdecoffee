@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import SectionHeader from "./ui/SectionHeader";
 import SearchField from "./ui/SearchField";
 import SegmentedControl from "./ui/SegmentedControl";
@@ -7,10 +7,17 @@ import RunMap from "./journal/RunMap";
 import RunDetail from "./journal/RunDetail";
 import { useRoutes } from "./journal/useRoutes";
 import { groupRunsByShop } from "../lib/shops";
+import { runIdFromPath, runPath } from "../lib/runs";
 import { runs } from "../data";
 import "./Journal.css";
 
 const shops = groupRunsByShop(runs);
+
+// Every run has its own address (run/156/). Opening one selects that run.
+const runFromAddress = () => {
+  const id = runIdFromPath(window.location.pathname);
+  return runs.some((run) => run.id === id) ? id : null;
+};
 
 const SORTS = [
   { key: "recent", label: "Recent" },
@@ -35,8 +42,22 @@ function matches(run, query) {
 export default function Journal() {
   const [query, setQuery] = useState("");
   const [sortBy, setSortBy] = useState("recent");
-  const [selectedId, setSelectedId] = useState(null);
+  const [selectedId, setSelectedId] = useState(runFromAddress);
+  const sectionRef = useRef(null);
   const routeOf = useRoutes();
+
+  // A visitor who followed a link to one run lands on the journal, not the hero.
+  useEffect(() => {
+    if (runFromAddress() !== null) sectionRef.current?.scrollIntoView();
+  }, []);
+
+  // Picking a run puts its address in the bar, so the page can be shared
+  // or reloaded as it is. With no run picked, the address is the home page.
+  const select = (id) => {
+    setSelectedId(id);
+    const path = id === null ? "" : runPath(id);
+    window.history.replaceState(null, "", `${import.meta.env.BASE_URL}${path}`);
+  };
 
   const listed = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -52,13 +73,13 @@ export default function Journal() {
 
   const selectIndex = (index) => {
     const next = listed[Math.min(listed.length - 1, Math.max(0, index))];
-    if (next) setSelectedId(next.id);
+    if (next) select(next.id);
   };
 
   // A changed filter or sort starts again from the top of the new list.
   const resetAnd = (update) => (value) => {
     update(value);
-    setSelectedId(null);
+    select(null);
   };
 
   const shop = useMemo(() => {
@@ -76,7 +97,7 @@ export default function Journal() {
   const isListed = (candidate) => listed.includes(candidate);
 
   return (
-    <section id="journal" className="section journal">
+    <section id="journal" className="section journal" ref={sectionRef}>
       <div className="container">
         <SectionHeader title="Run journal">
           Every run, every route, every coffee shop.
@@ -109,16 +130,14 @@ export default function Journal() {
                 runs={runs}
                 shops={shops}
                 routeOf={routeOf}
-                onSelectShop={(picked) =>
-                  setSelectedId((picked.runs.find(isListed) ?? listed[0]).id)
-                }
+                onSelectShop={(picked) => select((picked.runs.find(isListed) ?? listed[0]).id)}
               />
               <RunDetail
                 run={run}
                 totalRuns={runs.length}
                 shop={shop}
                 otherVisits={shop.runs.filter((visit) => visit !== run && isListed(visit))}
-                onSelectRun={(visit) => setSelectedId(visit.id)}
+                onSelectRun={(visit) => select(visit.id)}
               />
             </div>
           </>

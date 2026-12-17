@@ -2,6 +2,7 @@ import SectionHeader from "./ui/SectionHeader";
 import Figures from "./ui/Figures";
 import Stars from "./ui/Stars";
 import { summarizeRuns } from "../lib/runStats";
+import { shopName } from "../lib/runs";
 import { runs } from "../data";
 import "./Stats.css";
 
@@ -47,17 +48,17 @@ export default function Stats() {
 
         <div className="stats__panels">
           <Panel title="Records">
-            <Row name="Longest run" note={summary.longest.name}>
+            <Row name="Longest run" note={shopName(summary.longest.name)}>
               {summary.longest.distance} mi
             </Row>
-            <Row name="Shortest run" note={summary.shortest.name}>
+            <Row name="Shortest run" note={shopName(summary.shortest.name)}>
               {summary.shortest.distance} mi
             </Row>
           </Panel>
 
           <Panel title="Most visited">
             {summary.mostVisited.map((shop, i) => (
-              <Row key={`${shop.name}-${i}`} name={shop.name}>
+              <Row key={`${shop.name}-${i}`} name={shopName(shop.name)}>
                 {shop.count}x
               </Row>
             ))}
@@ -66,7 +67,7 @@ export default function Stats() {
           {summary.topRated.length > 0 && (
             <Panel title="Top rated">
               {summary.topRated.map((run) => (
-                <Row key={run.id} name={run.name}>
+                <Row key={run.id} name={shopName(run.name)}>
                   <Stars value={run.stars} size={11} />
                 </Row>
               ))}

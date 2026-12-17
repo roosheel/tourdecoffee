@@ -4,9 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/publish/emblem-data.mjs",
     "dev": "vite",
-    "build": "vite build",
+    "prebuild": "node scripts/publish/emblem-data.mjs",
+    "build": "vite build && node scripts/publish/index.mjs",
     "preview": "vite preview",
+    "test": "node --test",
     "sync": "node scripts/sync-strava.mjs",
     "sync:detailed": "node scripts/sync-strava.mjs --detailed",
     "sync:instagram": "node scripts/sync-instagram.mjs"
@@ -22,6 +25,7 @@
     "react-leaflet": "^5.0.0"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.0",

@@ -1,20 +1,18 @@
-/* Header: nav split around a centered logo. Clear over the hero photo,
-   solid paper once the page scrolls. */
+/* Header: nav split around a centered logo. It gains a paper background
+   and a hairline once the page scrolls under it. */
 
 .site-header {
   position: fixed;
   inset: 0 0 auto;
   z-index: var(--z-header);
-  color: var(--on-night);
+  color: var(--ink-soft);
   transition:
     background-color var(--duration) var(--ease),
-    color var(--duration) var(--ease),
     box-shadow var(--duration) var(--ease);
 }
 
 .site-header--solid {
   background: var(--paper);
-  color: var(--ink-soft);
   box-shadow: 0 1px 0 var(--rule);
 }
 
@@ -57,12 +55,6 @@
 
 .site-nav__cta {
   color: inherit;
-}
-
-.site-header:not(.site-header--solid) .site-nav__cta:hover {
-  background: var(--on-night);
-  border-color: var(--on-night);
-  color: var(--night);
 }
 
 .site-header__menu-toggle {
