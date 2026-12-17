@@ -5,6 +5,7 @@ import SegmentedControl from "./ui/SegmentedControl";
 import Pagination from "./ui/Pagination";
 import Stars from "./ui/Stars";
 import { cx } from "../lib/cx";
+import { shopName } from "../lib/runs";
 import { coffeeLog } from "../data";
 import "./CoffeeLog.css";
 
@@ -19,7 +20,7 @@ const SORTS = [
 
 // "recent" is the order the data arrives in, so it needs no comparator.
 const COMPARATORS = {
-  name: (a, b) => a.n.localeCompare(b.n),
+  name: (a, b) => shopName(a.n).localeCompare(shopName(b.n)),
   distance: (a, b) => b.d - a.d,
   rating: (a, b) => b.s - a.s,
 };
@@ -35,7 +36,7 @@ function matches(shop, query) {
 function LogEntry({ shop, expanded, onToggle }) {
   const summary = (
     <>
-      <span className="log-entry__name">{shop.n}</span>
+      <span className="log-entry__name">{shopName(shop.n)}</span>
       {shop.h && <span className="log-entry__hood">{shop.h}</span>}
       <Stars value={shop.s} />
       <span className="log-entry__distance">{shop.d} mi</span>

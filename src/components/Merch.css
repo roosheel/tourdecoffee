@@ -2,17 +2,36 @@
   text-align: center;
 }
 
-.merch__cup {
-  width: 9rem;
-  height: auto;
-  margin: 0 auto var(--space-5);
-}
-
-.merch__status {
-  margin-bottom: var(--space-4);
-  color: var(--accent);
-}
-
 .merch .section-header {
   margin-bottom: var(--space-6);
+}
+
+.merch__poster {
+  display: block;
+  width: min(22rem, 100%);
+  margin: 0 auto var(--space-6);
+}
+
+.merch__poster img {
+  width: 100%;
+  height: auto;
+}
+
+.merch__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.merch__spec {
+  margin-top: var(--space-4);
+  color: var(--on-night-muted);
+  font-size: var(--text-small);
+}
+
+@media (max-width: 30rem) {
+  .merch__actions {
+    flex-direction: column;
+  }
 }

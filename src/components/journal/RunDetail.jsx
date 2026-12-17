@@ -1,5 +1,7 @@
 import { MapPin } from "lucide-react";
 import Stars from "../ui/Stars";
+import ShareRun from "./ShareRun";
+import { shopName } from "../../lib/runs";
 
 /** Everything known about the selected run and the shop it ended at. */
 export default function RunDetail({ run, totalRuns, shop, otherVisits, onSelectRun }) {
@@ -7,7 +9,7 @@ export default function RunDetail({ run, totalRuns, shop, otherVisits, onSelectR
     <aside className="run-detail" aria-label="Selected run">
       <header className="run-detail__header">
         <p className="label label--muted">Destination</p>
-        <h3 className="run-detail__name">{run.name}</h3>
+        <h3 className="run-detail__name">{shopName(run.name)}</h3>
         {run.hood && (
           <p className="run-detail__hood">
             <MapPin size={13} aria-hidden="true" /> {run.hood}
@@ -54,6 +56,9 @@ export default function RunDetail({ run, totalRuns, shop, otherVisits, onSelectR
           )}
         </p>
       )}
+
+      {/* Keyed by run, so "Link copied" does not carry over to the next run. */}
+      <ShareRun key={run.id} run={run} />
 
       {otherVisits.length > 0 && (
         <div className="run-detail__visits">

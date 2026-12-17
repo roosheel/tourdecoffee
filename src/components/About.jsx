@@ -1,9 +1,16 @@
 import SectionHeader from "./ui/SectionHeader";
 import Figures from "./ui/Figures";
-import { stats } from "../data";
+import { groupRunsByShop } from "../lib/shops";
+import { ABOUT_FIGURES } from "../content/site";
+import { runs } from "../data";
 import "./About.css";
 
-const figures = stats.map((stat) => ({ name: stat.label, value: stat.num }));
+const figures = [
+  ABOUT_FIGURES.frequency,
+  { value: groupRunsByShop(runs).length, name: "shops so far" },
+  ABOUT_FIGURES.groupSize,
+  ABOUT_FIGURES.startTime,
+];
 
 export default function About() {
   return (

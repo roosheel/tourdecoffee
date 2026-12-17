@@ -5,7 +5,7 @@ import "leaflet/dist/leaflet.css";
 import SegmentedControl from "../ui/SegmentedControl";
 import { shopIcon, startIcon } from "./mapIcons";
 import { TILES } from "./tiles";
-import { START_COORDS } from "../../data";
+import { MEETING_POINT } from "../../content/site";
 
 const ROUTE_MODES = [
   { key: "all", label: "All" },
@@ -110,7 +110,7 @@ export default function RunMap({ run, runs, shops, routeOf, onSelectShop }) {
 
       <MapContainer
         className="run-map__canvas"
-        center={START_COORDS}
+        center={MEETING_POINT}
         zoom={13}
         zoomControl={false}
       >
@@ -145,7 +145,7 @@ export default function RunMap({ run, runs, shops, routeOf, onSelectShop }) {
             </Tooltip>
           </Marker>
         ))}
-        <Marker position={START_COORDS} icon={startIcon} interactive={false} />
+        <Marker position={MEETING_POINT} icon={startIcon} interactive={false} />
       </MapContainer>
     </div>
   );

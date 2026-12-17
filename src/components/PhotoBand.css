@@ -1,0 +1,53 @@
+.photo-band {
+  padding-bottom: var(--section-y);
+}
+
+.photo-band__frame {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  max-height: 80svh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.photo-band__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity var(--duration-slow) ease;
+}
+
+.photo-band__photo--current {
+  opacity: 1;
+}
+
+.photo-band__indicators {
+  position: absolute;
+  bottom: var(--space-4);
+  left: 50%;
+  display: flex;
+  gap: var(--space-2);
+  translate: -50% 0;
+}
+
+.photo-band__indicator {
+  width: 1.75rem;
+  padding-block: var(--space-2);
+}
+
+.photo-band__indicator::before {
+  content: "";
+  display: block;
+  height: 1px;
+  background: var(--on-night);
+  opacity: 0.4;
+  transition: opacity var(--duration-fast) ease-out;
+}
+
+.photo-band__indicator[aria-pressed="true"]::before {
+  opacity: 1;
+}
