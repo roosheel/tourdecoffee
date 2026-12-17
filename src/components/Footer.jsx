@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="container">
         <p className="site-footer__name">Tour de Coffee</p>
         <p>New York City</p>
-        <p>Apple Store, 5th Ave. Mon, Wed and Fri at 6:30am.</p>
+        <p>Apple Store, 5th Ave. Mon and Wed at 6:30am, Fri at 7:30am.</p>
         <ul className="site-footer__links">
           <li>
             <a className="label" href={LINKS.instagram} target="_blank" rel="noopener noreferrer">
