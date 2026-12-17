@@ -65,7 +65,7 @@
 }
 
 /* Between tablet and laptop widths the links stay and the button goes;
-   the same link is in the hero just below. */
+   the same link is in the opening just below. */
 @media (max-width: 78rem) {
   .site-nav__item--cta {
     display: none;

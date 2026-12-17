@@ -5,8 +5,10 @@ const percent = (value, of) => `${(value / of) * 100}%`;
 /**
  * Every logged run, drawn from the meeting point in the order it was run.
  * The newest run is in orange. State comes from the useEmblem hook.
+ * `originRef` is attached to the ring on the meeting point, for a caller
+ * that needs to know where it is on screen.
  */
-export function EmblemDrawing({ emblem, canvasRef }) {
+export function EmblemDrawing({ emblem, canvasRef, originRef }) {
   // Hold the drawing's shape before the data arrives, so nothing jumps.
   if (!emblem) return <div className="emblem emblem--loading" aria-hidden="true" />;
 
@@ -21,6 +23,7 @@ export function EmblemDrawing({ emblem, canvasRef }) {
         aria-label={`Line drawing of all ${totals.runs} Tour de Coffee runs. Together the routes trace the shape of Manhattan, with a few crossing to Brooklyn, Queens and the Bronx.`}
       />
       <span
+        ref={originRef}
         className="emblem__origin"
         style={{ left: percent(origin[0], width), top: percent(origin[1], height) }}
       >
@@ -30,12 +33,17 @@ export function EmblemDrawing({ emblem, canvasRef }) {
   );
 }
 
-/** Runs, miles and date, counting up while the emblem draws. */
-export function EmblemTally({ emblem, line, done, onReplay }) {
+/**
+ * Runs, miles and date. While the emblem is drawing they count up with it;
+ * when it is done they are the club's totals. `note` adds the line that
+ * explains the drawing.
+ */
+export function EmblemTally({ emblem, line, status, note = false }) {
   if (!emblem) return null;
 
   const { totals, lines } = emblem;
   const current = lines[line];
+  const done = status === "done";
 
   return (
     <div className="tally">
@@ -53,14 +61,11 @@ export function EmblemTally({ emblem, line, done, onReplay }) {
           <dd>{done ? totals.lastDate : current.date}</dd>
         </div>
       </dl>
-      <p className="tally__note">
-        Every line is a run since {totals.firstDate}. The orange one is the latest.{" "}
-        {done && (
-          <button type="button" className="link" onClick={onReplay}>
-            Draw it again
-          </button>
-        )}
-      </p>
+      {note && (
+        <p className="tally__note">
+          Every line is a run since {totals.firstDate}. The orange one is the latest.
+        </p>
+      )}
     </div>
   );
 }
