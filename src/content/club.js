@@ -58,11 +58,6 @@ export const NAV_ITEMS = [
   { id: "merch", label: "Merch", side: "right" },
 ];
 
-export const TICKER_TOP =
-  "RUN \u00b7 COFFEE \u00b7 REPEAT \u00b7 NYC \u00b7 5TH AVE \u00b7 EARLY \u00b7 ALL PACES \u00b7 ALL PEOPLE \u00b7 ";
-export const TICKER_BOTTOM =
-  "COFFEE SHOPS OF NYC \u00b7 EVERY RUN A NEW SPOT \u00b7 LATTE LOVERS WELCOME \u00b7 NO PACE TOO SLOW \u00b7 SUNRISE MILES \u00b7 CROISSANTS MANDATORY \u00b7 ";
-
 // The emblem is drawn north-up, so the routes read as a map of Manhattan.
 // Set to true to draw it south-up, with the downtown routes rising.
 export const EMBLEM_SOUTH_UP = false;

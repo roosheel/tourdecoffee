@@ -1,5 +1,4 @@
 import SectionHeader from "./ui/SectionHeader";
-import Figures from "./ui/Figures";
 import Stars from "./ui/Stars";
 import { summarizeRuns } from "../lib/runStats";
 import { shopName } from "../lib/runs";
@@ -7,13 +6,6 @@ import { runs } from "../data";
 import "./Stats.css";
 
 const summary = summarizeRuns(runs);
-
-const figures = [
-  { name: "Total miles", value: summary.totalMiles },
-  { name: "Unique shops", value: summary.uniqueShops },
-  { name: "Avg distance", value: `${summary.avgDistance} mi` },
-  { name: "Total runs", value: summary.totalRuns },
-];
 
 function Panel({ title, children }) {
   return (
@@ -40,11 +32,7 @@ export default function Stats() {
   return (
     <section id="stats" className="section section--panel stats">
       <div className="container">
-        <SectionHeader title="By the numbers">
-          {summary.totalRuns} runs and counting.
-        </SectionHeader>
-
-        <Figures items={figures} />
+        <SectionHeader title="By the numbers" />
 
         <div className="stats__panels">
           <Panel title="Records">
@@ -54,6 +42,7 @@ export default function Stats() {
             <Row name="Shortest run" note={shopName(summary.shortest.name)}>
               {summary.shortest.distance.toFixed(1)} mi
             </Row>
+            <Row name="Average run">{summary.avgDistance} mi</Row>
           </Panel>
 
           <Panel title="Most visited">

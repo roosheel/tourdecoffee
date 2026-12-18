@@ -2,7 +2,10 @@ import { groupRunsByShop } from "./shops";
 
 const TOP_N = 5;
 
-/** Club-wide numbers for the stats section, derived from the run list. */
+/**
+ * Records and rankings for the stats section, derived from the run list.
+ * Totals (runs, miles, shops) are shown elsewhere and are not repeated here.
+ */
 export function summarizeRuns(runs) {
   const totalMiles = runs.reduce((sum, run) => sum + run.distance, 0);
   const byDistance = [...runs].sort((a, b) => b.distance - a.distance);
@@ -14,10 +17,7 @@ export function summarizeRuns(runs) {
   }
 
   return {
-    totalRuns: runs.length,
-    totalMiles: totalMiles.toFixed(1),
     avgDistance: (totalMiles / runs.length).toFixed(1),
-    uniqueShops: shops.length,
     longest: byDistance[0],
     shortest: byDistance[byDistance.length - 1],
     mostVisited: shops
