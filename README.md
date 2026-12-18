@@ -1,6 +1,6 @@
 # Tour de Coffee
 
-The website of Tour de Coffee, a New York City run club. We meet at the Apple Store on 5th Ave and run to a different coffee shop every time.
+The website of Tour de Coffee, a New York City run club. We meet at the Apple Store on 5th Ave and run to a coffee shop, almost always a new one.
 
 Live at https://roosheel.github.io/tourdecoffee/
 

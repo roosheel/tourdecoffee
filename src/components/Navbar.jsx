@@ -4,7 +4,7 @@ import MobileMenu from "./MobileMenu";
 import { useScrolled } from "../hooks/useScrolled";
 import { cx } from "../lib/cx";
 import { sectionHref } from "../lib/routes";
-import { LINKS, NAV_ITEMS } from "../content/site";
+import { LINKS, MENU_ITEMS } from "../content/site";
 import cupLogo from "../assets/tdc-logo.png";
 import "./Navbar.css";
 
@@ -14,7 +14,7 @@ const BASE = import.meta.env.BASE_URL;
 function NavList({ side, view }) {
   return (
     <ul className={cx("site-nav", `site-nav--${side}`)}>
-      {NAV_ITEMS.filter((item) => item.side === side).map((item) => (
+      {MENU_ITEMS.filter((item) => item.side === side).map((item) => (
         <li key={item.id}>
           <a className="site-nav__link label" href={sectionHref(item.id, view, BASE)}>
             {item.label}

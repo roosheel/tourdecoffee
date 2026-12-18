@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { X } from "lucide-react";
 import { cx } from "../lib/cx";
 import { sectionHref } from "../lib/routes";
-import { LINKS, NAV_ITEMS } from "../content/site";
+import { LINKS, MENU_ITEMS } from "../content/site";
 import "./MobileMenu.css";
 
 /** Full-height dark panel that slides in from the right on small screens. */
@@ -45,7 +45,7 @@ export default function MobileMenu({ id, open, onClose, view }) {
           <X size={26} strokeWidth={1.25} aria-hidden="true" />
         </button>
         <ul className="mobile-menu__links">
-          {NAV_ITEMS.map((item) => (
+          {MENU_ITEMS.map((item) => (
             <li key={item.id}>
               <a className="mobile-menu__link" href={sectionHref(item.id, view, import.meta.env.BASE_URL)} onClick={onClose}>
                 {item.label}

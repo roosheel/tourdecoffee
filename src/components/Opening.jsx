@@ -7,7 +7,7 @@ import { useMediaQuery } from "../hooks/useMediaQuery";
 import { useScrollProgress } from "../hooks/useScrollProgress";
 import { cx } from "../lib/cx";
 import { beatProgress, coverRadius, DRAW_BEAT, IRIS_BEAT, irisRadius } from "../lib/opening";
-import { INSTAGRAM_HANDLE, LINKS } from "../content/site";
+import { LINKS } from "../content/site";
 import wordmark from "../assets/tdc-title.png";
 import "./Opening.css";
 
@@ -26,8 +26,8 @@ function Pitch() {
     <div className="pitch">
       <p className="label">NYC run club, est. whenever</p>
       <p className="pitch__lede">
-        We meet at the Apple Store on 5th Ave early in the morning and run to a different
-        coffee shop every single time. That&rsquo;s the whole thing.
+        We meet at the Apple Store on 5th Ave early in the morning and run to a coffee shop,
+        almost always a new one. That&rsquo;s the whole thing.
       </p>
       <NextRun />
       <div className="pitch__actions">
@@ -35,7 +35,7 @@ function Pitch() {
           Join on Strava
         </a>
         <a className="btn" href={LINKS.instagram} target="_blank" rel="noopener noreferrer">
-          {INSTAGRAM_HANDLE}
+          Follow on Instagram
         </a>
       </div>
     </div>
@@ -151,12 +151,26 @@ export default function Opening() {
 
             {layout === "split" && <Pitch />}
 
-            {/* Before the first scroll this slot says what scrolling does.
-                After it, the slot is the tally that counts with the drawing. */}
+            {/* Before the first scroll this slot holds the next run, the way
+                to join (on a phone, where the pitch is further down) and
+                what scrolling does. After it, the slot is the tally that
+                counts with the drawing. */}
             <div className="opening__slot">
               {pinned && (
                 <div className="opening__cue" aria-hidden={!waiting}>
-                  {layout === "stacked" && <NextRun />}
+                  {layout === "stacked" && (
+                    <>
+                      <NextRun />
+                      <a
+                        className="link opening__join"
+                        href={LINKS.strava}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Join on Strava
+                      </a>
+                    </>
+                  )}
                   <p className="label label--muted">
                     Scroll to draw {runCount ? `all ${runCount} runs` : "every run"}
                   </p>

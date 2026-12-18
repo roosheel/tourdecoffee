@@ -20,6 +20,9 @@
 }
 
 .site-footer__links a {
+  /* Padded so each link is a thumb-sized target. */
+  display: inline-block;
+  padding-block: var(--space-3);
   text-decoration: none;
   transition: color var(--duration-fast) ease-out;
 }

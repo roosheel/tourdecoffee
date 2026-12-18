@@ -7,15 +7,19 @@ import Stars from "./ui/Stars";
 import { cx } from "../lib/cx";
 import { shopName } from "../lib/runs";
 import { coffeeLog } from "../data";
+import { shops as allShops } from "../shops";
 import "./CoffeeLog.css";
 
 const PAGE_SIZES = [10, 20, 30].map((size) => ({ key: size, label: String(size) }));
+
+// Sorting by rating is offered once any stop has a rating.
+const hasRatings = coffeeLog.some((shop) => shop.s > 0);
 
 const SORTS = [
   { key: "recent", label: "Recent" },
   { key: "name", label: "Name" },
   { key: "distance", label: "Distance" },
-  { key: "rating", label: "Rating" },
+  ...(hasRatings ? [{ key: "rating", label: "Rating" }] : []),
 ];
 
 // "recent" is the order the data arrives in, so it needs no comparator.
@@ -104,7 +108,7 @@ export default function CoffeeLog() {
     <section id="log" className="section coffee-log">
       <div className="container">
         <SectionHeader title="Coffee log">
-          {coffeeLog.length} shops and counting.
+          {coffeeLog.length} stops at {allShops.length} shops.
           {hasReviews && " Select a shop with a review to read it."}
         </SectionHeader>
 

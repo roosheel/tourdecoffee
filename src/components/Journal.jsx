@@ -6,12 +6,10 @@ import RunPicker from "./journal/RunPicker";
 import RunMap from "./journal/RunMap";
 import RunDetail from "./journal/RunDetail";
 import { useRoutes } from "./journal/useRoutes";
-import { groupRunsByShop } from "../lib/shops";
 import { runIdFromPath, runPath } from "../lib/runs";
 import { runs } from "../data";
+import { shops } from "../shops";
 import "./Journal.css";
-
-const shops = groupRunsByShop(runs);
 
 // Every run has its own address (run/156/). Opening one selects that run.
 const runFromAddress = () => {
@@ -19,11 +17,14 @@ const runFromAddress = () => {
   return runs.some((run) => run.id === id) ? id : null;
 };
 
+// Sorting by rating is offered once any run has a rating.
+const hasRatings = runs.some((run) => run.stars > 0);
+
 const SORTS = [
   { key: "recent", label: "Recent" },
   { key: "longest", label: "Longest" },
   { key: "shortest", label: "Shortest" },
-  { key: "rating", label: "Top rated" },
+  ...(hasRatings ? [{ key: "rating", label: "Top rated" }] : []),
 ];
 
 // "recent" is the order the data arrives in, so it needs no comparator.

@@ -9,6 +9,8 @@
 // menu -> "Copy link", and paste it as `permalink`.
 //
 // `caption` shows on hover — keep it short. Order here is the order on the page.
+//
+// The Instagram section and its menu link appear once this list has 3 posts.
 
 const instagramPosts = [
   {
