@@ -15,13 +15,13 @@ export function summarizeRuns(runs) {
 
   return {
     totalRuns: runs.length,
-    totalMiles: totalMiles.toFixed(0),
+    totalMiles: totalMiles.toFixed(1),
     avgDistance: (totalMiles / runs.length).toFixed(1),
     uniqueShops: shops.length,
     longest: byDistance[0],
     shortest: byDistance[byDistance.length - 1],
     mostVisited: shops
-      .map((shop) => ({ name: shop.runs[0].name, count: shop.runs.length }))
+      .map((shop) => ({ name: shop.name, count: shop.runs.length }))
       .sort((a, b) => b.count - a.count)
       .slice(0, TOP_N),
     topRated: runs

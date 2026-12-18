@@ -5,9 +5,10 @@ import { indexSegments, lineAt, paintSegments } from "./emblemPainter.js";
 
 const origin = [40.7638, -73.9722];
 const runs = [
-  { id: 2, date: "Jan 15, 2025", distance: 3, shopCoords: [40.74, -73.99] },
-  { id: 1, date: "Jan 8, 2025", distance: 2.5, shopCoords: [40.78, -73.96] },
-  { id: 3, date: "Jan 22, 2025", distance: 4, shopCoords: [40.7, -74.0] }, // no GPS trace
+  { id: 2, name: "Tour de Coffee: Second Stop", date: "Jan 15, 2025", distance: 3, shopCoords: [40.74, -73.99] },
+  { id: 1, name: "Tour de Coffee: First Stop", date: "Jan 8, 2025", distance: 2.5, shopCoords: [40.78, -73.96] },
+  // No GPS trace.
+  { id: 3, name: "Tour de Coffee: Third Stop", date: "Jan 22, 2025", distance: 4, shopCoords: [40.7, -74.0] },
 ];
 const routes = {
   1: [origin, [40.77, -73.965], [40.78, -73.96]],
