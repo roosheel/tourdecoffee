@@ -117,6 +117,16 @@
     border-color var(--duration-fast) ease-out;
 }
 
+/* On the narrowest phones a long label wraps instead of running off the screen. */
+@media (max-width: 22.5rem) {
+  .btn {
+    padding-inline: var(--space-4);
+    line-height: 1.4;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
 .btn:hover {
   background: var(--ink);
   border-color: var(--ink);
@@ -210,6 +220,8 @@
 }
 
 .segmented__option {
+  /* Wide enough to tap even when the label is two digits. */
+  min-width: 2rem;
   padding: var(--space-2) 0;
   border-bottom: 1px solid transparent;
   color: var(--muted);

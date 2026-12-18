@@ -14,7 +14,7 @@
   /* Scroll distance that drives the iris and the drawing. */
   --opening-scrub: 170svh;
   /* Height of the row under the plate that holds the name and the tally. */
-  --opening-copy: 7.5rem;
+  --opening-copy: 9.25rem;
   background: var(--paper);
 }
 
@@ -120,6 +120,13 @@
   gap: var(--space-2);
 }
 
+/* The way to join, on the first screen of a phone. Padded for a thumb. */
+.opening__join {
+  justify-self: start;
+  padding-block: var(--space-2);
+  font-size: var(--text-small);
+}
+
 .pitch {
   display: grid;
   gap: var(--space-4);
@@ -192,6 +199,13 @@
 .opening--static .tally {
   padding-top: var(--space-2);
   font-size: var(--text-small);
+}
+
+/* On a narrow phone with large text a value moves under its label
+   instead of running off the screen. */
+.opening--stacked .tally__row,
+.opening--static .tally__row {
+  flex-wrap: wrap;
 }
 
 .opening--stacked .opening__cue .next-run {

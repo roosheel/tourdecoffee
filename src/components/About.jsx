@@ -1,15 +1,14 @@
 import SectionHeader from "./ui/SectionHeader";
 import Figures from "./ui/Figures";
-import { groupRunsByShop } from "../lib/shops";
-import { ABOUT_FIGURES, USUAL_PACE } from "../content/site";
-import { runs } from "../data";
+import { ABOUT_FIGURES } from "../content/site";
+import { shops } from "../shops";
 import "./About.css";
 
 const figures = [
   ABOUT_FIGURES.frequency,
-  { value: groupRunsByShop(runs).length, name: "shops so far" },
+  { value: shops.length, name: "shops so far" },
   ABOUT_FIGURES.groupSize,
-  ABOUT_FIGURES.startTime,
+  ABOUT_FIGURES.pace,
 ];
 
 export default function About() {
@@ -24,9 +23,8 @@ export default function About() {
             ends somewhere new.
           </p>
           <p>
-            Nobody checks splits. The group averages about {USUAL_PACE}. It&rsquo;s 5 to 20 people
-            who like starting the day moving and ending it caffeinated. If that&rsquo;s you, just
-            show up. Seriously. We&rsquo;re nice.
+            Nobody checks splits. It&rsquo;s 5 to 20 people who like starting the day moving and
+            ending it caffeinated. If that&rsquo;s you, just show up. Seriously. We&rsquo;re nice.
           </p>
         </div>
         <Figures items={figures} />

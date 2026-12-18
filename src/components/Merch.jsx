@@ -35,7 +35,7 @@ export default function Merch() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Get notified on Instagram
+            Follow on Instagram
           </a>
         </div>
         <p className="merch__spec">18 x 24 in at 300 dpi. PNG, about 2 MB.</p>

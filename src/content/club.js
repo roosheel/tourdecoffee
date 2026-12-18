@@ -12,8 +12,10 @@ export const MEETING_PLACE = "Apple Store, 5th Ave";
 // The short name, for the map label and one-line mentions. Not "the cube":
 // to many New Yorkers that is the sculpture at Astor Place.
 export const MEETING_SPOT = "Apple Store";
-// The pace the group usually runs, so a new runner knows what to expect.
-export const USUAL_PACE = "10 min/mi";
+// The pace the group usually runs, in minutes per mile, so a new runner
+// knows what to expect.
+const PACE_MINUTES = 10;
+export const USUAL_PACE = `${PACE_MINUTES} min/mi`;
 export const TIME_ZONE = "America/New_York";
 
 // Weekly slots. `weekday` is 0 for Sunday to 6 for Saturday. A slot with
@@ -30,7 +32,7 @@ export const SCHEDULE = [
 export const ABOUT_FIGURES = {
   frequency: { value: "3x", name: "per week" },
   groupSize: { value: "5-20", name: "runners" },
-  startTime: { value: "6:30", name: "am, 7:30 Fridays" },
+  pace: { value: `${PACE_MINUTES}:00`, name: "per mile, about" },
 };
 
 export const LINKS = {

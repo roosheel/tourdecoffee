@@ -49,16 +49,16 @@ export default function Stats() {
         <div className="stats__panels">
           <Panel title="Records">
             <Row name="Longest run" note={shopName(summary.longest.name)}>
-              {summary.longest.distance} mi
+              {summary.longest.distance.toFixed(1)} mi
             </Row>
             <Row name="Shortest run" note={shopName(summary.shortest.name)}>
-              {summary.shortest.distance} mi
+              {summary.shortest.distance.toFixed(1)} mi
             </Row>
           </Panel>
 
           <Panel title="Most visited">
             {summary.mostVisited.map((shop, i) => (
-              <Row key={`${shop.name}-${i}`} name={shopName(shop.name)}>
+              <Row key={`${shop.name}-${i}`} name={shop.name}>
                 {shop.count}x
               </Row>
             ))}
