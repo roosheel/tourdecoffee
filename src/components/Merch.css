@@ -1,15 +1,8 @@
-.merch {
-  text-align: center;
-}
-
-.merch .section-header {
-  margin-bottom: var(--space-6);
-}
-
-.merch__poster {
-  display: block;
-  width: min(22rem, 100%);
-  margin: 0 auto var(--space-6);
+.merch__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  align-items: center;
+  gap: var(--space-7) clamp(3rem, 8vw, 8rem);
 }
 
 .merch__poster img {
@@ -17,21 +10,32 @@
   height: auto;
 }
 
-.merch__actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--space-3);
+.merch__title {
+  margin-bottom: var(--space-5);
+  font-size: var(--text-display);
 }
 
-.merch__spec {
+.merch__copy > p {
+  max-width: 32rem;
+  font-size: var(--text-lede);
+}
+
+.merch__copy > .btn {
+  margin-top: var(--space-6);
+}
+
+.merch__copy > .merch__spec {
   margin-top: var(--space-4);
   color: var(--on-night-muted);
   font-size: var(--text-small);
 }
 
-@media (max-width: 30rem) {
-  .merch__actions {
-    flex-direction: column;
+@media (max-width: 60rem) {
+  .merch__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .merch__copy {
+    order: -1;
   }
 }

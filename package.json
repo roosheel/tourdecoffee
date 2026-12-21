@@ -18,11 +18,9 @@
     "@fontsource-variable/bodoni-moda": "^5.3.1",
     "@fontsource-variable/montserrat": "^5.3.1",
     "@fontsource/courier-prime": "^5.3.1",
-    "leaflet": "^1.9.4",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-leaflet": "^5.0.0"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",

@@ -283,7 +283,7 @@ async function main() {
   }
 
   // 5. Build run objects. The array stays newest-first (that's the order the
-  // journal lists them in), but run numbers count up chronologically, so the
+  // site lists them in), but run numbers count up chronologically, so the
   // very first Tour de Coffee is #1 and the latest is #N.
   runActivities.sort(
     (a, b) => new Date(b.start_date_local) - new Date(a.start_date_local)
@@ -327,8 +327,8 @@ async function main() {
 
   // 7. Write src/data.js (metadata) + src/routes.json (heavy route geometry).
   // Route polylines are hundreds of KB each; keeping them out of the JS module
-  // means data.js stays small and the map's geometry is fetched lazily by the
-  // Journal component instead of shipping in the initial bundle.
+  // means data.js stays small. The build simplifies them into the drawings
+  // the site ships (scripts/publish/emblem-data.mjs).
   const routesMap = {};
   const runsMeta = runs.map(({ route, ...meta }) => {
     routesMap[meta.id] = route;

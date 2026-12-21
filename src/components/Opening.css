@@ -14,7 +14,7 @@
   /* Scroll distance that drives the iris and the drawing. */
   --opening-scrub: 170svh;
   /* Height of the row under the plate that holds the name and the tally. */
-  --opening-copy: 9.25rem;
+  --opening-copy: 11rem;
   background: var(--paper);
 }
 
