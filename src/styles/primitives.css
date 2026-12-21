@@ -133,6 +133,18 @@
   color: var(--paper);
 }
 
+/* The one action a view is for. */
+.btn--solid {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.btn--solid:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+
 .btn--small {
   padding: 0.75rem 1.125rem;
   font-size: var(--text-label);
@@ -206,149 +218,26 @@
   box-shadow: 0 1px 0 var(--accent);
 }
 
-/* Segmented control: one choice out of a few ------------------------------ */
+/* Picker: a native select, set like the search field ------------------------ */
 
-.segmented {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-1) var(--space-4);
+.picker {
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-3) var(--space-4) var(--space-3) 0;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-overflow: ellipsis;
+  cursor: pointer;
 }
 
-.segmented__legend {
-  color: var(--muted);
-}
-
-.segmented__option {
-  /* Wide enough to tap even when the label is two digits. */
-  min-width: 2rem;
-  padding: var(--space-2) 0;
-  border-bottom: 1px solid transparent;
-  color: var(--muted);
-  transition:
-    color var(--duration-fast) ease-out,
-    border-color var(--duration-fast) ease-out;
-}
-
-.segmented__option:hover {
-  color: var(--ink);
-}
-
-.segmented__option[aria-pressed="true"] {
-  border-bottom-color: var(--ink);
-  color: var(--ink);
-}
-
-/* Star rating ------------------------------------------------------------- */
-
-.stars {
-  display: inline-flex;
-  gap: 2px;
-  color: var(--rule);
-}
-
-.stars__star--on {
-  color: var(--accent);
-  fill: currentColor;
-}
-
-/* Figures: a row of large numerals with a name under each ------------------ */
-
-.figures {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border-block: var(--hairline);
-}
-
-.figure {
-  display: flex;
-  flex-direction: column-reverse; /* value first on screen, name first in the markup */
-  gap: var(--space-2);
-  padding: var(--space-6) var(--space-4);
-  text-align: center;
-}
-
-.figure + .figure {
-  border-left: var(--hairline);
-}
-
-.figure__value {
-  font-family: var(--font-display);
-  font-size: var(--text-figure);
-  line-height: 1;
-  font-variant-numeric: lining-nums;
-}
-
-.figure__name {
-  color: var(--muted);
-}
-
-@media (max-width: 40rem) {
-  .figures {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .figure:nth-child(odd) {
-    border-left: 0;
-  }
-
-  .figure:nth-child(n + 3) {
-    border-top: var(--hairline);
-  }
-}
-
-/* Pagination -------------------------------------------------------------- */
-
-.pagination {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: var(--space-2) var(--space-5);
-  margin-top: var(--space-6);
-}
-
-.pagination__pages {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--space-1);
-}
-
-.pagination__page {
-  min-width: 2rem;
-  height: 2rem;
-  border: 1px solid transparent;
-  color: var(--muted);
+.picker--small {
+  flex-shrink: 0;
+  width: auto;
+  padding-block: 0;
   font-size: var(--text-small);
-  transition: color var(--duration-fast) ease-out;
-}
-
-.pagination__page:hover {
-  color: var(--ink);
-}
-
-.pagination__page[aria-current="page"] {
-  border-color: var(--ink);
-  color: var(--ink);
-}
-
-.pagination__step {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-1);
-  padding: var(--space-2) 0;
-}
-
-.pagination__step:disabled {
-  color: var(--rule);
-}
-
-/* Empty state ------------------------------------------------------------- */
-
-.empty {
-  padding: var(--space-8) var(--space-5);
-  border-block: var(--hairline);
-  color: var(--muted);
-  text-align: center;
+  border-bottom-color: var(--accent);
 }

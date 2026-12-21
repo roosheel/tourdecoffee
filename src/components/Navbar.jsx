@@ -3,7 +3,7 @@ import { Plus } from "lucide-react";
 import MobileMenu from "./MobileMenu";
 import { useScrolled } from "../hooks/useScrolled";
 import { cx } from "../lib/cx";
-import { sectionHref } from "../lib/routes";
+import { menuHref, sectionHref } from "../lib/routes";
 import { LINKS, MENU_ITEMS } from "../content/site";
 import cupLogo from "../assets/tdc-logo.png";
 import "./Navbar.css";
@@ -15,8 +15,8 @@ function NavList({ side, view }) {
   return (
     <ul className={cx("site-nav", `site-nav--${side}`)}>
       {MENU_ITEMS.filter((item) => item.side === side).map((item) => (
-        <li key={item.id}>
-          <a className="site-nav__link label" href={sectionHref(item.id, view, BASE)}>
+        <li key={item.label}>
+          <a className="site-nav__link label" href={menuHref(item, view, BASE)}>
             {item.label}
           </a>
         </li>
@@ -24,7 +24,7 @@ function NavList({ side, view }) {
       {side === "right" && (
         <li className="site-nav__item--cta">
           <a
-            className="site-nav__cta btn btn--small"
+            className="site-nav__cta btn btn--small btn--solid"
             href={LINKS.strava}
             target="_blank"
             rel="noopener noreferrer"

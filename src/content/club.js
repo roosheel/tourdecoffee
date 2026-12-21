@@ -12,10 +12,11 @@ export const MEETING_PLACE = "Apple Store, 5th Ave";
 // The short name, for the map label and one-line mentions. Not "the cube":
 // to many New Yorkers that is the sculpture at Astor Place.
 export const MEETING_SPOT = "Apple Store";
+export const DIRECTIONS_URL =
+  "https://www.google.com/maps/search/?api=1&query=Apple+Fifth+Avenue+New+York";
 // The pace the group usually runs, in minutes per mile, so a new runner
 // knows what to expect.
-const PACE_MINUTES = 10;
-export const USUAL_PACE = `${PACE_MINUTES} min/mi`;
+export const USUAL_PACE = "10 min/mi";
 export const TIME_ZONE = "America/New_York";
 
 // Weekly slots. `weekday` is 0 for Sunday to 6 for Saturday. A slot with
@@ -28,13 +29,6 @@ export const SCHEDULE = [
   { day: "Select Sundays", time: "varies", theme: true },
 ];
 
-// Figures in the About section that do not come from the run data.
-export const ABOUT_FIGURES = {
-  frequency: { value: "3x", name: "per week" },
-  groupSize: { value: "5-20", name: "runners" },
-  pace: { value: `${PACE_MINUTES}:00`, name: "per mile, about" },
-};
-
 export const LINKS = {
   strava: "https://www.strava.com/clubs/tourdecoffee",
   instagram: "https://www.instagram.com/tourdecoffee_runclub/",
@@ -42,20 +36,14 @@ export const LINKS = {
 
 export const INSTAGRAM_HANDLE = "@tourdecoffee_runclub";
 
-// Free key for the journal map's basemap: https://carto.com/basemaps/apikey
-// It travels in every tile URL, so it is public by design; restrict it to
-// this site's address in CARTO's settings. Leave empty to use OpenStreetMap.
-export const CARTO_BASEMAPS_KEY = "";
-
 // The header splits these around the logo: `side` says which half.
+// `id` is a section of the home page, `path` is a page of its own.
 export const NAV_ITEMS = [
-  { id: "about", label: "About", side: "left" },
-  { id: "schedule", label: "Schedule", side: "left" },
-  { id: "journal", label: "Journal", side: "left" },
-  { id: "stats", label: "Stats", side: "left" },
-  { id: "log", label: "Coffee log", side: "right" },
+  { id: "about", label: "Show up", side: "left" },
+  { id: "runs", label: "Every shop", side: "left" },
+  { path: "calendar/", label: "Calendar", side: "right" },
   { id: "instagram", label: "Instagram", side: "right" },
-  { id: "merch", label: "Merch", side: "right" },
+  { id: "merch", label: "Poster", side: "right" },
 ];
 
 // The emblem is drawn north-up, so the routes read as a map of Manhattan.

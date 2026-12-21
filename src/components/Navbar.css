@@ -53,10 +53,6 @@
   opacity: 0.45;
 }
 
-.site-nav__cta {
-  color: inherit;
-}
-
 .site-header__menu-toggle {
   display: none;
   justify-self: end;

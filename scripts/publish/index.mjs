@@ -3,6 +3,7 @@
 //
 //   og.png                      link preview for the home page
 //   calendar/index.html         the calendar page
+//   tour-de-coffee.ics          the weekly runs, for a phone's calendar
 //   run/<id>/index.html         a page per run, with its own preview tags
 //   run/<id>/card.png           that run's link preview (1200 x 630)
 //   run/<id>/receipt.png        that run's story image (1080 x 1920)
@@ -22,9 +23,10 @@ import { POSTER_SIZE, posterSvg } from "./svg/poster.mjs";
 import { RECEIPT_SIZE, receiptSvg } from "./svg/receipt.mjs";
 import { printable } from "./svg/kit.mjs";
 import { runImages, runPath, shopName } from "../../src/lib/runs.js";
-import { CALENDAR_PATH } from "../../src/lib/routes.js";
+import { CALENDAR_FILE, CALENDAR_PATH } from "../../src/lib/routes.js";
 import { describeWeek } from "../../src/lib/schedule.js";
-import { CITY, CLUB_NAME, SCHEDULE, SITE_URL } from "../../src/content/club.js";
+import { weeklyCalendar } from "./ics.mjs";
+import { CITY, CLUB_NAME, MEETING_PLACE, SCHEDULE, SITE_URL } from "../../src/content/club.js";
 
 const DIST = `${ROOT}dist/`;
 const CUP_LOGO = `${ROOT}src/assets/tdc-logo.png`;
@@ -73,6 +75,8 @@ write(
     imageSize: CARD_SIZE,
   }),
 );
+
+write(CALENDAR_FILE, weeklyCalendar({ schedule: SCHEDULE, club: CLUB_NAME, place: `${MEETING_PLACE}, ${CITY}`, url: SITE_URL }));
 
 // --- One page, one card and one receipt per run ------------------------------
 let clubMiles = 0;

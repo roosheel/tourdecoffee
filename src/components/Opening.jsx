@@ -31,7 +31,7 @@ function Pitch() {
       </p>
       <NextRun />
       <div className="pitch__actions">
-        <a className="btn" href={LINKS.strava} target="_blank" rel="noopener noreferrer">
+        <a className="btn btn--solid" href={LINKS.strava} target="_blank" rel="noopener noreferrer">
           Join on Strava
         </a>
         <a className="btn" href={LINKS.instagram} target="_blank" rel="noopener noreferrer">

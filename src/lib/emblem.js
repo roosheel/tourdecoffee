@@ -18,6 +18,8 @@ const PADDING_UNITS = 40;
  * @param origin   [lat, lng] of the meeting point
  * @param southUp  draw with south at the top. Most runs head downtown, so
  *                 south-up makes the routes rise from the meeting point.
+ * @returns { emblem, toUnits }: the drawing, and the [lat, lng] to drawing
+ *          units function that places anything else in the same frame.
  */
 export function buildEmblem({ runs, routes, origin, southUp = false }) {
   const project = createProjection(origin);
@@ -49,7 +51,7 @@ export function buildEmblem({ runs, routes, origin, southUp = false }) {
     Math.round((y - box.minY) * UNITS_PER_MILE) + PADDING_UNITS,
   ];
 
-  return {
+  const emblem = {
     width: Math.round((box.maxX - box.minX) * UNITS_PER_MILE) + 2 * PADDING_UNITS,
     height: Math.round((box.maxY - box.minY) * UNITS_PER_MILE) + 2 * PADDING_UNITS,
     origin: toUnits([0, 0]),
@@ -64,6 +66,7 @@ export function buildEmblem({ runs, routes, origin, southUp = false }) {
     // Each line's points are flattened to [x0, y0, x1, y1, ...].
     lines: lines.map((line) => ({ ...line, points: line.points.flatMap(toUnits) })),
   };
+  return { emblem, toUnits: (latLng) => toUnits(toScreen(latLng)) };
 }
 
 /** SVG path data for one emblem line. */

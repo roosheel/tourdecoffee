@@ -1,4 +1,68 @@
-.about__story {
-  margin: 0 auto var(--space-8);
-  text-align: center;
+.about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: var(--space-8) clamp(3rem, 8vw, 8rem);
+  align-items: start;
+}
+
+.about__title {
+  margin-bottom: var(--space-5);
+  font-size: var(--text-display);
+}
+
+.about__story p {
+  max-width: 34rem;
+  font-size: var(--text-lede);
+}
+
+.about__story p + p {
+  margin-top: var(--space-5);
+}
+
+/* The week is the one thing to remember, so it is the largest type here. */
+.about__week li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--ink);
+  font-family: var(--font-display);
+  font-size: var(--text-week);
+  line-height: 1.1;
+  font-variant-numeric: lining-nums;
+}
+
+.about__week li:first-child {
+  padding-top: 0;
+}
+
+.about__facts {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+
+.about__facts > div {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+}
+
+.about__facts dt {
+  color: var(--muted);
+}
+
+.about__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-5);
+  margin-top: var(--space-6);
+}
+
+@media (max-width: 60rem) {
+  .about__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+  }
 }

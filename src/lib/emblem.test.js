@@ -16,7 +16,7 @@ const routes = {
 };
 
 test("lines come out oldest first, with running miles and whole-number points", () => {
-  const emblem = buildEmblem({ runs, routes, origin });
+  const { emblem } = buildEmblem({ runs, routes, origin });
   assert.deepEqual(emblem.lines.map((line) => line.id), [1, 2]);
   assert.deepEqual(emblem.lines.map((line) => line.miles), [2.5, 5.5]);
   assert.ok(emblem.lines.every((line) => line.points.every(Number.isInteger)));
@@ -24,7 +24,7 @@ test("lines come out oldest first, with running miles and whole-number points", 
 });
 
 test("everything, the meeting point included, lies inside the frame", () => {
-  const emblem = buildEmblem({ runs, routes, origin });
+  const { emblem } = buildEmblem({ runs, routes, origin });
   const xs = emblem.lines.flatMap((line) => line.points.filter((_, i) => i % 2 === 0)).concat(emblem.origin[0]);
   const ys = emblem.lines.flatMap((line) => line.points.filter((_, i) => i % 2 === 1)).concat(emblem.origin[1]);
   assert.ok(Math.min(...xs) > 0 && Math.max(...xs) < emblem.width);
@@ -33,8 +33,8 @@ test("everything, the meeting point included, lies inside the frame", () => {
 
 test("north-up puts a northern finish above the meeting point; south-up below", () => {
   const endY = (emblem) => emblem.lines[0].points.at(-1) - emblem.origin[1]; // run 1 ends north
-  assert.ok(endY(buildEmblem({ runs, routes, origin })) < 0);
-  assert.ok(endY(buildEmblem({ runs, routes, origin, southUp: true })) > 0);
+  assert.ok(endY(buildEmblem({ runs, routes, origin }).emblem) < 0);
+  assert.ok(endY(buildEmblem({ runs, routes, origin, southUp: true }).emblem) > 0);
 });
 
 test("linePath writes one move and then lines", () => {
@@ -60,7 +60,7 @@ function recordingContext() {
 }
 
 test("drawing in several steps strokes the same segments as drawing at once", () => {
-  const emblem = buildEmblem({ runs, routes, origin });
+  const { emblem } = buildEmblem({ runs, routes, origin });
   const index = indexSegments(emblem);
   const style = () => ({ color: "#000", width: 1, alpha: 1 });
   assert.equal(index.total, emblem.lines.reduce((sum, line) => sum + line.points.length / 2 - 1, 0));
