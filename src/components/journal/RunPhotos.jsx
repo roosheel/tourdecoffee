@@ -3,11 +3,12 @@ import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { shopName } from "../../lib/runs";
 import { thumbnail } from "../../lib/photos";
 
-/** The photos taken on a run: a scrolling strip, each opening full size. */
+/** The photos taken on a run: a carousel, each photo opening full size. */
 export default function RunPhotos({ run, photos }) {
   const [openIndex, setOpenIndex] = useState(null);
   const [broken, setBroken] = useState([]);
   const dialogRef = useRef(null);
+  const stripRef = useRef(null);
   const isOpen = openIndex !== null;
 
   useEffect(() => {
@@ -24,6 +25,12 @@ export default function RunPhotos({ run, photos }) {
   const step = (by) =>
     setOpenIndex((index) => Math.min(shown.length - 1, Math.max(0, index + by)));
 
+  // One press moves the carousel on by a full view; scroll snapping lines it up.
+  const slide = (direction) => {
+    const strip = stripRef.current;
+    strip.scrollBy({ left: direction * strip.clientWidth, behavior: "smooth" });
+  };
+
   const onKeyDown = (event) => {
     if (event.key === "ArrowLeft") step(-1);
     if (event.key === "ArrowRight") step(1);
@@ -31,8 +38,32 @@ export default function RunPhotos({ run, photos }) {
 
   return (
     <div className="run-photos">
-      <p className="label label--muted">Photos from this run</p>
-      <ul className="run-photos__strip">
+      <div className="run-photos__header">
+        <p className="label label--muted">
+          {shown.length} {shown.length === 1 ? "photo" : "photos"}
+        </p>
+        {shown.length > 2 && (
+          <div className="run-photos__steps">
+            <button
+              type="button"
+              className="step-btn"
+              aria-label="Scroll photos back"
+              onClick={() => slide(-1)}
+            >
+              <ChevronLeft size={16} aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              className="step-btn"
+              aria-label="Scroll photos forward"
+              onClick={() => slide(1)}
+            >
+              <ChevronRight size={16} aria-hidden="true" />
+            </button>
+          </div>
+        )}
+      </div>
+      <ul className="run-photos__strip" ref={stripRef}>
         {shown.map((url, i) => (
           <li key={url}>
             <button type="button" className="run-photos__thumb" onClick={() => setOpenIndex(i)}>
