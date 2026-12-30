@@ -7,8 +7,6 @@
 
 .container {
   width: 100%;
-  max-width: calc(var(--container) + 2 * var(--gutter));
-  margin-inline: auto;
   padding-inline: var(--gutter);
 }
 
@@ -26,8 +24,7 @@
 }
 
 .section-header {
-  max-width: var(--measure);
-  margin: 0 auto var(--space-7);
+  margin-bottom: var(--space-7);
   text-align: center;
 }
 

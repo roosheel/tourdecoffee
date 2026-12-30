@@ -91,6 +91,7 @@
 
 .opening__title img {
   height: auto;
+  margin-inline: auto;
 }
 
 /* The cue and the tally take turns in one cell. */
@@ -130,12 +131,16 @@
 .pitch {
   display: grid;
   gap: var(--space-4);
-  max-width: 34rem;
 }
 
 .pitch__lede {
   font-size: var(--text-lede);
   line-height: 1.5;
+}
+
+/* Lines break between the two sentences first. */
+.pitch__lede span {
+  display: inline-block;
 }
 
 .pitch__actions {
@@ -152,8 +157,8 @@
   grid-template-areas:
     "plate"
     "copy";
-  grid-template-rows: var(--plate-h) var(--opening-copy);
-  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: var(--plate-h) minmax(var(--opening-copy), 1fr);
   justify-items: center;
 }
 
@@ -257,8 +262,19 @@
   display: grid;
   grid-area: copy;
   gap: var(--space-5);
-  justify-items: start;
-  padding-inline: var(--space-7) var(--gutter);
+  justify-items: center;
+  padding-inline: var(--space-6);
+  text-align: center;
+}
+
+.opening--split .pitch,
+.opening--split .opening__cue {
+  justify-items: center;
+}
+
+.opening--split .next-run,
+.opening--split .pitch__actions {
+  justify-content: center;
 }
 
 /* Both buttons stay on one line in the narrowest split column. */
