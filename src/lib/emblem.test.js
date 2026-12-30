@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { buildEmblem, linePath } from "./emblem.js";
+import { buildEmblem, linePath, middleX } from "./emblem.js";
 import { indexSegments, lineAt, paintSegments } from "./emblemPainter.js";
 
 const origin = [40.7638, -73.9722];
@@ -35,6 +35,12 @@ test("north-up puts a northern finish above the meeting point; south-up below", 
   const endY = (emblem) => emblem.lines[0].points.at(-1) - emblem.origin[1]; // run 1 ends north
   assert.ok(endY(buildEmblem({ runs, routes, origin })) < 0);
   assert.ok(endY(buildEmblem({ runs, routes, origin, southUp: true })) > 0);
+});
+
+test("the middle ignores one far-off run", () => {
+  const usual = Array.from({ length: 50 }, () => [100, 0, 100, 400, 300, 400, 300, 0]);
+  assert.equal(middleX(usual), 200);
+  assert.equal(middleX([...usual, [300, 0, 310, 0, 700, 0]]), 200);
 });
 
 test("linePath writes one move and then lines", () => {
