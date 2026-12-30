@@ -18,3 +18,8 @@ export function viewFromPath(pathname) {
 export function sectionHref(id, view, base) {
   return view === "home" ? `#${id}` : `${base}#${id}`;
 }
+
+/** Link for a menu item: its own page (calendar/), or a home page section. */
+export function menuHref(item, view, base) {
+  return item.isPage ? `${base}${item.id}/` : sectionHref(item.id, view, base);
+}

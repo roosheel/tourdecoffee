@@ -5,6 +5,6 @@
  */
 export function thumbnail(url) {
   return url.replace(/-(\d+)x(\d+)\.jpg$/, (_, width, height) => {
-    return `-${Math.round(width / 4)}x${Math.round(height / 4)}.jpg`;
+    return `-${Math.floor(width / 4)}x${Math.floor(height / 4)}.jpg`;
   });
 }

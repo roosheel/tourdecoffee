@@ -1,9 +1,0 @@
-/* The section above ends in a ruled row, so this one starts closer to it. */
-.schedule {
-  padding-top: 0;
-  text-align: center;
-}
-
-.schedule .section-header {
-  margin-bottom: var(--space-6);
-}

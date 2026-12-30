@@ -2,6 +2,9 @@
 // slot for a weekday, and the pattern in words.
 
 const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+const MONDAY_FIRST = [1, 2, 3, 4, 5, 6, 0];
+
+const isFixed = (slot) => !slot.occasional;
 
 /** Weekday index and minutes past midnight for `date`, as seen in `timeZone`. */
 function clockIn(timeZone, date) {
@@ -25,7 +28,7 @@ function clockIn(timeZone, date) {
  * the schedule has no fixed slots.
  */
 export function nextUsualRun(schedule, timeZone, now = new Date()) {
-  const fixed = schedule.filter((slot) => Number.isInteger(slot.weekday));
+  const fixed = schedule.filter(isFixed);
   const clock = clockIn(timeZone, now);
 
   for (let daysAway = 0; daysAway <= 7; daysAway++) {
@@ -45,11 +48,17 @@ export function describeNextRun({ slot, daysAway }) {
   return `${when} at ${slot.time}`;
 }
 
-const isFixed = (slot) => Number.isInteger(slot.weekday);
-
 /** The fixed slot on a weekday (0 is Sunday), or undefined. */
 export function slotOn(schedule, weekday) {
-  return schedule.find((slot) => slot.weekday === weekday);
+  return schedule.find((slot) => isFixed(slot) && slot.weekday === weekday);
+}
+
+/** Monday to Sunday: [{ name: "Mon", slot }], with no slot on a rest day. */
+export function weekStrip(schedule) {
+  return MONDAY_FIRST.map((weekday) => ({
+    name: WEEKDAYS[weekday],
+    slot: schedule.find((slot) => slot.weekday === weekday),
+  }));
 }
 
 /** Fixed slots grouped by start time: [{ time, days: ["Mon", "Wed"] }]. */

@@ -1,5 +1,5 @@
 .site-footer {
-  padding-block: var(--space-8) var(--space-7);
+  padding-block: var(--section-y);
   color: var(--ink-soft);
   text-align: center;
 }

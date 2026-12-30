@@ -12,18 +12,18 @@ export * from "./club.js";
 const MIN_INSTAGRAM_POSTS = 3;
 export const SHOW_INSTAGRAM = instagramPosts.length >= MIN_INSTAGRAM_POSTS;
 
-/** The menu: every section of the home page that is on the page. */
+/** The menu, without sections that are not on the page. */
 export const MENU_ITEMS = NAV_ITEMS.filter((item) => item.id !== "instagram" || SHOW_INSTAGRAM);
 
 // The crew photos that open the home page. Add a photo here and it joins
 // the rotation. Photos of 2000px or more look best. The frame is upright on
 // a phone and wide on a laptop, so keep the people inside the middle 70% of
 // the width. `position` is the CSS object-position that keeps them in frame
-// when the photo is cropped: this one holds the bottom edge, where they sit.
+// when the photo is cropped: this one stays near the bottom edge, where they sit.
 export const CREW_PHOTOS = [
   {
     src: crewAtTheCube,
     alt: "The Tour de Coffee crew on the steps of the Apple Store on 5th Ave before a morning run",
-    position: "48% 90%",
+    position: "47% 88%",
   },
 ];

@@ -3,7 +3,7 @@ import { Plus } from "lucide-react";
 import MobileMenu from "./MobileMenu";
 import { useScrolled } from "../hooks/useScrolled";
 import { cx } from "../lib/cx";
-import { sectionHref } from "../lib/routes";
+import { menuHref, sectionHref } from "../lib/routes";
 import { LINKS, MENU_ITEMS } from "../content/site";
 import cupLogo from "../assets/tdc-logo.png";
 import "./Navbar.css";
@@ -16,7 +16,11 @@ function NavList({ side, view }) {
     <ul className={cx("site-nav", `site-nav--${side}`)}>
       {MENU_ITEMS.filter((item) => item.side === side).map((item) => (
         <li key={item.id}>
-          <a className="site-nav__link label" href={sectionHref(item.id, view, BASE)}>
+          <a
+            className="site-nav__link label"
+            href={menuHref(item, view, BASE)}
+            aria-current={item.isPage && item.id === view ? "page" : undefined}
+          >
             {item.label}
           </a>
         </li>

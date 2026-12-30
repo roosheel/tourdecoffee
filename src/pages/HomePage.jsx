@@ -1,6 +1,5 @@
 import { lazy, Suspense } from "react";
 import Opening from "../components/Opening";
-import Schedule from "../components/Schedule";
 import Stats from "../components/Stats";
 import CoffeeLog from "../components/CoffeeLog";
 import Instagram from "../components/Instagram";
@@ -19,7 +18,6 @@ export default function HomePage() {
   return (
     <main>
       <Opening />
-      <Schedule />
       <Suspense fallback={<section id="journal" className="section journal-loading" aria-busy="true" />}>
         <Journal />
       </Suspense>
