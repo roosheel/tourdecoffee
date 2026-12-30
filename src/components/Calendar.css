@@ -225,3 +225,8 @@
     vertical-align: -0.0625rem;
   }
 }
+
+.calendar__tbd {
+  display: block;
+  color: var(--muted);
+}

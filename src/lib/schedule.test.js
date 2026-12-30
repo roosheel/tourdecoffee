@@ -7,7 +7,7 @@ const SCHEDULE = [
   { weekday: 1, day: "Monday", time: "6:30am", hour: 6, minute: 30 },
   { weekday: 3, day: "Wednesday", time: "6:30am", hour: 6, minute: 30 },
   { weekday: 5, day: "Friday", time: "7:30am", hour: 7, minute: 30 },
-  { weekday: 0, day: "Sunday", occasional: true },
+  { weekday: 0, day: "Sunday", time: "8am", occasional: true },
 ];
 // New York is UTC-5 in December and UTC-4 in July.
 const next = (iso) => nextUsualRun(SCHEDULE, NEW_YORK, new Date(iso));
@@ -51,7 +51,7 @@ test("the weekly pattern groups days by start time and leaves occasional runs ou
 
 test("slotOn finds the slot for a weekday", () => {
   assert.equal(slotOn(SCHEDULE, 5).time, "7:30am");
-  assert.equal(slotOn(SCHEDULE, 0), undefined); // Sundays are occasional
+  assert.equal(slotOn(SCHEDULE, 0).time, "8am"); // occasional slots count too
   assert.equal(slotOn(SCHEDULE, 2), undefined);
 });
 

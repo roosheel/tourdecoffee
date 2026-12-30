@@ -48,16 +48,16 @@ export function describeNextRun({ slot, daysAway }) {
   return `${when} at ${slot.time}`;
 }
 
-/** The fixed slot on a weekday (0 is Sunday), or undefined. */
+/** The slot on a weekday (0 is Sunday), fixed or occasional, or undefined. */
 export function slotOn(schedule, weekday) {
-  return schedule.find((slot) => isFixed(slot) && slot.weekday === weekday);
+  return schedule.find((slot) => slot.weekday === weekday);
 }
 
 /** Monday to Sunday: [{ name: "Mon", slot }], with no slot on a rest day. */
 export function weekStrip(schedule) {
   return MONDAY_FIRST.map((weekday) => ({
     name: WEEKDAYS[weekday],
-    slot: schedule.find((slot) => slot.weekday === weekday),
+    slot: slotOn(schedule, weekday),
   }));
 }
 
