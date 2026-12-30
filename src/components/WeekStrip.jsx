@@ -6,7 +6,7 @@ import "./WeekStrip.css";
 
 const describe = (slot) => {
   if (!slot) return "no run";
-  return slot.occasional ? "occasional run, time to be decided" : `run at ${slot.time}`;
+  return slot.occasional ? `occasional run at ${slot.time}, to be confirmed` : `run at ${slot.time}`;
 };
 
 /** The week in seven boxes: a cup on every run day, dashed when the run is occasional. */
@@ -33,8 +33,13 @@ export default function WeekStrip() {
               <>
                 <Coffee size={20} strokeWidth={1.75} aria-hidden="true" />
                 <span className="week-strip__time" aria-hidden="true">
-                  {slot.occasional ? "TBD" : slot.time}
+                  {slot.time}
                 </span>
+                {slot.occasional && (
+                  <span className="week-strip__time" aria-hidden="true">
+                    TBD
+                  </span>
+                )}
               </>
             )}
           </li>

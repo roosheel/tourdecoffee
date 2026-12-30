@@ -61,7 +61,12 @@ function CalendarDay({ day, weekday, view, today }) {
           <span className="calendar__run-name">{shopName(run.name)}</span>
         </a>
       ))}
-      {!dayRuns && slot && <span className="calendar__slot">{slot.time}</span>}
+      {!dayRuns && slot && (
+        <span className="calendar__slot">
+          {slot.time}
+          {slot.occasional && <span className="calendar__tbd"> TBD</span>}
+        </span>
+      )}
     </td>
   );
 }
@@ -194,8 +199,8 @@ export default function Calendar() {
       <MonthRuns view={view} />
 
       <p className="calendar__note">
-        Friday and Sunday runs are occasional and the time varies, so they are not on the calendar
-        until they are run.
+        Friday and Sunday runs are occasional. TBD means the run is not confirmed, so check Strava
+        first.
       </p>
     </div>
   );
