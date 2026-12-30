@@ -359,6 +359,7 @@ async function main() {
       name: ann.name || activity.name,
       hood: ann.hood || "",
       distance: distanceMiles,
+      movingTime: activity.moving_time, // seconds, without stops
       stars: ann.stars || 0,
       note: ann.note || "",
       shopCoords,

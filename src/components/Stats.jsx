@@ -39,10 +39,8 @@ export default function Stats() {
             <Row name="Longest run" note={shopName(summary.longest.name)}>
               {summary.longest.distance.toFixed(1)} mi
             </Row>
-            <Row name="Shortest run" note={shopName(summary.shortest.name)}>
-              {summary.shortest.distance.toFixed(1)} mi
-            </Row>
             <Row name="Average run">{summary.avgDistance} mi</Row>
+            <Row name="Average time running">{summary.avgTime}</Row>
           </Panel>
 
           <Panel title="Most visited">
