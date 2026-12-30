@@ -70,10 +70,15 @@
   pointer-events: none;
 }
 
+/* The drawing is centered on most of its runs, so the longest one reaches
+   the plate's right edge and fades out there. */
 .opening__emblem {
   display: flex;
   justify-content: center;
   grid-area: plate;
+  width: 100%;
+  overflow: clip;
+  mask-image: linear-gradient(to right, #000 90%, transparent);
 }
 
 /* In a pinned plate the emblem is as tall as the plate allows. */
@@ -179,6 +184,9 @@
 
 .opening--static .opening__emblem {
   grid-area: emblem;
+}
+
+.opening--static .opening__emblem .emblem {
   width: min(18rem, 70vw);
 }
 

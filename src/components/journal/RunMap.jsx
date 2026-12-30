@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MapContainer, Marker, Polyline, TileLayer, Tooltip, useMap } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
@@ -19,6 +19,8 @@ const ROUTE_MODES = [
 const DASHES = "8 6";
 const DRAW_FRAMES = 90;
 const FRAME_MS = 16;
+// Space kept clear around the selected route, in pixels.
+const FIT_MARGIN = 40;
 
 /** The selected route. When `isAnimating` it draws itself point by point. */
 function ActiveRoute({ route, isAnimating, onDrawn }) {
@@ -58,33 +60,55 @@ function ActiveRoute({ route, isAnimating, onDrawn }) {
   );
 }
 
-/** Leaflet only measures itself when the window resizes; the map also grows with the column beside it. */
-function FollowSize() {
+/**
+ * Keeps the whole selected route in the middle of the map, in the part the
+ * run card does not cover. The map also changes size with the column beside
+ * it, so the route is fitted again then, unless the visitor has moved the map.
+ */
+function FitRoute({ route, cardRef }) {
   const map = useMap();
 
   useEffect(() => {
-    const observer = new ResizeObserver(() => map.invalidateSize({ animate: false }));
-    observer.observe(map.getContainer());
-    return () => observer.disconnect();
-  }, [map]);
+    if (route.length < 2) return undefined;
+    const container = map.getContainer();
+    let moved = false;
 
-  return null;
-}
+    const fit = (animate) => {
+      map.invalidateSize({ animate: false, pan: false });
+      const top = container.getBoundingClientRect().top;
+      const covered = Math.max(0, cardRef.current.getBoundingClientRect().bottom - top);
+      map.fitBounds(L.latLngBounds(route), {
+        paddingTopLeft: [FIT_MARGIN, covered + FIT_MARGIN],
+        paddingBottomRight: [FIT_MARGIN, FIT_MARGIN],
+        maxZoom: 15,
+        animate,
+        duration: 0.5,
+      });
+    };
+    fit(true);
 
-/** Pan and zoom so the whole selected route is in view. */
-function FitRoute({ route }) {
-  const map = useMap();
-
-  useEffect(() => {
-    if (route.length < 2) return;
-    map.invalidateSize({ animate: false });
-    map.fitBounds(L.latLngBounds(route), {
-      padding: [40, 40],
-      maxZoom: 15,
-      animate: true,
-      duration: 0.5,
+    const { clientWidth, clientHeight } = container;
+    let size = `${clientWidth}x${clientHeight}`;
+    const observer = new ResizeObserver(() => {
+      const next = `${container.clientWidth}x${container.clientHeight}`;
+      if (next === size) return;
+      size = next;
+      if (moved) map.invalidateSize({ animate: false });
+      else fit(false);
     });
-  }, [route, map]);
+    observer.observe(container);
+
+    const onMove = () => (moved = true);
+    map.on("dragstart", onMove);
+    const inputs = ["wheel", "dblclick", "keydown"];
+    inputs.forEach((type) => container.addEventListener(type, onMove, { passive: true }));
+
+    return () => {
+      observer.disconnect();
+      map.off("dragstart", onMove);
+      inputs.forEach((type) => container.removeEventListener(type, onMove));
+    };
+  }, [route, map, cardRef]);
 
   return null;
 }
@@ -92,6 +116,7 @@ function FitRoute({ route }) {
 export default function RunMap({ run, runs, shops, routeOf, onSelectShop }) {
   const [routeMode, setRouteMode] = useState("all");
   const [isAnimating, setIsAnimating] = useState(false);
+  const cardRef = useRef(null);
   const route = routeOf(run);
 
   // A replay belongs to one run; picking another run cancels it.
@@ -99,7 +124,7 @@ export default function RunMap({ run, runs, shops, routeOf, onSelectShop }) {
 
   return (
     <div className="run-map">
-      <div className="run-map__overlay">
+      <div ref={cardRef} className="run-map__overlay">
         <p className="run-map__title">
           Run #{run.id}
           <span className="run-map__date">{run.date}</span>
@@ -129,8 +154,7 @@ export default function RunMap({ run, runs, shops, routeOf, onSelectShop }) {
         zoomControl={false}
       >
         <TileLayer url={TILES.url} attribution={TILES.attribution} className={TILES.className} />
-        <FollowSize />
-        <FitRoute route={route} />
+        <FitRoute route={route} cardRef={cardRef} />
 
         {routeMode === "all" &&
           runs

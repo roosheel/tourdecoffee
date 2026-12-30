@@ -11,6 +11,28 @@ const UNITS_PER_MILE = 200;
 // Points closer than about 20 m to the simplified line are dropped.
 const SIMPLIFY_MILES = 0.012;
 const PADDING_UNITS = 40;
+// The share of the miles at each side that does not count when finding the
+// middle, so one very long run cannot pull the drawing off center.
+const OUTLIER_SHARE = 0.01;
+
+/** The x halfway between the left and right edges of nearly all the miles. */
+export function middleX(lines) {
+  const pieces = [];
+  for (const points of lines) {
+    for (let i = 2; i < points.length; i += 2) {
+      const [x1, y1, x2, y2] = points.slice(i - 2, i + 2);
+      pieces.push({ x: (x1 + x2) / 2, length: Math.hypot(x2 - x1, y2 - y1) });
+    }
+  }
+  if (pieces.length === 0) return 0;
+  pieces.sort((a, b) => a.x - b.x);
+  const total = pieces.reduce((sum, piece) => sum + piece.length, 0);
+  const xAt = (share) => {
+    let covered = 0;
+    return pieces.find((piece) => (covered += piece.length) >= share * total)?.x ?? pieces.at(-1).x;
+  };
+  return Math.round((xAt(OUTLIER_SHARE) + xAt(1 - OUTLIER_SHARE)) / 2);
+}
 
 /**
  * @param runs     run list from src/data.js (any order)
@@ -48,11 +70,14 @@ export function buildEmblem({ runs, routes, origin, southUp = false }) {
     Math.round((x - box.minX) * UNITS_PER_MILE) + PADDING_UNITS,
     Math.round((y - box.minY) * UNITS_PER_MILE) + PADDING_UNITS,
   ];
+  // Each line's points are flattened to [x0, y0, x1, y1, ...].
+  const flatLines = lines.map((line) => ({ ...line, points: line.points.flatMap(toUnits) }));
 
   return {
     width: Math.round((box.maxX - box.minX) * UNITS_PER_MILE) + 2 * PADDING_UNITS,
     height: Math.round((box.maxY - box.minY) * UNITS_PER_MILE) + 2 * PADDING_UNITS,
     origin: toUnits([0, 0]),
+    middleX: middleX(flatLines.map((line) => line.points)),
     southUp,
     totals: {
       runs: runs.length,
@@ -61,8 +86,7 @@ export function buildEmblem({ runs, routes, origin, southUp = false }) {
       firstDate: inDateOrder[0]?.date ?? "",
       lastDate: inDateOrder[inDateOrder.length - 1]?.date ?? "",
     },
-    // Each line's points are flattened to [x0, y0, x1, y1, ...].
-    lines: lines.map((line) => ({ ...line, points: line.points.flatMap(toUnits) })),
+    lines: flatLines,
   };
 }
 

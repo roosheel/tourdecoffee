@@ -13,10 +13,17 @@ export function EmblemDrawing({ emblem, canvasRef, originRef }) {
   // Hold the drawing's shape before the data arrives, so nothing jumps.
   if (!emblem) return <div className="emblem emblem--loading" aria-hidden="true" />;
 
-  const { totals, origin, width, height } = emblem;
+  const { totals, origin, middleX, width, height } = emblem;
 
   return (
-    <div className="emblem" style={{ aspectRatio: `${width} / ${height}` }}>
+    <div
+      className="emblem"
+      style={{
+        aspectRatio: `${width} / ${height}`,
+        // Center on where most runs go, not on the frame's outer edges.
+        translate: percent(width / 2 - middleX, width),
+      }}
+    >
       <canvas
         ref={canvasRef}
         className="emblem__canvas"
