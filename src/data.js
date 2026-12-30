@@ -1,4 +1,4 @@
-// Auto-synced from Strava — last updated 2026-12-30T13:09:54.374Z
+// Auto-synced from Strava — last updated 2026-12-30T13:15:16.233Z
 // Manual annotations: edit src/annotations.json and re-run `npm run sync`
 // Route geometry lives in public/routes.json (loaded lazily by the map).
 // Club facts that are not Strava data (schedule, links, meeting point)
@@ -37,8 +37,8 @@ export const runs = [
       -73.9862
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "tattebakery",
+    "website": "https://tattebakery.com"
   },
   {
     "id": 221,
@@ -54,8 +54,8 @@ export const runs = [
       -73.97512
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "watchhouse",
+    "website": "https://watchhouse.com"
   },
   {
     "id": 220,
@@ -72,7 +72,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.bazucoffee.com/"
   },
   {
     "id": 219,
@@ -88,8 +88,8 @@ export const runs = [
       -73.93223
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "littleflowercafe",
+    "website": "https://littleflower.nyc/"
   },
   {
     "id": 218,
@@ -105,8 +105,8 @@ export const runs = [
       -73.96791
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "groundcentral",
+    "website": "https://www.groundcentral.com/"
   },
   {
     "id": 217,
@@ -123,7 +123,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://amant.org/visit/cafe-bookstore"
   },
   {
     "id": 216,
@@ -173,8 +173,8 @@ export const runs = [
       -73.97277
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "somedaysbakery",
+    "website": "https://www.somedaysbakery.com"
   },
   {
     "id": 213,
@@ -190,8 +190,8 @@ export const runs = [
       -73.99132
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "poeticacoffee",
+    "website": "https://www.poeticacoffee.com"
   },
   {
     "id": 212,
@@ -207,8 +207,8 @@ export const runs = [
       -73.99872
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "papersonscafe",
+    "website": "https://www.papersonscafe.com"
   },
   {
     "id": 211,
@@ -242,7 +242,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://bunnybrocoffee.com/"
   },
   {
     "id": 209,
@@ -258,7 +258,7 @@ export const runs = [
       -73.9611
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "villager_ny",
     "website": ""
   },
   {
@@ -275,8 +275,8 @@ export const runs = [
       -73.94838
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "kaafinyc",
+    "website": "https://www.kaafiny.com/"
   },
   {
     "id": 207,
@@ -293,7 +293,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://10000coffee.com"
   },
   {
     "id": 206,
@@ -309,7 +309,7 @@ export const runs = [
       -73.83197
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "naisnow.usa",
     "website": ""
   },
   {
@@ -326,8 +326,8 @@ export const runs = [
       -73.96902
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "watchhouse",
+    "website": "https://watchhouse.com"
   },
   {
     "id": 204,
@@ -344,7 +344,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.thebakeryroomnyc.com"
   },
   {
     "id": 203,
@@ -361,7 +361,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.overflowcoffee.nyc"
   },
   {
     "id": 202,
@@ -377,8 +377,8 @@ export const runs = [
       -74.00715
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "lacabracoffee",
+    "website": "https://us.lacabra.com/"
   },
   {
     "id": 201,
@@ -394,8 +394,8 @@ export const runs = [
       -73.97941
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "solidstatecoffeenyc",
+    "website": "https://solidstatecoffee.com/"
   },
   {
     "id": 200,
@@ -429,7 +429,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.heavenlyrest.org/"
   },
   {
     "id": 198,
@@ -445,8 +445,8 @@ export const runs = [
       -73.99183
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "buddybuddy",
+    "website": "https://us.buddybuddy.co/"
   },
   {
     "id": 197,
@@ -462,8 +462,8 @@ export const runs = [
       -74.00975
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "noplatescoffee",
+    "website": "https://noplates.coffee"
   },
   {
     "id": 196,
@@ -479,8 +479,8 @@ export const runs = [
       -73.99598
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "lacabracoffee",
+    "website": "https://us.lacabra.com/"
   },
   {
     "id": 195,
@@ -497,7 +497,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://legaz.cafe"
   },
   {
     "id": 194,
@@ -564,8 +564,8 @@ export const runs = [
       -73.955
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "radiobakerynyc",
+    "website": "https://www.radiobakery.nyc/"
   },
   {
     "id": 190,
@@ -598,7 +598,7 @@ export const runs = [
       -74.00213
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "dripdropcafe",
     "website": ""
   },
   {
@@ -616,7 +616,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.cafeintegral.com/"
   },
   {
     "id": 187,
@@ -632,8 +632,8 @@ export const runs = [
       -73.95964
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "nickandsonsbakery",
+    "website": "https://www.nickandsonsbakery.com"
   },
   {
     "id": 186,
@@ -649,8 +649,8 @@ export const runs = [
       -74.00116
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "manjulcoffee",
+    "website": "https://manjul.co/"
   },
   {
     "id": 185,
@@ -667,7 +667,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.lafarinecafe.com"
   },
   {
     "id": 184,
@@ -700,7 +700,7 @@ export const runs = [
       -73.95438
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "hutchandwaldo",
     "website": ""
   },
   {
@@ -717,8 +717,8 @@ export const runs = [
       -73.96577
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "ralphscoffee",
+    "website": "https://www.ralphlauren.com/ralphs-coffee-feat"
   },
   {
     "id": 181,
@@ -785,8 +785,8 @@ export const runs = [
       -73.99115
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "libraebakery",
+    "website": "https://www.libraebakery.com/"
   },
   {
     "id": 177,
@@ -802,7 +802,7 @@ export const runs = [
       -73.99717
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "cafediemnyc",
     "website": ""
   },
   {
@@ -836,8 +836,8 @@ export const runs = [
       -73.98939
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "devocionusa",
+    "website": "https://www.devocion.com/"
   },
   {
     "id": 174,
@@ -853,8 +853,8 @@ export const runs = [
       -73.94561
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "littleflowercafe",
+    "website": "https://littleflower.nyc/"
   },
   {
     "id": 173,
@@ -870,8 +870,8 @@ export const runs = [
       -73.9557
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "787coffee",
+    "website": "https://www.787coffee.com/"
   },
   {
     "id": 172,
@@ -887,8 +887,8 @@ export const runs = [
       -73.99256
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "tattebakery",
+    "website": "https://tattebakery.com"
   },
   {
     "id": 171,
@@ -904,7 +904,7 @@ export const runs = [
       -73.98476
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "taikii__cafe_les",
     "website": ""
   },
   {
@@ -921,7 +921,7 @@ export const runs = [
       -73.97148
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "remi.nyc",
     "website": ""
   },
   {
@@ -938,7 +938,7 @@ export const runs = [
       -74.00383
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "asano.nyc",
     "website": ""
   },
   {
@@ -955,8 +955,8 @@ export const runs = [
       -73.98195
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "smorbakery.nyc",
+    "website": "https://www.smorbakerynyc.com/"
   },
   {
     "id": 167,
@@ -972,8 +972,8 @@ export const runs = [
       -73.99599
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "lacabracoffee",
+    "website": "https://us.lacabra.com/"
   },
   {
     "id": 166,
@@ -990,7 +990,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.lappartement4f.com"
   },
   {
     "id": 165,
@@ -1040,8 +1040,8 @@ export const runs = [
       -73.96626
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "qahwah_house",
+    "website": "https://qahwahhouse.com/"
   },
   {
     "id": 162,
@@ -1057,8 +1057,8 @@ export const runs = [
       -73.96455
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "bluebottlecoffee",
+    "website": "https://bluebottlecoffee.com/"
   },
   {
     "id": 161,
@@ -1074,8 +1074,8 @@ export const runs = [
       -73.96809
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "canyoncoffee",
+    "website": "https://canyoncoffee.co/"
   },
   {
     "id": 160,
@@ -1091,8 +1091,8 @@ export const runs = [
       -73.98785
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "poeticacoffee",
+    "website": "https://www.poeticacoffee.com"
   },
   {
     "id": 159,
@@ -1108,7 +1108,7 @@ export const runs = [
       -73.99762
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "diljanbakery",
     "website": ""
   },
   {
@@ -1125,7 +1125,7 @@ export const runs = [
       -73.99532
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "dreamers.nyc",
     "website": ""
   },
   {
@@ -1142,8 +1142,8 @@ export const runs = [
       -74.00661
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "voyagerespresso",
+    "website": "https://voyagerespresso.com"
   },
   {
     "id": 156,
@@ -1227,7 +1227,7 @@ export const runs = [
       -73.96395
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "malta_coffeenyc",
     "website": ""
   },
   {
@@ -1261,8 +1261,8 @@ export const runs = [
       -73.95128
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "themonkeycup",
+    "website": "https://www.themonkeycup.com/"
   },
   {
     "id": 149,
@@ -1278,8 +1278,8 @@ export const runs = [
       -74.00215
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "ansacoffeenyc",
+    "website": "https://www.ansa.coffee"
   },
   {
     "id": 148,
@@ -1312,7 +1312,7 @@ export const runs = [
       -74.00193
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "sawadacoffee",
     "website": ""
   },
   {
@@ -1329,8 +1329,8 @@ export const runs = [
       -73.99005
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "hanisbakerynyc",
+    "website": "https://www.hanisnyc.com/"
   },
   {
     "id": 145,
@@ -1380,8 +1380,8 @@ export const runs = [
       -73.97749
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "watchhouse",
+    "website": "https://watchhouse.com"
   },
   {
     "id": 142,
@@ -1397,8 +1397,8 @@ export const runs = [
       -73.98629
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "somedaysbakery",
+    "website": "https://www.somedaysbakery.com"
   },
   {
     "id": 141,
@@ -1414,8 +1414,8 @@ export const runs = [
       -73.93196
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "seycoffee",
+    "website": "https://www.seycoffee.com/"
   },
   {
     "id": 140,
@@ -1431,8 +1431,8 @@ export const runs = [
       -73.99464
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "gasolinealleycoffee",
+    "website": "https://www.gasolinealleycoffee.com"
   },
   {
     "id": 139,
@@ -1449,7 +1449,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://nowornevercoffee.com"
   },
   {
     "id": 138,
@@ -1482,8 +1482,8 @@ export const runs = [
       -73.99343
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "foreigner.nyc",
+    "website": "https://foreigner.nyc"
   },
   {
     "id": 136,
@@ -1499,8 +1499,8 @@ export const runs = [
       -73.98547
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "birdandbranchnyc",
+    "website": "https://birdandbranch.com/"
   },
   {
     "id": 135,
@@ -1516,8 +1516,8 @@ export const runs = [
       -74.01063
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "tobysestatecoffee",
+    "website": "https://tobysestate.com"
   },
   {
     "id": 134,
@@ -1534,7 +1534,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.milkweedstudio.co"
   },
   {
     "id": 133,
@@ -1550,8 +1550,8 @@ export const runs = [
       -73.95503
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "radiobakerynyc",
+    "website": "https://www.radiobakery.nyc/"
   },
   {
     "id": 132,
@@ -1568,7 +1568,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.stjardimnyc.com"
   },
   {
     "id": 131,
@@ -1584,8 +1584,8 @@ export const runs = [
       -73.97382
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "blackfoxcoffeeco",
+    "website": "https://blackfoxcoffee.com"
   },
   {
     "id": 130,
@@ -1602,7 +1602,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "http://www.saycoffee.us"
   },
   {
     "id": 129,
@@ -1618,8 +1618,8 @@ export const runs = [
       -74.00667
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "remi.nyc",
+    "website": "https://www.reminyc.com/"
   },
   {
     "id": 128,
@@ -1653,7 +1653,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://irvingfarmcoffee.com"
   },
   {
     "id": 126,
@@ -1670,7 +1670,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.abraconyc.com/"
   },
   {
     "id": 125,
@@ -1703,8 +1703,8 @@ export const runs = [
       -73.9959
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "lacabracoffee",
+    "website": "https://us.lacabra.com/"
   },
   {
     "id": 123,
@@ -1720,8 +1720,8 @@ export const runs = [
       -73.94469
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "manhattanvillecoffee",
+    "website": "https://www.manhattanvillecoffee.com"
   },
   {
     "id": 122,
@@ -1737,8 +1737,8 @@ export const runs = [
       -73.99212
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "stumptowncoffee",
+    "website": "https://www.stumptowncoffee.com"
   },
   {
     "id": 121,
@@ -1754,8 +1754,8 @@ export const runs = [
       -73.97765
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "watchhouse",
+    "website": "https://watchhouse.com"
   },
   {
     "id": 120,
@@ -1771,8 +1771,8 @@ export const runs = [
       -73.93244
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "seycoffee",
+    "website": "https://www.seycoffee.com/"
   },
   {
     "id": 119,
@@ -1822,7 +1822,7 @@ export const runs = [
       -73.9593
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "rhythmzeronyc",
     "website": ""
   },
   {
@@ -1857,7 +1857,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.lappartement4f.com"
   },
   {
     "id": 114,
@@ -1890,8 +1890,8 @@ export const runs = [
       -73.99133
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "supermoonbakehouse",
+    "website": "https://www.supermoonbakehouse.com/"
   },
   {
     "id": 112,
@@ -3234,7 +3234,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://thecafe.tech.cornell.edu"
   },
   {
     "id": 33,
