@@ -24,7 +24,7 @@ const ZOOM = 0.1;
 function Pitch() {
   return (
     <div className="pitch">
-      <p className="label">NYC run club, est. whenever</p>
+      <p className="label">NYC run club, est. 2024</p>
       <p className="pitch__lede">
         <span>Meet at the Apple Store on 5th Ave at 6:30&nbsp;AM.</span>{" "}
         <span>Bring your friends.</span>
