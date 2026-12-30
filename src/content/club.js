@@ -18,14 +18,14 @@ const PACE_MINUTES = 10;
 export const USUAL_PACE = `${PACE_MINUTES} min/mi`;
 export const TIME_ZONE = "America/New_York";
 
-// Weekly slots. `weekday` is 0 for Sunday to 6 for Saturday. A slot with
-// no weekday (the theme runs) is listed on the page but is never offered
-// as "the next usual run", because its date is not fixed.
+// Weekly slots. `weekday` is 0 for Sunday to 6 for Saturday. An `occasional`
+// slot is marked TBD in the week strip but is never offered as "the next
+// usual run", because it does not happen every week.
 export const SCHEDULE = [
   { weekday: 1, day: "Monday", time: "6:30am", hour: 6, minute: 30 },
   { weekday: 3, day: "Wednesday", time: "6:30am", hour: 6, minute: 30 },
-  { weekday: 5, day: "Friday", time: "7:30am", hour: 7, minute: 30 },
-  { day: "Select Sundays", time: "varies", theme: true },
+  { weekday: 5, day: "Friday", occasional: true },
+  { weekday: 0, day: "Sunday", occasional: true },
 ];
 
 // Figures in the About section that do not come from the run data.

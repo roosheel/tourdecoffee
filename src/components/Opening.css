@@ -293,6 +293,13 @@
   margin-top: var(--space-3);
 }
 
+/* On a laptop screen the name shrinks so the whole column fits. */
+@media (max-height: 54rem) {
+  .opening--split .opening__title img {
+    width: min(22rem, 100%, 28svh);
+  }
+}
+
 /* The line that explains the drawing needs a taller screen. */
 @media (max-height: 50rem) {
   .opening--split .tally__note {

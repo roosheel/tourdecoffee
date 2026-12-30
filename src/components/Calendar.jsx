@@ -194,7 +194,7 @@ export default function Calendar() {
       <MonthRuns view={view} />
 
       <p className="calendar__note">
-        Theme runs happen on select Sundays and the time varies, so they are not on the calendar
+        Friday and Sunday runs are occasional and the time varies, so they are not on the calendar
         until they are run.
       </p>
     </div>

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef } from "react";
 import CrewPhotos from "./CrewPhotos";
 import { EmblemDrawing, EmblemTally } from "./Emblem";
 import NextRun from "./NextRun";
+import WeekStrip from "./WeekStrip";
 import { useEmblem } from "../hooks/useEmblem";
 import { useMediaQuery } from "../hooks/useMediaQuery";
 import { useScrollProgress } from "../hooks/useScrollProgress";
@@ -29,6 +30,7 @@ function Pitch() {
         <span>Meet at the Apple Store on 5th Ave at 6:30&nbsp;AM.</span>{" "}
         <span>Bring your friends.</span>
       </p>
+      <WeekStrip />
       <NextRun />
       <div className="pitch__actions">
         <a className="btn" href={LINKS.strava} target="_blank" rel="noopener noreferrer">

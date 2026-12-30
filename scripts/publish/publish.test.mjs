@@ -26,7 +26,7 @@ test("scheduleLines groups days that share a start time", () => {
     { weekday: 1, day: "Monday", time: "6:30am" },
     { weekday: 3, day: "Wednesday", time: "6:30am" },
     { weekday: 5, day: "Friday", time: "7:30am" },
-    { day: "Select Sundays", time: "varies" },
+    { weekday: 0, day: "Sunday", occasional: true },
   ];
   assert.deepEqual(scheduleLines(schedule), ["MON + WED 6:30AM", "FRI 7:30AM"]);
 });
