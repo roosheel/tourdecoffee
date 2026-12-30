@@ -1,6 +1,13 @@
-import { groupRunsByShop } from "./shops";
+import { groupRunsByShop } from "./shops.js";
 
 const TOP_N = 5;
+
+/** Seconds as "52 min", or "1 hr 4 min" from an hour up. */
+export function formatDuration(seconds) {
+  const minutes = Math.round(seconds / 60);
+  if (minutes < 60) return `${minutes} min`;
+  return `${Math.floor(minutes / 60)} hr ${minutes % 60} min`;
+}
 
 /**
  * Records and rankings for the stats section, derived from the run list.
@@ -8,7 +15,7 @@ const TOP_N = 5;
  */
 export function summarizeRuns(runs) {
   const totalMiles = runs.reduce((sum, run) => sum + run.distance, 0);
-  const byDistance = [...runs].sort((a, b) => b.distance - a.distance);
+  const totalTime = runs.reduce((sum, run) => sum + run.movingTime, 0);
   const shops = groupRunsByShop(runs);
 
   const hoodCounts = new Map();
@@ -18,8 +25,8 @@ export function summarizeRuns(runs) {
 
   return {
     avgDistance: (totalMiles / runs.length).toFixed(1),
-    longest: byDistance[0],
-    shortest: byDistance[byDistance.length - 1],
+    avgTime: formatDuration(totalTime / runs.length),
+    longest: runs.reduce((best, run) => (run.distance > best.distance ? run : best)),
     mostVisited: shops
       .map((shop) => ({ name: shop.name, count: shop.runs.length }))
       .sort((a, b) => b.count - a.count)

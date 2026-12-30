@@ -1,4 +1,4 @@
-// Auto-synced from Strava — last updated 2026-12-30T13:15:16.233Z
+// Auto-synced from Strava — last updated 2026-12-30T14:01:08.287Z
 // Manual annotations: edit src/annotations.json and re-run `npm run sync`
 // Route geometry lives in public/routes.json (loaded lazily by the map).
 // Club facts that are not Strava data (schedule, links, meeting point)
@@ -13,6 +13,7 @@ export const runs = [
     "name": "Tour de Coffee: Harbour Kafe",
     "hood": "",
     "distance": 5.8,
+    "movingTime": 3480,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -30,6 +31,7 @@ export const runs = [
     "name": "Tour de Coffee: Tatte Bakery & Cafe | Gramercy",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 2162,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -47,6 +49,7 @@ export const runs = [
     "name": "Tour de Coffee: WatchHouse Chrysler Building",
     "hood": "",
     "distance": 3.8,
+    "movingTime": 2266,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -64,6 +67,7 @@ export const runs = [
     "name": "Tour de Coffee: BAZU! by Superwow Coffee",
     "hood": "",
     "distance": 4,
+    "movingTime": 2392,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -81,6 +85,7 @@ export const runs = [
     "name": "Tour de Coffee: Little Flower Cafe",
     "hood": "",
     "distance": 3.7,
+    "movingTime": 2225,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -98,6 +103,7 @@ export const runs = [
     "name": "Tour de Coffee: Ground Central Coffee Company",
     "hood": "",
     "distance": 4.5,
+    "movingTime": 2719,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -115,6 +121,7 @@ export const runs = [
     "name": "Tour de Coffee: Kis Café & Books",
     "hood": "",
     "distance": 5.4,
+    "movingTime": 3225,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -132,6 +139,7 @@ export const runs = [
     "name": "Tour de Coffee: LOKL Cafe SoHo",
     "hood": "",
     "distance": 5.6,
+    "movingTime": 3363,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -149,6 +157,7 @@ export const runs = [
     "name": "Tour de Coffee: Acro 🌧️",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 2137,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -166,6 +175,7 @@ export const runs = [
     "name": "Tour de Coffee: Somedays Bakery - Midtown",
     "hood": "",
     "distance": 3.5,
+    "movingTime": 2107,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -183,6 +193,7 @@ export const runs = [
     "name": "Tour de Coffee: Poetica Coffee",
     "hood": "",
     "distance": 4.2,
+    "movingTime": 2357,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -200,6 +211,7 @@ export const runs = [
     "name": "Tour de Coffee: Paper Sons Cafe",
     "hood": "",
     "distance": 3.9,
+    "movingTime": 2289,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -217,6 +229,7 @@ export const runs = [
     "name": "Tour de Coffee: Embriago Coffee",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 3404,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -234,6 +247,7 @@ export const runs = [
     "name": "Tour de Coffee: Bunny&Bro Coffee",
     "hood": "",
     "distance": 3.4,
+    "movingTime": 2092,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -251,6 +265,7 @@ export const runs = [
     "name": "Tour de Coffee: Villager",
     "hood": "",
     "distance": 8.4,
+    "movingTime": 4841,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -268,6 +283,7 @@ export const runs = [
     "name": "Tour de Coffee: Kaafi by Chaiguy",
     "hood": "",
     "distance": 5.6,
+    "movingTime": 3385,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -285,6 +301,7 @@ export const runs = [
     "name": "Tour de Coffee: Ten Thousand Coffee",
     "hood": "",
     "distance": 3.1,
+    "movingTime": 1970,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -302,6 +319,7 @@ export const runs = [
     "name": "Tour de Coffee: NaiSnow Tea and Bakery (Flushing)",
     "hood": "",
     "distance": 10.2,
+    "movingTime": 6598,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -319,6 +337,7 @@ export const runs = [
     "name": "Tour de Coffee: WatchHouse Midtown East",
     "hood": "",
     "distance": 3.3,
+    "movingTime": 2093,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -336,6 +355,7 @@ export const runs = [
     "name": "Tour de Coffee: The Bakery Room",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 2017,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -353,6 +373,7 @@ export const runs = [
     "name": "Tour de Coffee: Overflow Coffee",
     "hood": "",
     "distance": 2.8,
+    "movingTime": 1649,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -370,6 +391,7 @@ export const runs = [
     "name": "Tour de Coffee: La Cabra",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 1963,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -387,6 +409,7 @@ export const runs = [
     "name": "Tour de Coffee: Solid State Coffee",
     "hood": "",
     "distance": 10.7,
+    "movingTime": 6311,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -404,6 +427,7 @@ export const runs = [
     "name": "Tour de Coffee: REGULAR NYC",
     "hood": "",
     "distance": 4.8,
+    "movingTime": 2882,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -421,6 +445,7 @@ export const runs = [
     "name": "Tour de Coffee: Church of Heavenly Rest Café",
     "hood": "",
     "distance": 6,
+    "movingTime": 3920,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -438,6 +463,7 @@ export const runs = [
     "name": "Tour de Coffee: BUDDY BUDDY · Nut Butter Coffee Bar",
     "hood": "",
     "distance": 3.4,
+    "movingTime": 1955,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -455,6 +481,7 @@ export const runs = [
     "name": "Tour de Coffee: No Plates Coffee",
     "hood": "",
     "distance": 4.4,
+    "movingTime": 2784,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -472,6 +499,7 @@ export const runs = [
     "name": "Tour de Coffee: La Cabra",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 1916,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -489,6 +517,7 @@ export const runs = [
     "name": "Tour de Coffee: le gaz",
     "hood": "",
     "distance": 4.7,
+    "movingTime": 2709,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -506,6 +535,7 @@ export const runs = [
     "name": "Tour de Coffee: FIFTH SQUARE",
     "hood": "",
     "distance": 7.6,
+    "movingTime": 4396,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -523,6 +553,7 @@ export const runs = [
     "name": "Tour de Coffee: The Mandarin",
     "hood": "",
     "distance": 5.2,
+    "movingTime": 3264,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -540,6 +571,7 @@ export const runs = [
     "name": "Tour de Coffee: Moon Coffee Lab",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 1914,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -557,6 +589,7 @@ export const runs = [
     "name": "Tour de Coffee: Radio bakery",
     "hood": "",
     "distance": 5.4,
+    "movingTime": 3224,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -574,6 +607,7 @@ export const runs = [
     "name": "Tour de Coffee: Da Capo Aperitivo e Caffè",
     "hood": "",
     "distance": 4.1,
+    "movingTime": 2534,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -591,6 +625,7 @@ export const runs = [
     "name": "Tour de Coffee: Drip Drop Café",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 2811,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -608,6 +643,7 @@ export const runs = [
     "name": "Tour de Coffee: Café Integral",
     "hood": "",
     "distance": 3.6,
+    "movingTime": 2126,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -625,6 +661,7 @@ export const runs = [
     "name": "Tour de Coffee: Nick + Sons Bakery",
     "hood": "",
     "distance": 5,
+    "movingTime": 3259,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -642,6 +679,7 @@ export const runs = [
     "name": "Tour de Coffee: Manjul Coffee & Clothing",
     "hood": "",
     "distance": 4.4,
+    "movingTime": 2526,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -659,6 +697,7 @@ export const runs = [
     "name": "Tour de Coffee: La Farine Pâtisserie et Café",
     "hood": "",
     "distance": 3.3,
+    "movingTime": 2118,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -676,6 +715,7 @@ export const runs = [
     "name": "Tour de Coffee: on Broome",
     "hood": "",
     "distance": 7.4,
+    "movingTime": 4495,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -693,6 +733,7 @@ export const runs = [
     "name": "Tour de Coffee: Hutch and Waldo",
     "hood": "",
     "distance": 5.3,
+    "movingTime": 3143,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -710,6 +751,7 @@ export const runs = [
     "name": "Tour de Coffee: Ralph's Coffee",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 2005,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -727,6 +769,7 @@ export const runs = [
     "name": "Tour de Coffee: Fast Times",
     "hood": "",
     "distance": 7.8,
+    "movingTime": 4825,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -744,6 +787,7 @@ export const runs = [
     "name": "Tour de Coffee: Dell'Aria - Italian Love for Coffee",
     "hood": "",
     "distance": 4.2,
+    "movingTime": 2623,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -761,6 +805,7 @@ export const runs = [
     "name": "Tour de Coffee: Harbour Kafe",
     "hood": "",
     "distance": 6.4,
+    "movingTime": 3932,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -778,6 +823,7 @@ export const runs = [
     "name": "Tour de Coffee: Librae Bakery",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 1888,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -795,6 +841,7 @@ export const runs = [
     "name": "Tour de Coffee: Cafe Diem NYC",
     "hood": "",
     "distance": 6.9,
+    "movingTime": 4168,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -812,6 +859,7 @@ export const runs = [
     "name": "Tour de Coffee: Red Beard Coffee & Bakery",
     "hood": "",
     "distance": 4.4,
+    "movingTime": 2616,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -829,6 +877,7 @@ export const runs = [
     "name": "Tour de Coffee: Devoción",
     "hood": "",
     "distance": 3.3,
+    "movingTime": 2016,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -846,6 +895,7 @@ export const runs = [
     "name": "Tour de Coffee: Little Flower Cafe 🌺",
     "hood": "",
     "distance": 4.4,
+    "movingTime": 2680,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -863,6 +913,7 @@ export const runs = [
     "name": "Tour de Coffee: 787 Coffee",
     "hood": "",
     "distance": 3.4,
+    "movingTime": 1981,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -880,6 +931,7 @@ export const runs = [
     "name": "Tour de Coffee: Tatte Bakery & Cafe | Gramercy",
     "hood": "",
     "distance": 4.1,
+    "movingTime": 2451,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -897,6 +949,7 @@ export const runs = [
     "name": "Tour de Coffee: Taikii Cafe",
     "hood": "",
     "distance": 5.2,
+    "movingTime": 3249,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -914,6 +967,7 @@ export const runs = [
     "name": "Tour de Coffee: Remi43 Flower & Coffee 🌧️",
     "hood": "",
     "distance": 3.7,
+    "movingTime": 2434,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -931,6 +985,7 @@ export const runs = [
     "name": "Tour de Coffee: Asano x Petit Dough",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 1988,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -948,6 +1003,7 @@ export const runs = [
     "name": "Tour de Coffee: Smør Bakery",
     "hood": "",
     "distance": 7.6,
+    "movingTime": 4903,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -965,6 +1021,7 @@ export const runs = [
     "name": "Tour de Coffee: La Cabra",
     "hood": "",
     "distance": 3.1,
+    "movingTime": 1915,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -982,6 +1039,7 @@ export const runs = [
     "name": "Tour de Coffee: L’Appartement 4F",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 1964,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -999,6 +1057,7 @@ export const runs = [
     "name": "Tour de Coffee: King's Street Coffee",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 2109,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1016,6 +1075,7 @@ export const runs = [
     "name": "Tour de Coffee: Espresso Bar ,,Tiger”",
     "hood": "",
     "distance": 5,
+    "movingTime": 3135,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1033,6 +1093,7 @@ export const runs = [
     "name": "Tour de Coffee: Qahwah House - Broadway",
     "hood": "",
     "distance": 3.7,
+    "movingTime": 2218,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1050,6 +1111,7 @@ export const runs = [
     "name": "Tour de Coffee: Blue Bottle Coffee",
     "hood": "",
     "distance": 5,
+    "movingTime": 4078,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1067,6 +1129,7 @@ export const runs = [
     "name": "Tour de Coffee: Canyon Coffee",
     "hood": "",
     "distance": 6.9,
+    "movingTime": 4218,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1084,6 +1147,7 @@ export const runs = [
     "name": "Tour de Coffee: Poetica Coffee",
     "hood": "",
     "distance": 4.6,
+    "movingTime": 2951,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1101,6 +1165,7 @@ export const runs = [
     "name": "Tour de Coffee: Diljān Bakery",
     "hood": "",
     "distance": 6.3,
+    "movingTime": 3646,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1118,6 +1183,7 @@ export const runs = [
     "name": "Tour de Coffee: Dreamers Coffee House",
     "hood": "",
     "distance": 7.2,
+    "movingTime": 4459,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1135,6 +1201,7 @@ export const runs = [
     "name": "Tour de Coffee: Voyager Espresso",
     "hood": "",
     "distance": 5.4,
+    "movingTime": 3245,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1152,6 +1219,7 @@ export const runs = [
     "name": "Tour de Coffee: Harbour Kafe",
     "hood": "",
     "distance": 10.7,
+    "movingTime": 7030,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1169,6 +1237,7 @@ export const runs = [
     "name": "Tour de Coffee turns 2 —-> WatchHouse 5th Ave.",
     "hood": "",
     "distance": 3.3,
+    "movingTime": 1969,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1186,6 +1255,7 @@ export const runs = [
     "name": "Tour de Coffee: Lily's Roasters",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 2103,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1203,6 +1273,7 @@ export const runs = [
     "name": "Tour de Coffee: Embriago Coffee",
     "hood": "",
     "distance": 3.7,
+    "movingTime": 2636,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1220,6 +1291,7 @@ export const runs = [
     "name": "Tour de Coffee: Malta Coffee",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 2236,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1237,6 +1309,7 @@ export const runs = [
     "name": "Tour de Coffee: Monoblend Coffee",
     "hood": "",
     "distance": 4.2,
+    "movingTime": 2577,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1254,6 +1327,7 @@ export const runs = [
     "name": "Tour de Coffee: The Monkey Cup",
     "hood": "",
     "distance": 3.5,
+    "movingTime": 2091,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1271,6 +1345,7 @@ export const runs = [
     "name": "Tour de Coffee: ansā Micro Coffee Roastery",
     "hood": "",
     "distance": 9.1,
+    "movingTime": 5433,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1288,6 +1363,7 @@ export const runs = [
     "name": "Tour de Coffee: Merriweather Coffee + Kitchen",
     "hood": "",
     "distance": 3.3,
+    "movingTime": 2139,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1305,6 +1381,7 @@ export const runs = [
     "name": "Tour de Coffee: Sawada Coffee",
     "hood": "",
     "distance": 5.8,
+    "movingTime": 3692,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1322,6 +1399,7 @@ export const runs = [
     "name": "Tour de Coffee: Hani’s bakery + café",
     "hood": "",
     "distance": 4.8,
+    "movingTime": 3044,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1339,6 +1417,7 @@ export const runs = [
     "name": "Tour de Coffee: Myhouse Coffee",
     "hood": "",
     "distance": 5.2,
+    "movingTime": 3343,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1356,6 +1435,7 @@ export const runs = [
     "name": "Tour de Coffee: Saint Michel: Cafe and Art",
     "hood": "",
     "distance": 7.1,
+    "movingTime": 4205,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1373,6 +1453,7 @@ export const runs = [
     "name": "Tour de Coffee: WatchHouse (Global Running Day with Shokz 🎧)",
     "hood": "",
     "distance": 2.8,
+    "movingTime": 2285,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1390,6 +1471,7 @@ export const runs = [
     "name": "Tour de Coffee: Somedays Bakery - Flatiron",
     "hood": "",
     "distance": 3.7,
+    "movingTime": 2345,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1407,6 +1489,7 @@ export const runs = [
     "name": "Tour de Coffee: SEY Coffee",
     "hood": "",
     "distance": 6.7,
+    "movingTime": 4310,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1424,6 +1507,7 @@ export const runs = [
     "name": "Tour de Coffee: Gasoline Alley Coffee",
     "hood": "",
     "distance": 4.9,
+    "movingTime": 2960,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1441,6 +1525,7 @@ export const runs = [
     "name": "Tour de Coffee: Now or Never Coffee",
     "hood": "",
     "distance": 4,
+    "movingTime": 2418,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1458,6 +1543,7 @@ export const runs = [
     "name": "Tour de Coffee: Caffe Paradiso",
     "hood": "",
     "distance": 3.9,
+    "movingTime": 2578,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1475,6 +1561,7 @@ export const runs = [
     "name": "Tour de Coffee: Foreigner NYC",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 3443,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1492,6 +1579,7 @@ export const runs = [
     "name": "Tour de Coffee: Bird & Branch Coffee Roasters",
     "hood": "",
     "distance": 3.1,
+    "movingTime": 2023,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1509,6 +1597,7 @@ export const runs = [
     "name": "Tour de Coffee: Toby’s Estate Coffee",
     "hood": "",
     "distance": 4.1,
+    "movingTime": 2366,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1526,6 +1615,7 @@ export const runs = [
     "name": "Tour de Coffee: Milkweed Studio",
     "hood": "",
     "distance": 7.9,
+    "movingTime": 4855,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1543,6 +1633,7 @@ export const runs = [
     "name": "Tour de Coffee: Radio Bakery",
     "hood": "",
     "distance": 5.2,
+    "movingTime": 3269,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1560,6 +1651,7 @@ export const runs = [
     "name": "Tour de Coffee: St Jardim",
     "hood": "",
     "distance": 5.3,
+    "movingTime": 3363,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1577,6 +1669,7 @@ export const runs = [
     "name": "Tour de Coffee: Black Fox Coffee",
     "hood": "",
     "distance": 4.4,
+    "movingTime": 2533,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1594,6 +1687,7 @@ export const runs = [
     "name": "Tour de Coffee: Say Coffee",
     "hood": "",
     "distance": 4.1,
+    "movingTime": 2571,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1611,6 +1705,7 @@ export const runs = [
     "name": "Tour de Coffee: Remi Flower & Coffee",
     "hood": "",
     "distance": 4.1,
+    "movingTime": 2629,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1628,6 +1723,7 @@ export const runs = [
     "name": "Tour de Coffee: St. George Boulangerie + MDS talk",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 1956,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1645,6 +1741,7 @@ export const runs = [
     "name": "Tour de Coffee: Irving Farm Coffee",
     "hood": "",
     "distance": 5.8,
+    "movingTime": 3430,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1662,6 +1759,7 @@ export const runs = [
     "name": "Tour de Coffee: Abraço",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 3554,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1679,6 +1777,7 @@ export const runs = [
     "name": "Tour de Coffee: Land To Sea",
     "hood": "",
     "distance": 7,
+    "movingTime": 4524,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1696,6 +1795,7 @@ export const runs = [
     "name": "Tour de Coffee: La Cabra",
     "hood": "",
     "distance": 4.9,
+    "movingTime": 3270,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1713,6 +1813,7 @@ export const runs = [
     "name": "Tour de Coffee: Manhattanville Coffee",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 3457,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1730,6 +1831,7 @@ export const runs = [
     "name": "Tour de Coffee: Stumptown Coffee Roasters",
     "hood": "",
     "distance": 1.1,
+    "movingTime": 686,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1747,6 +1849,7 @@ export const runs = [
     "name": "Tour de Coffee: WatchHouse 5th Ave.",
     "hood": "",
     "distance": 5.1,
+    "movingTime": 3192,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1764,6 +1867,7 @@ export const runs = [
     "name": "Tour de Coffee: SEY Coffee",
     "hood": "",
     "distance": 6,
+    "movingTime": 3506,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1781,6 +1885,7 @@ export const runs = [
     "name": "Tour de Coffee: Tuckshop NYC 🌧️",
     "hood": "",
     "distance": 4.2,
+    "movingTime": 2822,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1798,6 +1903,7 @@ export const runs = [
     "name": "Tour de Coffee: The Blue Light Speak Cheesy",
     "hood": "",
     "distance": 7.7,
+    "movingTime": 4819,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1815,6 +1921,7 @@ export const runs = [
     "name": "Tour de Coffee: RHYTHM ZERO | GREENPOINT",
     "hood": "",
     "distance": 1.4,
+    "movingTime": 1061,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1832,6 +1939,7 @@ export const runs = [
     "name": "Tour de Coffee: King's Street Coffee",
     "hood": "",
     "distance": 3.4,
+    "movingTime": 1938,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1849,6 +1957,7 @@ export const runs = [
     "name": "Tour de Coffee: L’Appartement 4F",
     "hood": "",
     "distance": 2.5,
+    "movingTime": 1663,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1866,6 +1975,7 @@ export const runs = [
     "name": "Tour de Coffee: The Mandarin",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 3374,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1883,6 +1993,7 @@ export const runs = [
     "name": "Tour de Coffee: Supermoon Bakehouse",
     "hood": "",
     "distance": 4.9,
+    "movingTime": 2979,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1900,6 +2011,7 @@ export const runs = [
     "name": "Tour de Coffee: Ferrane Bakery",
     "hood": "",
     "distance": 6.4,
+    "movingTime": 4331,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1917,6 +2029,7 @@ export const runs = [
     "name": "Tour de Coffee x Bombas: Georgie’s Cafe & Bar",
     "hood": "",
     "distance": 5.4,
+    "movingTime": 3688,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1934,6 +2047,7 @@ export const runs = [
     "name": "Tour de Coffee: Spongies Cafe",
     "hood": "",
     "distance": 4.8,
+    "movingTime": 2994,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1951,6 +2065,7 @@ export const runs = [
     "name": "Tour de Coffee: Stone Street Café",
     "hood": "",
     "distance": 5.7,
+    "movingTime": 3709,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1968,6 +2083,7 @@ export const runs = [
     "name": "Tour de Coffee: Artara Coffee (Cambodian)",
     "hood": "",
     "distance": 4.7,
+    "movingTime": 3084,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -1985,6 +2101,7 @@ export const runs = [
     "name": "Tour de Coffee: Cositas Café",
     "hood": "",
     "distance": 4,
+    "movingTime": 2653,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2002,6 +2119,7 @@ export const runs = [
     "name": "Tour de Coffee: Zeppola Bakery",
     "hood": "",
     "distance": 4,
+    "movingTime": 3106,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2019,6 +2137,7 @@ export const runs = [
     "name": "Tour de Coffee: Not As Bitter",
     "hood": "",
     "distance": 5.8,
+    "movingTime": 3779,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2036,6 +2155,7 @@ export const runs = [
     "name": "Tour de Coffee: Café Habibti",
     "hood": "",
     "distance": 5.7,
+    "movingTime": 3692,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2053,6 +2173,7 @@ export const runs = [
     "name": "Tour de Coffee: Château le Woof",
     "hood": "",
     "distance": 5.2,
+    "movingTime": 3543,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2070,6 +2191,7 @@ export const runs = [
     "name": "Tour de Coffee: SALSWEE",
     "hood": "",
     "distance": 3.6,
+    "movingTime": 2451,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2087,6 +2209,7 @@ export const runs = [
     "name": "Tour de Coffee: Thea",
     "hood": "",
     "distance": 6.3,
+    "movingTime": 3889,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2104,6 +2227,7 @@ export const runs = [
     "name": "Tour de Coffee: Dark Matter Coffee - Adios Amigos",
     "hood": "",
     "distance": 3.7,
+    "movingTime": 2633,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2121,6 +2245,7 @@ export const runs = [
     "name": "Tour de Coffee: St Kilda Coffee",
     "hood": "",
     "distance": 4.9,
+    "movingTime": 3182,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2138,6 +2263,7 @@ export const runs = [
     "name": "Tour de Coffee: La Cabra 🐐",
     "hood": "",
     "distance": 3.5,
+    "movingTime": 2112,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2155,6 +2281,7 @@ export const runs = [
     "name": "Tour de Coffee: Kora",
     "hood": "",
     "distance": 3.5,
+    "movingTime": 2660,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2172,6 +2299,7 @@ export const runs = [
     "name": "Tour de Coffee: Do Not Feed Alligators 🐊",
     "hood": "",
     "distance": 5.7,
+    "movingTime": 3895,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2189,6 +2317,7 @@ export const runs = [
     "name": "Tour de Coffee: La Tazza D'Oro NYC",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 3576,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2206,6 +2335,7 @@ export const runs = [
     "name": "Tour de Coffee: Manjul Coffee & Clothing",
     "hood": "",
     "distance": 4.2,
+    "movingTime": 2846,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2223,6 +2353,7 @@ export const runs = [
     "name": "Tour de Coffee: Rosetta Bakery",
     "hood": "",
     "distance": 5.3,
+    "movingTime": 3433,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2240,6 +2371,7 @@ export const runs = [
     "name": "Tour de Coffee: Little Flower Cafe 🌧️",
     "hood": "",
     "distance": 4.2,
+    "movingTime": 2672,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2257,6 +2389,7 @@ export const runs = [
     "name": "Tour de Coffee: Verse",
     "hood": "",
     "distance": 5.3,
+    "movingTime": 3448,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2274,6 +2407,7 @@ export const runs = [
     "name": "Tour de Coffee: KIJITORA",
     "hood": "",
     "distance": 5.4,
+    "movingTime": 3354,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2291,6 +2425,7 @@ export const runs = [
     "name": "Tour de Coffee: Librae Bakery",
     "hood": "",
     "distance": 5.6,
+    "movingTime": 3555,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2308,6 +2443,7 @@ export const runs = [
     "name": "Tour de Coffee: Slate Cafe Upper West Side",
     "hood": "",
     "distance": 5.8,
+    "movingTime": 3604,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2325,6 +2461,7 @@ export const runs = [
     "name": "Tour de Coffee: SEY Coffee",
     "hood": "",
     "distance": 5.7,
+    "movingTime": 3449,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2342,6 +2479,7 @@ export const runs = [
     "name": "Tour de Coffee: LPQ",
     "hood": "",
     "distance": 2.6,
+    "movingTime": 1698,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2359,6 +2497,7 @@ export const runs = [
     "name": "Tour de Coffee: Julien Boulangerie",
     "hood": "",
     "distance": 3.1,
+    "movingTime": 1948,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2376,6 +2515,7 @@ export const runs = [
     "name": "Tour de Coffee: Gold coffee",
     "hood": "",
     "distance": 3,
+    "movingTime": 1878,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2393,6 +2533,7 @@ export const runs = [
     "name": "Tour de Coffee: Gem Home",
     "hood": "",
     "distance": 5.6,
+    "movingTime": 3151,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2410,6 +2551,7 @@ export const runs = [
     "name": "Tour de Coffee: Solid State Coffee",
     "hood": "",
     "distance": 5.7,
+    "movingTime": 3596,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2427,6 +2569,7 @@ export const runs = [
     "name": "Tour de Coffee: Le Cafe Coffee",
     "hood": "",
     "distance": 3.6,
+    "movingTime": 2362,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2444,6 +2587,7 @@ export const runs = [
     "name": "Tour de Coffee: Elbow Bread",
     "hood": "",
     "distance": 5.6,
+    "movingTime": 3309,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2461,6 +2605,7 @@ export const runs = [
     "name": "Tour de Coffee: Cafe Ambrosia New York",
     "hood": "",
     "distance": 3.4,
+    "movingTime": 2190,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2478,6 +2623,7 @@ export const runs = [
     "name": "Tour de Coffee: dae day coffee 🌧️",
     "hood": "",
     "distance": 3.5,
+    "movingTime": 2395,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2495,6 +2641,7 @@ export const runs = [
     "name": "Tour de Coffee: Remi Flower & Coffee",
     "hood": "",
     "distance": 3.3,
+    "movingTime": 2212,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2512,6 +2659,7 @@ export const runs = [
     "name": "Tour de Coffee: Inès",
     "hood": "",
     "distance": 5.2,
+    "movingTime": 3235,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2529,6 +2677,7 @@ export const runs = [
     "name": "Tour de Coffee: SALSWEE",
     "hood": "",
     "distance": 2.5,
+    "movingTime": 1488,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2546,6 +2695,7 @@ export const runs = [
     "name": "Tour de Coffee: Little Canal",
     "hood": "",
     "distance": 6.9,
+    "movingTime": 4371,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2563,6 +2713,7 @@ export const runs = [
     "name": "Tour de Coffee: Maru Coffee",
     "hood": "",
     "distance": 6.8,
+    "movingTime": 4138,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2580,6 +2731,7 @@ export const runs = [
     "name": "Tour de Coffee: L'Ami Pierre - French Bakery",
     "hood": "",
     "distance": 3.5,
+    "movingTime": 2092,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2597,6 +2749,7 @@ export const runs = [
     "name": "Tour de Coffee: Capital One Café",
     "hood": "",
     "distance": 4.8,
+    "movingTime": 3044,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2614,6 +2767,7 @@ export const runs = [
     "name": "Tour de Coffee: Mary O's Irish Soda Bread Shop",
     "hood": "",
     "distance": 4.6,
+    "movingTime": 2853,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2631,6 +2785,7 @@ export const runs = [
     "name": "Tour de Coffee: MAMALI NYC",
     "hood": "",
     "distance": 5.3,
+    "movingTime": 3103,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2648,6 +2803,7 @@ export const runs = [
     "name": "Tour de Coffee: CupSoul Cafe",
     "hood": "",
     "distance": 5.1,
+    "movingTime": 3101,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2665,6 +2821,7 @@ export const runs = [
     "name": "Tour de Coffee: Mottley Kitchen (+ Bronx 10 miler cheering 📣)",
     "hood": "",
     "distance": 3.6,
+    "movingTime": 2803,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2682,6 +2839,7 @@ export const runs = [
     "name": "Tour de Coffee: Radio Bakery",
     "hood": "",
     "distance": 5.4,
+    "movingTime": 3191,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2699,6 +2857,7 @@ export const runs = [
     "name": "Tour de Coffee: Amano Cafe",
     "hood": "",
     "distance": 6.1,
+    "movingTime": 3572,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2716,6 +2875,7 @@ export const runs = [
     "name": "Tour de Coffee: Afficionado Coffee Roasters",
     "hood": "",
     "distance": 7.2,
+    "movingTime": 4070,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2733,6 +2893,7 @@ export const runs = [
     "name": "Tour de Coffee: PARK at KIMS",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 3159,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2750,6 +2911,7 @@ export const runs = [
     "name": "Tour de Coffee: McDonald’s",
     "hood": "",
     "distance": 3.2,
+    "movingTime": 1949,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2767,6 +2929,7 @@ export const runs = [
     "name": "Tour de Coffee: Caffe Aronne",
     "hood": "",
     "distance": 4.1,
+    "movingTime": 2575,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2784,6 +2947,7 @@ export const runs = [
     "name": "Tour de Coffee: Vineapple (running part)",
     "hood": "",
     "distance": 3,
+    "movingTime": 1799,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2801,6 +2965,7 @@ export const runs = [
     "name": "Tour de Coffee: Papa d’Amour",
     "hood": "",
     "distance": 5.1,
+    "movingTime": 2713,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2818,6 +2983,7 @@ export const runs = [
     "name": "Tour de Coffee: Uptaco - Breakfast Tacos & More",
     "hood": "",
     "distance": 5.1,
+    "movingTime": 3072,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2835,6 +3001,7 @@ export const runs = [
     "name": "Tour de Coffee: drip coffee makers",
     "hood": "",
     "distance": 4,
+    "movingTime": 2452,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2852,6 +3019,7 @@ export const runs = [
     "name": "Tour de Coffee: Smør Bakery",
     "hood": "",
     "distance": 2.5,
+    "movingTime": 1648,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2869,6 +3037,7 @@ export const runs = [
     "name": "Tour de Coffee: Saltwater Coffee",
     "hood": "",
     "distance": 3.8,
+    "movingTime": 2510,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2886,6 +3055,7 @@ export const runs = [
     "name": "Tour de Coffee: fontainhas",
     "hood": "",
     "distance": 5.9,
+    "movingTime": 3527,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2903,6 +3073,7 @@ export const runs = [
     "name": "Tour de Coffee: Dominique Ansel Bakery",
     "hood": "",
     "distance": 5.2,
+    "movingTime": 3499,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2920,6 +3091,7 @@ export const runs = [
     "name": "Tour de Coffee: Picky Barista",
     "hood": "",
     "distance": 4.3,
+    "movingTime": 2604,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2937,6 +3109,7 @@ export const runs = [
     "name": "Tour de Coffee: Bench Flour Bakers",
     "hood": "",
     "distance": 2.8,
+    "movingTime": 1780,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2954,6 +3127,7 @@ export const runs = [
     "name": "Tour de Coffee: Luckin Coffee",
     "hood": "",
     "distance": 4,
+    "movingTime": 2473,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2971,6 +3145,7 @@ export const runs = [
     "name": "Tour de Coffee: WatchHouse Chrysler Building",
     "hood": "",
     "distance": 4.5,
+    "movingTime": 2674,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -2988,6 +3163,7 @@ export const runs = [
     "name": "Tour de Coffee: La Cabra Roastery",
     "hood": "",
     "distance": 6.3,
+    "movingTime": 3681,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3005,6 +3181,7 @@ export const runs = [
     "name": "Tour de Coffee: PlantShed Cafe",
     "hood": "",
     "distance": 3.8,
+    "movingTime": 2277,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3022,6 +3199,7 @@ export const runs = [
     "name": "Tour de Coffee: WatchHouse (1st Birthday of the club)",
     "hood": "",
     "distance": 3.1,
+    "movingTime": 2005,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3039,6 +3217,7 @@ export const runs = [
     "name": "Tour de Coffee: Felix Roasting Co.",
     "hood": "",
     "distance": 1,
+    "movingTime": 676,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3056,6 +3235,7 @@ export const runs = [
     "name": "Tour de Coffee: Manhattanville Coffee",
     "hood": "",
     "distance": 1.6,
+    "movingTime": 1030,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3073,6 +3253,7 @@ export const runs = [
     "name": "Tour de Coffee: Nick + Sons Bakery",
     "hood": "",
     "distance": 4.5,
+    "movingTime": 2600,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3090,6 +3271,7 @@ export const runs = [
     "name": "Tour de Coffee: Gemina Coffee Shop",
     "hood": "",
     "distance": 4.4,
+    "movingTime": 2664,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3107,6 +3289,7 @@ export const runs = [
     "name": "Tour de Coffee: Blue Bottle x Marimekko",
     "hood": "",
     "distance": 4.7,
+    "movingTime": 2711,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3124,6 +3307,7 @@ export const runs = [
     "name": "Tour de Coffee: Bánh by Lauren",
     "hood": "",
     "distance": 6.1,
+    "movingTime": 3653,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3141,6 +3325,7 @@ export const runs = [
     "name": "Tour de Coffee: Black Fox Coffee",
     "hood": "",
     "distance": 6.2,
+    "movingTime": 3766,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3158,6 +3343,7 @@ export const runs = [
     "name": "Tour de Coffee: Koré Coffee",
     "hood": "",
     "distance": 8.3,
+    "movingTime": 4590,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3175,6 +3361,7 @@ export const runs = [
     "name": "Tour de Coffee: Cinico Coffee Company",
     "hood": "",
     "distance": 7.1,
+    "movingTime": 4100,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3192,6 +3379,7 @@ export const runs = [
     "name": "Tour de Coffee: Laurel Bakery",
     "hood": "",
     "distance": 7,
+    "movingTime": 4667,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3209,6 +3397,7 @@ export const runs = [
     "name": "Tour de Coffee: Ground Support Cafe",
     "hood": "",
     "distance": 9.1,
+    "movingTime": 5216,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3226,6 +3415,7 @@ export const runs = [
     "name": "Tour de Coffee: The Cafe at Cornell Tech",
     "hood": "",
     "distance": 6.8,
+    "movingTime": 3691,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3243,6 +3433,7 @@ export const runs = [
     "name": "Tour de Coffee: Somedays Bakery LIC",
     "hood": "",
     "distance": 5.4,
+    "movingTime": 3208,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3260,6 +3451,7 @@ export const runs = [
     "name": "Tour de Coffee: Larry's Ca Phe",
     "hood": "",
     "distance": 5.2,
+    "movingTime": 3065,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3277,6 +3469,7 @@ export const runs = [
     "name": "Tour de Coffee: White Noise Coffee",
     "hood": "",
     "distance": 6,
+    "movingTime": 3396,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3294,6 +3487,7 @@ export const runs = [
     "name": "Tour de Coffee: Aux Merveilleux de Fred",
     "hood": "",
     "distance": 7.7,
+    "movingTime": 4569,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3311,6 +3505,7 @@ export const runs = [
     "name": "Tour de Coffee: Kaafi by Chaiguy",
     "hood": "",
     "distance": 8.9,
+    "movingTime": 5212,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3328,6 +3523,7 @@ export const runs = [
     "name": "Tour de Coffee: Vibrant Coffee",
     "hood": "",
     "distance": 3.7,
+    "movingTime": 2163,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3345,6 +3541,7 @@ export const runs = [
     "name": "Tour de Coffee: Georgie’s Cafe & Bar",
     "hood": "",
     "distance": 15,
+    "movingTime": 8976,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3362,6 +3559,7 @@ export const runs = [
     "name": "Tour de Coffee: % Arabica",
     "hood": "",
     "distance": 8,
+    "movingTime": 4527,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3379,6 +3577,7 @@ export const runs = [
     "name": "Tour de Coffee: Qamaria Yemeni Coffee Co.",
     "hood": "",
     "distance": 4.1,
+    "movingTime": 2717,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3396,6 +3595,7 @@ export const runs = [
     "name": "Tour de Coffee: Café Joyeux",
     "hood": "",
     "distance": 4.4,
+    "movingTime": 2570,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3413,6 +3613,7 @@ export const runs = [
     "name": "Tour de Coffee: Manjul Coffee & Clothing",
     "hood": "",
     "distance": 4.4,
+    "movingTime": 2484,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3430,6 +3631,7 @@ export const runs = [
     "name": "Tour de Coffee: Under Pressure Coffee",
     "hood": "",
     "distance": 10,
+    "movingTime": 5786,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3447,6 +3649,7 @@ export const runs = [
     "name": "Tour de Coffee: Birch Coffee",
     "hood": "",
     "distance": 5.1,
+    "movingTime": 3248,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3464,6 +3667,7 @@ export const runs = [
     "name": "Tour de Coffee: Red Rover",
     "hood": "",
     "distance": 3.9,
+    "movingTime": 2359,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3481,6 +3685,7 @@ export const runs = [
     "name": "Tour de Coffee: Hani’s bakery + café",
     "hood": "",
     "distance": 10,
+    "movingTime": 5841,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3498,6 +3703,7 @@ export const runs = [
     "name": "Tour de Coffee: La Cabra",
     "hood": "",
     "distance": 3.5,
+    "movingTime": 2035,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3515,6 +3721,7 @@ export const runs = [
     "name": "Tour de Coffee: Bird & Branch Coffee Roasters",
     "hood": "",
     "distance": 3.8,
+    "movingTime": 2219,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3532,6 +3739,7 @@ export const runs = [
     "name": "Tour de Coffee: Felix Roasting Co.",
     "hood": "",
     "distance": 8.1,
+    "movingTime": 4866,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3549,6 +3757,7 @@ export const runs = [
     "name": "Tour de Coffee: “Sunday Morning” 🌧️",
     "hood": "",
     "distance": 5.5,
+    "movingTime": 3313,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3566,6 +3775,7 @@ export const runs = [
     "name": "Tour de Coffee: The Monkey Cup",
     "hood": "",
     "distance": 4.7,
+    "movingTime": 2897,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3583,6 +3793,7 @@ export const runs = [
     "name": "Tour de Coffee: Daily Provisions – Rockefeller Center",
     "hood": "",
     "distance": 4,
+    "movingTime": 2215,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3600,6 +3811,7 @@ export const runs = [
     "name": "Tour de Coffee: Supermoon Bakehouse",
     "hood": "",
     "distance": 4.2,
+    "movingTime": 2334,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3617,6 +3829,7 @@ export const runs = [
     "name": "Tour de Coffee: Cafe MSMN",
     "hood": "",
     "distance": 8,
+    "movingTime": 4656,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3634,6 +3847,7 @@ export const runs = [
     "name": "Tour de Coffee: Qahwah House - Broadway",
     "hood": "",
     "distance": 5.9,
+    "movingTime": 3533,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3651,6 +3865,7 @@ export const runs = [
     "name": "Tour de Coffee: Spongies Cafe",
     "hood": "",
     "distance": 5.4,
+    "movingTime": 2999,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3668,6 +3883,7 @@ export const runs = [
     "name": "Tour de Coffee: The Hungarian Pastry Shop",
     "hood": "",
     "distance": 6.4,
+    "movingTime": 3600,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3685,6 +3901,7 @@ export const runs = [
     "name": "Tour de Coffee: Ground Central Coffee Company",
     "hood": "",
     "distance": 3.3,
+    "movingTime": 1951,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3702,6 +3919,7 @@ export const runs = [
     "name": "Tour de Coffee: Gregorys Coffee",
     "hood": "",
     "distance": 4.7,
+    "movingTime": 2942,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3719,6 +3937,7 @@ export const runs = [
     "name": "Tour de Coffee: Sip & Play",
     "hood": "",
     "distance": 8.5,
+    "movingTime": 4852,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3736,6 +3955,7 @@ export const runs = [
     "name": "Tour de Coffee: Charlotte Cafe",
     "hood": "",
     "distance": 5.9,
+    "movingTime": 3240,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3753,6 +3973,7 @@ export const runs = [
     "name": "Tour de Coffee: Madame Bonté Café",
     "hood": "",
     "distance": 6.8,
+    "movingTime": 3955,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3770,6 +3991,7 @@ export const runs = [
     "name": "Tour de Coffee: Bubby’s",
     "hood": "",
     "distance": 5.7,
+    "movingTime": 3092,
     "stars": 0,
     "note": "",
     "shopCoords": [
@@ -3787,6 +4009,7 @@ export const runs = [
     "name": "Tour de Coffee: Sote Coffee Roasters",
     "hood": "",
     "distance": 3.7,
+    "movingTime": 2101,
     "stars": 0,
     "note": "",
     "shopCoords": [
