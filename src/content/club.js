@@ -49,8 +49,7 @@ export const CARTO_BASEMAPS_KEY = "";
 
 // The header splits these around the logo: `side` says which half.
 export const NAV_ITEMS = [
-  { id: "about", label: "About", side: "left" },
-  { id: "schedule", label: "Schedule", side: "left" },
+{ id: "schedule", label: "Schedule", side: "left" },
   { id: "journal", label: "Journal", side: "left" },
   { id: "stats", label: "Stats", side: "left" },
   { id: "log", label: "Coffee log", side: "right" },
