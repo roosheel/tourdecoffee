@@ -12,7 +12,7 @@ export * from "./club.js";
 const MIN_INSTAGRAM_POSTS = 3;
 export const SHOW_INSTAGRAM = instagramPosts.length >= MIN_INSTAGRAM_POSTS;
 
-/** The menu: every section of the home page that is on the page. */
+/** The menu, without sections that are not on the page. */
 export const MENU_ITEMS = NAV_ITEMS.filter((item) => item.id !== "instagram" || SHOW_INSTAGRAM);
 
 // The crew photos that open the home page. Add a photo here and it joins

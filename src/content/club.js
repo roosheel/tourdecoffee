@@ -47,9 +47,10 @@ export const INSTAGRAM_HANDLE = "@tourdecoffee_runclub";
 // this site's address in CARTO's settings. Leave empty to use OpenStreetMap.
 export const CARTO_BASEMAPS_KEY = "";
 
-// The header splits these around the logo: `side` says which half.
+// The header splits these around the logo: `side` says which half. Each is a
+// section of the home page, or a page of its own when `isPage` is set.
 export const NAV_ITEMS = [
-{ id: "schedule", label: "Schedule", side: "left" },
+{ id: "calendar", label: "Calendar", side: "left", isPage: true },
   { id: "journal", label: "Journal", side: "left" },
   { id: "stats", label: "Stats", side: "left" },
   { id: "log", label: "Coffee log", side: "right" },
