@@ -1,4 +1,4 @@
-// Auto-synced from Strava — last updated 2026-07-13T00:59:33.021Z
+// Auto-synced from Strava — last updated 2026-12-30T13:15:16.233Z
 // Manual annotations: edit src/annotations.json and re-run `npm run sync`
 // Route geometry lives in public/routes.json (loaded lazily by the map).
 // Club facts that are not Strava data (schedule, links, meeting point)
@@ -6,6 +6,1145 @@
 
 // Run data synced from Strava (route geometry is in routes.json, keyed by id)
 export const runs = [
+  {
+    "id": 223,
+    "stravaId": 21444836878,
+    "date": "Dec 23, 2026",
+    "name": "Tour de Coffee: Harbour Kafe",
+    "hood": "",
+    "distance": 5.8,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71063,
+      -73.95387
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 222,
+    "stravaId": 21420411081,
+    "date": "Dec 21, 2026",
+    "name": "Tour de Coffee: Tatte Bakery & Cafe | Gramercy",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.741,
+      -73.9862
+    ],
+    "photos": 0,
+    "ig": "tattebakery",
+    "website": "https://tattebakery.com"
+  },
+  {
+    "id": 221,
+    "stravaId": 21343008060,
+    "date": "Dec 14, 2026",
+    "name": "Tour de Coffee: WatchHouse Chrysler Building",
+    "hood": "",
+    "distance": 3.8,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.75187,
+      -73.97512
+    ],
+    "photos": 0,
+    "ig": "watchhouse",
+    "website": "https://watchhouse.com"
+  },
+  {
+    "id": 220,
+    "stravaId": 21308880478,
+    "date": "Dec 11, 2026",
+    "name": "Tour de Coffee: BAZU! by Superwow Coffee",
+    "hood": "",
+    "distance": 4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71426,
+      -73.99548
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://www.bazucoffee.com/"
+  },
+  {
+    "id": 219,
+    "stravaId": 21285658802,
+    "date": "Dec 9, 2026",
+    "name": "Tour de Coffee: Little Flower Cafe",
+    "hood": "",
+    "distance": 3.7,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.75788,
+      -73.93223
+    ],
+    "photos": 0,
+    "ig": "littleflowercafe",
+    "website": "https://littleflower.nyc/"
+  },
+  {
+    "id": 218,
+    "stravaId": 21261139489,
+    "date": "Dec 7, 2026",
+    "name": "Tour de Coffee: Ground Central Coffee Company",
+    "hood": "",
+    "distance": 4.5,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.76223,
+      -73.96791
+    ],
+    "photos": 0,
+    "ig": "groundcentral",
+    "website": "https://www.groundcentral.com/"
+  },
+  {
+    "id": 217,
+    "stravaId": 21251757876,
+    "date": "Dec 6, 2026",
+    "name": "Tour de Coffee: Kis Café & Books",
+    "hood": "",
+    "distance": 5.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71231,
+      -73.93619
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://amant.org/visit/cafe-bookstore"
+  },
+  {
+    "id": 216,
+    "stravaId": 21202458346,
+    "date": "Dec 2, 2026",
+    "name": "Tour de Coffee: LOKL Cafe SoHo",
+    "hood": "",
+    "distance": 5.6,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.7227,
+      -74.0043
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 215,
+    "stravaId": 21177347345,
+    "date": "Nov 30, 2026",
+    "name": "Tour de Coffee: Acro 🌧️",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.73055,
+      -73.9831
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 214,
+    "stravaId": 21120275099,
+    "date": "Nov 25, 2026",
+    "name": "Tour de Coffee: Somedays Bakery - Midtown",
+    "hood": "",
+    "distance": 3.5,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.75623,
+      -73.97277
+    ],
+    "photos": 0,
+    "ig": "somedaysbakery",
+    "website": "https://www.somedaysbakery.com"
+  },
+  {
+    "id": 213,
+    "stravaId": 21094943493,
+    "date": "Nov 23, 2026",
+    "name": "Tour de Coffee: Poetica Coffee",
+    "hood": "",
+    "distance": 4.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72396,
+      -73.99132
+    ],
+    "photos": 0,
+    "ig": "poeticacoffee",
+    "website": "https://www.poeticacoffee.com"
+  },
+  {
+    "id": 212,
+    "stravaId": 21058965003,
+    "date": "Nov 20, 2026",
+    "name": "Tour de Coffee: Paper Sons Cafe",
+    "hood": "",
+    "distance": 3.9,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71409,
+      -73.99872
+    ],
+    "photos": 0,
+    "ig": "papersonscafe",
+    "website": "https://www.papersonscafe.com"
+  },
+  {
+    "id": 211,
+    "stravaId": 21035075470,
+    "date": "Nov 18, 2026",
+    "name": "Tour de Coffee: Embriago Coffee",
+    "hood": "",
+    "distance": 5.5,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72145,
+      -73.9929
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 210,
+    "stravaId": 21008261532,
+    "date": "Nov 16, 2026",
+    "name": "Tour de Coffee: Bunny&Bro Coffee",
+    "hood": "",
+    "distance": 3.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.75452,
+      -73.98148
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://bunnybrocoffee.com/"
+  },
+  {
+    "id": 209,
+    "stravaId": 20999611495,
+    "date": "Nov 15, 2026",
+    "name": "Tour de Coffee: Villager",
+    "hood": "",
+    "distance": 8.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.672,
+      -73.9611
+    ],
+    "photos": 0,
+    "ig": "villager_ny",
+    "website": ""
+  },
+  {
+    "id": 208,
+    "stravaId": 20947445258,
+    "date": "Nov 11, 2026",
+    "name": "Tour de Coffee: Kaafi by Chaiguy",
+    "hood": "",
+    "distance": 5.6,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.80407,
+      -73.94838
+    ],
+    "photos": 0,
+    "ig": "kaafinyc",
+    "website": "https://www.kaafiny.com/"
+  },
+  {
+    "id": 207,
+    "stravaId": 20921169746,
+    "date": "Nov 9, 2026",
+    "name": "Tour de Coffee: Ten Thousand Coffee",
+    "hood": "",
+    "distance": 3.1,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.75394,
+      -73.972
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://10000coffee.com"
+  },
+  {
+    "id": 206,
+    "stravaId": 20911485703,
+    "date": "Nov 8, 2026",
+    "name": "Tour de Coffee: NaiSnow Tea and Bakery (Flushing)",
+    "hood": "",
+    "distance": 10.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.75902,
+      -73.83197
+    ],
+    "photos": 0,
+    "ig": "naisnow.usa",
+    "website": ""
+  },
+  {
+    "id": 205,
+    "stravaId": 20857039249,
+    "date": "Nov 4, 2026",
+    "name": "Tour de Coffee: WatchHouse Midtown East",
+    "hood": "",
+    "distance": 3.3,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.761,
+      -73.96902
+    ],
+    "photos": 0,
+    "ig": "watchhouse",
+    "website": "https://watchhouse.com"
+  },
+  {
+    "id": 204,
+    "stravaId": 20764576580,
+    "date": "Oct 28, 2026",
+    "name": "Tour de Coffee: The Bakery Room",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.75993,
+      -73.9707
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://www.thebakeryroomnyc.com"
+  },
+  {
+    "id": 203,
+    "stravaId": 20736859951,
+    "date": "Oct 26, 2026",
+    "name": "Tour de Coffee: Overflow Coffee",
+    "hood": "",
+    "distance": 2.8,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.7459,
+      -73.95315
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://www.overflowcoffee.nyc"
+  },
+  {
+    "id": 202,
+    "stravaId": 20700967909,
+    "date": "Oct 23, 2026",
+    "name": "Tour de Coffee: La Cabra",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.74499,
+      -74.00715
+    ],
+    "photos": 0,
+    "ig": "lacabracoffee",
+    "website": "https://us.lacabra.com/"
+  },
+  {
+    "id": 201,
+    "stravaId": 20675005795,
+    "date": "Oct 21, 2026",
+    "name": "Tour de Coffee: Solid State Coffee",
+    "hood": "",
+    "distance": 10.7,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.7768,
+      -73.97941
+    ],
+    "photos": 0,
+    "ig": "solidstatecoffeenyc",
+    "website": "https://solidstatecoffee.com/"
+  },
+  {
+    "id": 200,
+    "stravaId": 20646860625,
+    "date": "Oct 19, 2026",
+    "name": "Tour de Coffee: REGULAR NYC",
+    "hood": "",
+    "distance": 4.8,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.70795,
+      -74.01369
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 199,
+    "stravaId": 20636905025,
+    "date": "Oct 18, 2026",
+    "name": "Tour de Coffee: Church of Heavenly Rest Café",
+    "hood": "",
+    "distance": 6,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.78403,
+      -73.95867
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://www.heavenlyrest.org/"
+  },
+  {
+    "id": 198,
+    "stravaId": 20608761030,
+    "date": "Oct 16, 2026",
+    "name": "Tour de Coffee: BUDDY BUDDY · Nut Butter Coffee Bar",
+    "hood": "",
+    "distance": 3.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72617,
+      -73.99183
+    ],
+    "photos": 0,
+    "ig": "buddybuddy",
+    "website": "https://us.buddybuddy.co/"
+  },
+  {
+    "id": 197,
+    "stravaId": 20581169058,
+    "date": "Oct 14, 2026",
+    "name": "Tour de Coffee: No Plates Coffee",
+    "hood": "",
+    "distance": 4.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71074,
+      -74.00975
+    ],
+    "photos": 0,
+    "ig": "noplatescoffee",
+    "website": "https://noplates.coffee"
+  },
+  {
+    "id": 196,
+    "stravaId": 20553364928,
+    "date": "Oct 12, 2026",
+    "name": "Tour de Coffee: La Cabra",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72392,
+      -73.99598
+    ],
+    "photos": 0,
+    "ig": "lacabracoffee",
+    "website": "https://us.lacabra.com/"
+  },
+  {
+    "id": 195,
+    "stravaId": 20515862950,
+    "date": "Oct 9, 2026",
+    "name": "Tour de Coffee: le gaz",
+    "hood": "",
+    "distance": 4.7,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71498,
+      -73.99202
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://legaz.cafe"
+  },
+  {
+    "id": 194,
+    "stravaId": 20488990901,
+    "date": "Oct 7, 2026",
+    "name": "Tour de Coffee: FIFTH SQUARE",
+    "hood": "",
+    "distance": 7.6,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72655,
+      -73.98848
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 193,
+    "stravaId": 20460581437,
+    "date": "Oct 5, 2026",
+    "name": "Tour de Coffee: The Mandarin",
+    "hood": "",
+    "distance": 5.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71232,
+      -73.99471
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 192,
+    "stravaId": 20420510714,
+    "date": "Oct 2, 2026",
+    "name": "Tour de Coffee: Moon Coffee Lab",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72384,
+      -73.98995
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 191,
+    "stravaId": 20392704628,
+    "date": "Sep 30, 2026",
+    "name": "Tour de Coffee: Radio bakery",
+    "hood": "",
+    "distance": 5.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.73237,
+      -73.955
+    ],
+    "photos": 0,
+    "ig": "radiobakerynyc",
+    "website": "https://www.radiobakery.nyc/"
+  },
+  {
+    "id": 190,
+    "stravaId": 20363292226,
+    "date": "Sep 28, 2026",
+    "name": "Tour de Coffee: Da Capo Aperitivo e Caffè",
+    "hood": "",
+    "distance": 4.1,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.7858,
+      -73.95521
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 189,
+    "stravaId": 20352561530,
+    "date": "Sep 27, 2026",
+    "name": "Tour de Coffee: Drip Drop Café",
+    "hood": "",
+    "distance": 5.5,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72541,
+      -74.00213
+    ],
+    "photos": 0,
+    "ig": "dripdropcafe",
+    "website": ""
+  },
+  {
+    "id": 188,
+    "stravaId": 20324309329,
+    "date": "Sep 25, 2026",
+    "name": "Tour de Coffee: Café Integral",
+    "hood": "",
+    "distance": 3.6,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72024,
+      -73.99509
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://www.cafeintegral.com/"
+  },
+  {
+    "id": 187,
+    "stravaId": 20298200016,
+    "date": "Sep 23, 2026",
+    "name": "Tour de Coffee: Nick + Sons Bakery",
+    "hood": "",
+    "distance": 5,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71618,
+      -73.95964
+    ],
+    "photos": 0,
+    "ig": "nickandsonsbakery",
+    "website": "https://www.nickandsonsbakery.com"
+  },
+  {
+    "id": 186,
+    "stravaId": 20267365579,
+    "date": "Sep 21, 2026",
+    "name": "Tour de Coffee: Manjul Coffee & Clothing",
+    "hood": "",
+    "distance": 4.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72022,
+      -74.00116
+    ],
+    "photos": 0,
+    "ig": "manjulcoffee",
+    "website": "https://manjul.co/"
+  },
+  {
+    "id": 185,
+    "stravaId": 20228408382,
+    "date": "Sep 18, 2026",
+    "name": "Tour de Coffee: La Farine Pâtisserie et Café",
+    "hood": "",
+    "distance": 3.3,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.7893,
+      -73.97548
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://www.lafarinecafe.com"
+  },
+  {
+    "id": 184,
+    "stravaId": 20199921122,
+    "date": "Sep 16, 2026",
+    "name": "Tour de Coffee: on Broome",
+    "hood": "",
+    "distance": 7.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71997,
+      -73.99537
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 183,
+    "stravaId": 20170153276,
+    "date": "Sep 14, 2026",
+    "name": "Tour de Coffee: Hutch and Waldo",
+    "hood": "",
+    "distance": 5.3,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.77483,
+      -73.95438
+    ],
+    "photos": 0,
+    "ig": "hutchandwaldo",
+    "website": ""
+  },
+  {
+    "id": 182,
+    "stravaId": 20129844262,
+    "date": "Sep 11, 2026",
+    "name": "Tour de Coffee: Ralph's Coffee",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.7718,
+      -73.96577
+    ],
+    "photos": 0,
+    "ig": "ralphscoffee",
+    "website": "https://www.ralphlauren.com/ralphs-coffee-feat"
+  },
+  {
+    "id": 181,
+    "stravaId": 20102969787,
+    "date": "Sep 9, 2026",
+    "name": "Tour de Coffee: Fast Times",
+    "hood": "",
+    "distance": 7.8,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.7212,
+      -73.99856
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 180,
+    "stravaId": 20073981543,
+    "date": "Sep 7, 2026",
+    "name": "Tour de Coffee: Dell'Aria - Italian Love for Coffee",
+    "hood": "",
+    "distance": 4.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.79412,
+      -73.94104
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 179,
+    "stravaId": 20071873706,
+    "date": "Sep 6, 2026",
+    "name": "Tour de Coffee: Harbour Kafe",
+    "hood": "",
+    "distance": 6.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71069,
+      -73.95402
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 178,
+    "stravaId": 20033637315,
+    "date": "Sep 4, 2026",
+    "name": "Tour de Coffee: Librae Bakery",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72801,
+      -73.99115
+    ],
+    "photos": 0,
+    "ig": "libraebakery",
+    "website": "https://www.libraebakery.com/"
+  },
+  {
+    "id": 177,
+    "stravaId": 20005730205,
+    "date": "Sep 2, 2026",
+    "name": "Tour de Coffee: Cafe Diem NYC",
+    "hood": "",
+    "distance": 6.9,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71421,
+      -73.99717
+    ],
+    "photos": 0,
+    "ig": "cafediemnyc",
+    "website": ""
+  },
+  {
+    "id": 176,
+    "stravaId": 19989761942,
+    "date": "Aug 31, 2026",
+    "name": "Tour de Coffee: Red Beard Coffee & Bakery",
+    "hood": "",
+    "distance": 4.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.73423,
+      -73.98988
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 175,
+    "stravaId": 19936723353,
+    "date": "Aug 28, 2026",
+    "name": "Tour de Coffee: Devoción",
+    "hood": "",
+    "distance": 3.3,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.73897,
+      -73.98939
+    ],
+    "photos": 0,
+    "ig": "devocionusa",
+    "website": "https://www.devocion.com/"
+  },
+  {
+    "id": 174,
+    "stravaId": 19907858430,
+    "date": "Aug 26, 2026",
+    "name": "Tour de Coffee: Little Flower Cafe 🌺",
+    "hood": "",
+    "distance": 4.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.76332,
+      -73.94561
+    ],
+    "photos": 0,
+    "ig": "littleflowercafe",
+    "website": "https://littleflower.nyc/"
+  },
+  {
+    "id": 173,
+    "stravaId": 19877619685,
+    "date": "Aug 24, 2026",
+    "name": "Tour de Coffee: 787 Coffee",
+    "hood": "",
+    "distance": 3.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.77438,
+      -73.9557
+    ],
+    "photos": 0,
+    "ig": "787coffee",
+    "website": "https://www.787coffee.com/"
+  },
+  {
+    "id": 172,
+    "stravaId": 19841056685,
+    "date": "Aug 21, 2026",
+    "name": "Tour de Coffee: Tatte Bakery & Cafe | Gramercy",
+    "hood": "",
+    "distance": 4.1,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.74264,
+      -73.99256
+    ],
+    "photos": 0,
+    "ig": "tattebakery",
+    "website": "https://tattebakery.com"
+  },
+  {
+    "id": 171,
+    "stravaId": 19808542060,
+    "date": "Aug 19, 2026",
+    "name": "Tour de Coffee: Taikii Cafe",
+    "hood": "",
+    "distance": 5.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71961,
+      -73.98476
+    ],
+    "photos": 0,
+    "ig": "taikii__cafe_les",
+    "website": ""
+  },
+  {
+    "id": 170,
+    "stravaId": 19778814417,
+    "date": "Aug 17, 2026",
+    "name": "Tour de Coffee: Remi43 Flower & Coffee 🌧️",
+    "hood": "",
+    "distance": 3.7,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.75064,
+      -73.97148
+    ],
+    "photos": 0,
+    "ig": "remi.nyc",
+    "website": ""
+  },
+  {
+    "id": 169,
+    "stravaId": 19739210225,
+    "date": "Aug 14, 2026",
+    "name": "Tour de Coffee: Asano x Petit Dough",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.73185,
+      -74.00383
+    ],
+    "photos": 0,
+    "ig": "asano.nyc",
+    "website": ""
+  },
+  {
+    "id": 168,
+    "stravaId": 19710994851,
+    "date": "Aug 12, 2026",
+    "name": "Tour de Coffee: Smør Bakery",
+    "hood": "",
+    "distance": 7.6,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72927,
+      -73.98195
+    ],
+    "photos": 0,
+    "ig": "smorbakery.nyc",
+    "website": "https://www.smorbakerynyc.com/"
+  },
+  {
+    "id": 167,
+    "stravaId": 19680621497,
+    "date": "Aug 10, 2026",
+    "name": "Tour de Coffee: La Cabra",
+    "hood": "",
+    "distance": 3.1,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72419,
+      -73.99599
+    ],
+    "photos": 0,
+    "ig": "lacabracoffee",
+    "website": "https://us.lacabra.com/"
+  },
+  {
+    "id": 166,
+    "stravaId": 19641170306,
+    "date": "Aug 7, 2026",
+    "name": "Tour de Coffee: L’Appartement 4F",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.73487,
+      -74.00007
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": "https://www.lappartement4f.com"
+  },
+  {
+    "id": 165,
+    "stravaId": 19611864295,
+    "date": "Aug 5, 2026",
+    "name": "Tour de Coffee: King's Street Coffee",
+    "hood": "",
+    "distance": 3.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.7475,
+      -73.98987
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 164,
+    "stravaId": 19514523714,
+    "date": "Jul 29, 2026",
+    "name": "Tour de Coffee: Espresso Bar ,,Tiger”",
+    "hood": "",
+    "distance": 5,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.74444,
+      -73.98882
+    ],
+    "photos": 0,
+    "ig": "",
+    "website": ""
+  },
+  {
+    "id": 163,
+    "stravaId": 19485444958,
+    "date": "Jul 27, 2026",
+    "name": "Tour de Coffee: Qahwah House - Broadway",
+    "hood": "",
+    "distance": 3.7,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.80519,
+      -73.96626
+    ],
+    "photos": 0,
+    "ig": "qahwah_house",
+    "website": "https://qahwahhouse.com/"
+  },
+  {
+    "id": 162,
+    "stravaId": 19475264876,
+    "date": "Jul 26, 2026",
+    "name": "Tour de Coffee: Blue Bottle Coffee",
+    "hood": "",
+    "distance": 5,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.76395,
+      -73.96455
+    ],
+    "photos": 0,
+    "ig": "bluebottlecoffee",
+    "website": "https://bluebottlecoffee.com/"
+  },
+  {
+    "id": 161,
+    "stravaId": 19434933140,
+    "date": "Jul 22, 2026",
+    "name": "Tour de Coffee: Canyon Coffee",
+    "hood": "",
+    "distance": 6.9,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.67951,
+      -73.96809
+    ],
+    "photos": 0,
+    "ig": "canyoncoffee",
+    "website": "https://canyoncoffee.co/"
+  },
+  {
+    "id": 160,
+    "stravaId": 19388478556,
+    "date": "Jul 20, 2026",
+    "name": "Tour de Coffee: Poetica Coffee",
+    "hood": "",
+    "distance": 4.6,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.72859,
+      -73.98785
+    ],
+    "photos": 0,
+    "ig": "poeticacoffee",
+    "website": "https://www.poeticacoffee.com"
+  },
+  {
+    "id": 159,
+    "stravaId": 19379530048,
+    "date": "Jul 19, 2026",
+    "name": "Tour de Coffee: Diljān Bakery",
+    "hood": "",
+    "distance": 6.3,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.69149,
+      -73.99762
+    ],
+    "photos": 0,
+    "ig": "diljanbakery",
+    "website": ""
+  },
+  {
+    "id": 158,
+    "stravaId": 19323408482,
+    "date": "Jul 15, 2026",
+    "name": "Tour de Coffee: Dreamers Coffee House",
+    "hood": "",
+    "distance": 7.2,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.71296,
+      -73.99532
+    ],
+    "photos": 0,
+    "ig": "dreamers.nyc",
+    "website": ""
+  },
+  {
+    "id": 157,
+    "stravaId": 19294484031,
+    "date": "Jul 13, 2026",
+    "name": "Tour de Coffee: Voyager Espresso",
+    "hood": "",
+    "distance": 5.4,
+    "stars": 0,
+    "note": "",
+    "shopCoords": [
+      40.70966,
+      -74.00661
+    ],
+    "photos": 0,
+    "ig": "voyagerespresso",
+    "website": "https://voyagerespresso.com"
+  },
   {
     "id": 156,
     "stravaId": 19283790966,
@@ -88,7 +1227,7 @@ export const runs = [
       -73.96395
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "malta_coffeenyc",
     "website": ""
   },
   {
@@ -122,8 +1261,8 @@ export const runs = [
       -73.95128
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "themonkeycup",
+    "website": "https://www.themonkeycup.com/"
   },
   {
     "id": 149,
@@ -139,8 +1278,8 @@ export const runs = [
       -74.00215
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "ansacoffeenyc",
+    "website": "https://www.ansa.coffee"
   },
   {
     "id": 148,
@@ -173,7 +1312,7 @@ export const runs = [
       -74.00193
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "sawadacoffee",
     "website": ""
   },
   {
@@ -190,8 +1329,8 @@ export const runs = [
       -73.99005
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "hanisbakerynyc",
+    "website": "https://www.hanisnyc.com/"
   },
   {
     "id": 145,
@@ -241,8 +1380,8 @@ export const runs = [
       -73.97749
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "watchhouse",
+    "website": "https://watchhouse.com"
   },
   {
     "id": 142,
@@ -258,8 +1397,8 @@ export const runs = [
       -73.98629
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "somedaysbakery",
+    "website": "https://www.somedaysbakery.com"
   },
   {
     "id": 141,
@@ -275,8 +1414,8 @@ export const runs = [
       -73.93196
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "seycoffee",
+    "website": "https://www.seycoffee.com/"
   },
   {
     "id": 140,
@@ -292,8 +1431,8 @@ export const runs = [
       -73.99464
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "gasolinealleycoffee",
+    "website": "https://www.gasolinealleycoffee.com"
   },
   {
     "id": 139,
@@ -310,7 +1449,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://nowornevercoffee.com"
   },
   {
     "id": 138,
@@ -343,8 +1482,8 @@ export const runs = [
       -73.99343
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "foreigner.nyc",
+    "website": "https://foreigner.nyc"
   },
   {
     "id": 136,
@@ -360,8 +1499,8 @@ export const runs = [
       -73.98547
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "birdandbranchnyc",
+    "website": "https://birdandbranch.com/"
   },
   {
     "id": 135,
@@ -377,8 +1516,8 @@ export const runs = [
       -74.01063
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "tobysestatecoffee",
+    "website": "https://tobysestate.com"
   },
   {
     "id": 134,
@@ -395,7 +1534,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.milkweedstudio.co"
   },
   {
     "id": 133,
@@ -411,8 +1550,8 @@ export const runs = [
       -73.95503
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "radiobakerynyc",
+    "website": "https://www.radiobakery.nyc/"
   },
   {
     "id": 132,
@@ -429,7 +1568,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.stjardimnyc.com"
   },
   {
     "id": 131,
@@ -445,8 +1584,8 @@ export const runs = [
       -73.97382
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "blackfoxcoffeeco",
+    "website": "https://blackfoxcoffee.com"
   },
   {
     "id": 130,
@@ -463,7 +1602,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "http://www.saycoffee.us"
   },
   {
     "id": 129,
@@ -479,8 +1618,8 @@ export const runs = [
       -74.00667
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "remi.nyc",
+    "website": "https://www.reminyc.com/"
   },
   {
     "id": 128,
@@ -514,7 +1653,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://irvingfarmcoffee.com"
   },
   {
     "id": 126,
@@ -531,7 +1670,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.abraconyc.com/"
   },
   {
     "id": 125,
@@ -564,8 +1703,8 @@ export const runs = [
       -73.9959
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "lacabracoffee",
+    "website": "https://us.lacabra.com/"
   },
   {
     "id": 123,
@@ -581,8 +1720,8 @@ export const runs = [
       -73.94469
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "manhattanvillecoffee",
+    "website": "https://www.manhattanvillecoffee.com"
   },
   {
     "id": 122,
@@ -598,8 +1737,8 @@ export const runs = [
       -73.99212
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "stumptowncoffee",
+    "website": "https://www.stumptowncoffee.com"
   },
   {
     "id": 121,
@@ -615,8 +1754,8 @@ export const runs = [
       -73.97765
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "watchhouse",
+    "website": "https://watchhouse.com"
   },
   {
     "id": 120,
@@ -632,8 +1771,8 @@ export const runs = [
       -73.93244
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "seycoffee",
+    "website": "https://www.seycoffee.com/"
   },
   {
     "id": 119,
@@ -683,7 +1822,7 @@ export const runs = [
       -73.9593
     ],
     "photos": 0,
-    "ig": "",
+    "ig": "rhythmzeronyc",
     "website": ""
   },
   {
@@ -718,7 +1857,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://www.lappartement4f.com"
   },
   {
     "id": 114,
@@ -751,8 +1890,8 @@ export const runs = [
       -73.99133
     ],
     "photos": 0,
-    "ig": "",
-    "website": ""
+    "ig": "supermoonbakehouse",
+    "website": "https://www.supermoonbakehouse.com/"
   },
   {
     "id": 112,
@@ -2095,7 +3234,7 @@ export const runs = [
     ],
     "photos": 0,
     "ig": "",
-    "website": ""
+    "website": "https://thecafe.tech.cornell.edu"
   },
   {
     "id": 33,
@@ -2662,6 +3801,542 @@ export const runs = [
 
 // Coffee log (derived from runs)
 export const coffeeLog = [
+  {
+    "n": "Tour de Coffee: Harbour Kafe",
+    "h": "",
+    "d": 5.8,
+    "s": 0,
+    "t": "",
+    "dt": "Dec 23"
+  },
+  {
+    "n": "Tour de Coffee: Tatte Bakery & Cafe | Gramercy",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Dec 21"
+  },
+  {
+    "n": "Tour de Coffee: WatchHouse Chrysler Building",
+    "h": "",
+    "d": 3.8,
+    "s": 0,
+    "t": "",
+    "dt": "Dec 14"
+  },
+  {
+    "n": "Tour de Coffee: BAZU! by Superwow Coffee",
+    "h": "",
+    "d": 4,
+    "s": 0,
+    "t": "",
+    "dt": "Dec 11"
+  },
+  {
+    "n": "Tour de Coffee: Little Flower Cafe",
+    "h": "",
+    "d": 3.7,
+    "s": 0,
+    "t": "",
+    "dt": "Dec 9"
+  },
+  {
+    "n": "Tour de Coffee: Ground Central Coffee Company",
+    "h": "",
+    "d": 4.5,
+    "s": 0,
+    "t": "",
+    "dt": "Dec 7"
+  },
+  {
+    "n": "Tour de Coffee: Kis Café & Books",
+    "h": "",
+    "d": 5.4,
+    "s": 0,
+    "t": "",
+    "dt": "Dec 6"
+  },
+  {
+    "n": "Tour de Coffee: LOKL Cafe SoHo",
+    "h": "",
+    "d": 5.6,
+    "s": 0,
+    "t": "",
+    "dt": "Dec 2"
+  },
+  {
+    "n": "Tour de Coffee: Acro 🌧️",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 30"
+  },
+  {
+    "n": "Tour de Coffee: Somedays Bakery - Midtown",
+    "h": "",
+    "d": 3.5,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 25"
+  },
+  {
+    "n": "Tour de Coffee: Poetica Coffee",
+    "h": "",
+    "d": 4.2,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 23"
+  },
+  {
+    "n": "Tour de Coffee: Paper Sons Cafe",
+    "h": "",
+    "d": 3.9,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 20"
+  },
+  {
+    "n": "Tour de Coffee: Embriago Coffee",
+    "h": "",
+    "d": 5.5,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 18"
+  },
+  {
+    "n": "Tour de Coffee: Bunny&Bro Coffee",
+    "h": "",
+    "d": 3.4,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 16"
+  },
+  {
+    "n": "Tour de Coffee: Villager",
+    "h": "",
+    "d": 8.4,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 15"
+  },
+  {
+    "n": "Tour de Coffee: Kaafi by Chaiguy",
+    "h": "",
+    "d": 5.6,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 11"
+  },
+  {
+    "n": "Tour de Coffee: Ten Thousand Coffee",
+    "h": "",
+    "d": 3.1,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 9"
+  },
+  {
+    "n": "Tour de Coffee: NaiSnow Tea and Bakery (Flushing)",
+    "h": "",
+    "d": 10.2,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 8"
+  },
+  {
+    "n": "Tour de Coffee: WatchHouse Midtown East",
+    "h": "",
+    "d": 3.3,
+    "s": 0,
+    "t": "",
+    "dt": "Nov 4"
+  },
+  {
+    "n": "Tour de Coffee: The Bakery Room",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 28"
+  },
+  {
+    "n": "Tour de Coffee: Overflow Coffee",
+    "h": "",
+    "d": 2.8,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 26"
+  },
+  {
+    "n": "Tour de Coffee: La Cabra",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 23"
+  },
+  {
+    "n": "Tour de Coffee: Solid State Coffee",
+    "h": "",
+    "d": 10.7,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 21"
+  },
+  {
+    "n": "Tour de Coffee: REGULAR NYC",
+    "h": "",
+    "d": 4.8,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 19"
+  },
+  {
+    "n": "Tour de Coffee: Church of Heavenly Rest Café",
+    "h": "",
+    "d": 6,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 18"
+  },
+  {
+    "n": "Tour de Coffee: BUDDY BUDDY · Nut Butter Coffee Bar",
+    "h": "",
+    "d": 3.4,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 16"
+  },
+  {
+    "n": "Tour de Coffee: No Plates Coffee",
+    "h": "",
+    "d": 4.4,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 14"
+  },
+  {
+    "n": "Tour de Coffee: La Cabra",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 12"
+  },
+  {
+    "n": "Tour de Coffee: le gaz",
+    "h": "",
+    "d": 4.7,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 9"
+  },
+  {
+    "n": "Tour de Coffee: FIFTH SQUARE",
+    "h": "",
+    "d": 7.6,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 7"
+  },
+  {
+    "n": "Tour de Coffee: The Mandarin",
+    "h": "",
+    "d": 5.2,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 5"
+  },
+  {
+    "n": "Tour de Coffee: Moon Coffee Lab",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Oct 2"
+  },
+  {
+    "n": "Tour de Coffee: Radio bakery",
+    "h": "",
+    "d": 5.4,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 30"
+  },
+  {
+    "n": "Tour de Coffee: Da Capo Aperitivo e Caffè",
+    "h": "",
+    "d": 4.1,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 28"
+  },
+  {
+    "n": "Tour de Coffee: Drip Drop Café",
+    "h": "",
+    "d": 5.5,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 27"
+  },
+  {
+    "n": "Tour de Coffee: Café Integral",
+    "h": "",
+    "d": 3.6,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 25"
+  },
+  {
+    "n": "Tour de Coffee: Nick + Sons Bakery",
+    "h": "",
+    "d": 5,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 23"
+  },
+  {
+    "n": "Tour de Coffee: Manjul Coffee & Clothing",
+    "h": "",
+    "d": 4.4,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 21"
+  },
+  {
+    "n": "Tour de Coffee: La Farine Pâtisserie et Café",
+    "h": "",
+    "d": 3.3,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 18"
+  },
+  {
+    "n": "Tour de Coffee: on Broome",
+    "h": "",
+    "d": 7.4,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 16"
+  },
+  {
+    "n": "Tour de Coffee: Hutch and Waldo",
+    "h": "",
+    "d": 5.3,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 14"
+  },
+  {
+    "n": "Tour de Coffee: Ralph's Coffee",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 11"
+  },
+  {
+    "n": "Tour de Coffee: Fast Times",
+    "h": "",
+    "d": 7.8,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 9"
+  },
+  {
+    "n": "Tour de Coffee: Dell'Aria - Italian Love for Coffee",
+    "h": "",
+    "d": 4.2,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 7"
+  },
+  {
+    "n": "Tour de Coffee: Harbour Kafe",
+    "h": "",
+    "d": 6.4,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 6"
+  },
+  {
+    "n": "Tour de Coffee: Librae Bakery",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 4"
+  },
+  {
+    "n": "Tour de Coffee: Cafe Diem NYC",
+    "h": "",
+    "d": 6.9,
+    "s": 0,
+    "t": "",
+    "dt": "Sep 2"
+  },
+  {
+    "n": "Tour de Coffee: Red Beard Coffee & Bakery",
+    "h": "",
+    "d": 4.4,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 31"
+  },
+  {
+    "n": "Tour de Coffee: Devoción",
+    "h": "",
+    "d": 3.3,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 28"
+  },
+  {
+    "n": "Tour de Coffee: Little Flower Cafe 🌺",
+    "h": "",
+    "d": 4.4,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 26"
+  },
+  {
+    "n": "Tour de Coffee: 787 Coffee",
+    "h": "",
+    "d": 3.4,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 24"
+  },
+  {
+    "n": "Tour de Coffee: Tatte Bakery & Cafe | Gramercy",
+    "h": "",
+    "d": 4.1,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 21"
+  },
+  {
+    "n": "Tour de Coffee: Taikii Cafe",
+    "h": "",
+    "d": 5.2,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 19"
+  },
+  {
+    "n": "Tour de Coffee: Remi43 Flower & Coffee 🌧️",
+    "h": "",
+    "d": 3.7,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 17"
+  },
+  {
+    "n": "Tour de Coffee: Asano x Petit Dough",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 14"
+  },
+  {
+    "n": "Tour de Coffee: Smør Bakery",
+    "h": "",
+    "d": 7.6,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 12"
+  },
+  {
+    "n": "Tour de Coffee: La Cabra",
+    "h": "",
+    "d": 3.1,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 10"
+  },
+  {
+    "n": "Tour de Coffee: L’Appartement 4F",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 7"
+  },
+  {
+    "n": "Tour de Coffee: King's Street Coffee",
+    "h": "",
+    "d": 3.2,
+    "s": 0,
+    "t": "",
+    "dt": "Aug 5"
+  },
+  {
+    "n": "Tour de Coffee: Espresso Bar ,,Tiger”",
+    "h": "",
+    "d": 5,
+    "s": 0,
+    "t": "",
+    "dt": "Jul 29"
+  },
+  {
+    "n": "Tour de Coffee: Qahwah House - Broadway",
+    "h": "",
+    "d": 3.7,
+    "s": 0,
+    "t": "",
+    "dt": "Jul 27"
+  },
+  {
+    "n": "Tour de Coffee: Blue Bottle Coffee",
+    "h": "",
+    "d": 5,
+    "s": 0,
+    "t": "",
+    "dt": "Jul 26"
+  },
+  {
+    "n": "Tour de Coffee: Canyon Coffee",
+    "h": "",
+    "d": 6.9,
+    "s": 0,
+    "t": "",
+    "dt": "Jul 22"
+  },
+  {
+    "n": "Tour de Coffee: Poetica Coffee",
+    "h": "",
+    "d": 4.6,
+    "s": 0,
+    "t": "",
+    "dt": "Jul 20"
+  },
+  {
+    "n": "Tour de Coffee: Diljān Bakery",
+    "h": "",
+    "d": 6.3,
+    "s": 0,
+    "t": "",
+    "dt": "Jul 19"
+  },
+  {
+    "n": "Tour de Coffee: Dreamers Coffee House",
+    "h": "",
+    "d": 7.2,
+    "s": 0,
+    "t": "",
+    "dt": "Jul 15"
+  },
+  {
+    "n": "Tour de Coffee: Voyager Espresso",
+    "h": "",
+    "d": 5.4,
+    "s": 0,
+    "t": "",
+    "dt": "Jul 13"
+  },
   {
     "n": "Tour de Coffee: Harbour Kafe",
     "h": "",

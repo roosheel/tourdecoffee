@@ -1,15 +1,5 @@
 import SectionHeader from "./ui/SectionHeader";
-import Figures from "./ui/Figures";
-import { ABOUT_FIGURES } from "../content/site";
-import { shops } from "../shops";
 import "./About.css";
-
-const figures = [
-  ABOUT_FIGURES.frequency,
-  { value: shops.length, name: "shops so far" },
-  ABOUT_FIGURES.groupSize,
-  ABOUT_FIGURES.pace,
-];
 
 export default function About() {
   return (
@@ -27,7 +17,6 @@ export default function About() {
             ending it caffeinated. If that&rsquo;s you, just show up. Seriously. We&rsquo;re nice.
           </p>
         </div>
-        <Figures items={figures} />
       </div>
     </section>
   );

@@ -12,7 +12,7 @@ Live at https://roosheel.github.io/tourdecoffee/
 | `npm test` | Unit tests (Node's built-in runner) |
 | `npm run build` | Full site in `dist/`, with every generated page and image |
 | `npm run preview` | Serve `dist/` locally |
-| `npm run sync` | Pull runs from Strava into `src/data.js` (needs `.env`, see `.env.example`) |
+| `npm run sync` | Pull runs and photo links from Strava into `src/data.js` and `public/` (needs `.env`, see `.env.example`) |
 
 ## The site publishes itself
 
@@ -62,7 +62,7 @@ src/
   styles/      tokens, base rules, shared primitives
   generated/   derived at build time, not committed
 scripts/
-  sync-strava.mjs   Strava to src/data.js and public/routes.json
+  sync-strava.mjs   Strava to src/data.js, public/routes.json and public/photos.json
   publish/          build-time generators: run pages, images, poster
 ```
 
