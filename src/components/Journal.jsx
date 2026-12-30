@@ -5,7 +5,9 @@ import SegmentedControl from "./ui/SegmentedControl";
 import RunPicker from "./journal/RunPicker";
 import RunMap from "./journal/RunMap";
 import RunDetail from "./journal/RunDetail";
+import RunPhotos from "./journal/RunPhotos";
 import { useRoutes } from "./journal/useRoutes";
+import { usePhotos } from "./journal/usePhotos";
 import { runIdFromPath, runPath } from "../lib/runs";
 import { runs } from "../data";
 import { shops } from "../shops";
@@ -46,6 +48,7 @@ export default function Journal() {
   const [selectedId, setSelectedId] = useState(runFromAddress);
   const sectionRef = useRef(null);
   const routeOf = useRoutes();
+  const photosOf = usePhotos();
 
   // A visitor who followed a link to one run lands on the journal, not at the top of the page.
   useEffect(() => {
@@ -141,6 +144,7 @@ export default function Journal() {
                 onSelectRun={(visit) => select(visit.id)}
               />
             </div>
+            <RunPhotos key={run.id} run={run} photos={photosOf(run)} />
           </>
         ) : (
           <p className="empty">No runs match &ldquo;{query}&rdquo;. Try a shorter search.</p>

@@ -37,7 +37,7 @@ jobs:
       - name: Commit new runs
         id: commit
         run: |
-          files="src/data.js public/routes.json src/annotations.json"
+          files="src/data.js public/routes.json public/photos.json src/annotations.json"
 
           # The script leaves these files untouched when Strava has nothing new,
           # so a day with no new run makes no commit and no deploy.

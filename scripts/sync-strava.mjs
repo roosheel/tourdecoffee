@@ -14,6 +14,8 @@
  *   npm run sync              # uses summary polylines (fast, one API call)
  *   npm run sync -- --detailed # fetches full polylines per activity (slower, prettier routes)
  *
+ * Photo links go to public/photos.json. The images stay on Strava's servers.
+ *
  * Credentials come from a .env file at the project root, or from real
  * environment variables (that is how the scheduled GitHub Actions job passes
  * them; see .github/workflows/sync-strava.yml). The refresh token must carry
@@ -31,6 +33,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 const DATA_PATH = join(ROOT, "src", "data.js");
 const ROUTES_PATH = join(ROOT, "public", "routes.json");
+const PHOTOS_PATH = join(ROOT, "public", "photos.json");
 const ANNOTATIONS_PATH = join(ROOT, "src", "annotations.json");
 const ENV_PATH = join(ROOT, ".env");
 
@@ -40,6 +43,11 @@ const DETAILED = process.argv.includes("--detailed");
 // January 4, 2027). When the old address is retired, change it here.
 const STRAVA_API = "https://www.strava.com/api/v3";
 const STRAVA_TOKEN_URL = "https://www.strava.com/oauth/token";
+
+// Photos take one request per run, and Strava allows 100 reads per 15 minutes.
+// Whatever is left over is picked up by the next sync.
+const MAX_PHOTO_REQUESTS = 80;
+const PHOTO_SIZE = 2048;
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -205,6 +213,54 @@ function fetchDetailedPolyline(token, activityId) {
   }
 }
 
+/**
+ * Photo links for every run, keyed by Strava activity id. A run is only asked
+ * about again when its photo count changes. Photos carry a GPS location in the
+ * API; it is deliberately not kept, because photos.json is public.
+ */
+function syncPhotos(token, activities) {
+  const known = existsSync(PHOTOS_PATH) ? JSON.parse(readFileSync(PHOTOS_PATH, "utf-8")) : {};
+  const photos = {};
+  let requests = 0;
+  let waiting = 0;
+  let refused = false;
+
+  for (const { id, total_photo_count: count } of activities) {
+    if (!count) continue;
+    if (known[id]) photos[id] = known[id];
+    if (known[id]?.count === count) continue;
+    if (refused || requests >= MAX_PHOTO_REQUESTS) {
+      waiting++;
+      continue;
+    }
+
+    requests++;
+    const found = curlJson(
+      `${STRAVA_API}/activities/${id}/photos?size=${PHOTO_SIZE}&photo_sources=true`,
+      { headers: { Authorization: `Bearer ${token}` } }
+    );
+    if (!Array.isArray(found)) {
+      console.warn(`  ↳ Strava refused a photo request: ${found.message}`);
+      refused = true;
+      waiting++;
+      continue;
+    }
+    photos[id] = {
+      count,
+      items: found
+        .filter((photo) => !photo.video_url && photo.urls?.[PHOTO_SIZE])
+        .sort((a, b) => a.created_at_local.localeCompare(b.created_at_local))
+        .map((photo) => photo.urls[PHOTO_SIZE]),
+    };
+  }
+
+  writeFileSync(PHOTOS_PATH, JSON.stringify(photos));
+  console.log(`Photos: ${requests} runs checked, ${Object.keys(photos).length} runs in public/photos.json`);
+  if (waiting > 0) {
+    console.log(`  ↳ ${waiting} runs still to fetch. Sync again in 15 minutes for the next batch.`);
+  }
+}
+
 // ---------------------------------------------------------------------------
 // Main
 // ---------------------------------------------------------------------------
@@ -360,7 +416,10 @@ export const coffeeLog = ${JSON.stringify(coffeeLog, null, 2)};
     console.log(`Wrote ${runs.length} runs to src/data.js`);
   }
 
-  // 8. Scaffold annotations for new runs
+  // 8. Photos
+  syncPhotos(token, runActivities);
+
+  // 9. Scaffold annotations for new runs
   let newCount = 0;
   for (const r of runs) {
     const key = String(r.stravaId);
