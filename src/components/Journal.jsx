@@ -136,15 +136,17 @@ export default function Journal() {
                 routeOf={routeOf}
                 onSelectShop={(picked) => select((picked.runs.find(isListed) ?? listed[0]).id)}
               />
-              <RunDetail
-                run={run}
-                totalRuns={runs.length}
-                shop={shop}
-                otherVisits={shop.runs.filter((visit) => visit !== run && isListed(visit))}
-                onSelectRun={(visit) => select(visit.id)}
-              />
+              <div className="journal__side">
+                <RunDetail
+                  run={run}
+                  totalRuns={runs.length}
+                  shop={shop}
+                  otherVisits={shop.runs.filter((visit) => visit !== run && isListed(visit))}
+                  onSelectRun={(visit) => select(visit.id)}
+                />
+                <RunPhotos key={run.id} run={run} photos={photosOf(run)} />
+              </div>
             </div>
-            <RunPhotos key={run.id} run={run} photos={photosOf(run)} />
           </>
         ) : (
           <p className="empty">No runs match &ldquo;{query}&rdquo;. Try a shorter search.</p>

@@ -58,12 +58,26 @@ function ActiveRoute({ route, isAnimating, onDrawn }) {
   );
 }
 
+/** Leaflet only measures itself when the window resizes; the map also grows with the column beside it. */
+function FollowSize() {
+  const map = useMap();
+
+  useEffect(() => {
+    const observer = new ResizeObserver(() => map.invalidateSize({ animate: false }));
+    observer.observe(map.getContainer());
+    return () => observer.disconnect();
+  }, [map]);
+
+  return null;
+}
+
 /** Pan and zoom so the whole selected route is in view. */
 function FitRoute({ route }) {
   const map = useMap();
 
   useEffect(() => {
     if (route.length < 2) return;
+    map.invalidateSize({ animate: false });
     map.fitBounds(L.latLngBounds(route), {
       padding: [40, 40],
       maxZoom: 15,
@@ -115,6 +129,7 @@ export default function RunMap({ run, runs, shops, routeOf, onSelectShop }) {
         zoomControl={false}
       >
         <TileLayer url={TILES.url} attribution={TILES.attribution} className={TILES.className} />
+        <FollowSize />
         <FitRoute route={route} />
 
         {routeMode === "all" &&
