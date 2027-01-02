@@ -226,9 +226,10 @@ function syncPhotos(token, activities) {
   let refused = false;
 
   for (const { id, total_photo_count: count } of activities) {
-    if (!count) continue;
+    // Strava's activity list sometimes reports no photos for a run that has
+    // them, so a missing count never removes photos that are already known.
     if (known[id]) photos[id] = known[id];
-    if (known[id]?.count === count) continue;
+    if (!count || known[id]?.count === count) continue;
     if (refused || requests >= MAX_PHOTO_REQUESTS) {
       waiting++;
       continue;
