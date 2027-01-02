@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { usePrefersReducedMotion } from "../../hooks/usePrefersReducedMotion";
 import { shopName } from "../../lib/runs";
 import { thumbnail } from "../../lib/photos";
 
@@ -10,6 +11,7 @@ export default function RunPhotos({ run, photos }) {
   const dialogRef = useRef(null);
   const stripRef = useRef(null);
   const isOpen = openIndex !== null;
+  const reducedMotion = usePrefersReducedMotion();
 
   useEffect(() => {
     if (isOpen) dialogRef.current?.showModal();
@@ -40,7 +42,7 @@ export default function RunPhotos({ run, photos }) {
   // One press moves the carousel on by a full view; scroll snapping lines it up.
   const slide = (direction) => {
     const strip = stripRef.current;
-    strip.scrollBy({ left: direction * strip.clientWidth, behavior: "smooth" });
+    strip.scrollBy({ left: direction * strip.clientWidth, behavior: reducedMotion ? "instant" : "smooth" });
   };
 
   const onKeyDown = (event) => {

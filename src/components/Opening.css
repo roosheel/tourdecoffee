@@ -111,7 +111,7 @@
   grid-area: 1 / 1;
   min-width: 0;
   transition:
-    opacity var(--duration) var(--ease),
+    opacity var(--duration) var(--ease-out),
     visibility var(--duration);
 }
 
@@ -288,6 +288,11 @@
 /* Both buttons stay on one line in the narrowest split column. */
 .opening--split .pitch__actions .btn {
   padding-inline: 1.5rem;
+}
+
+/* As wide as the column, so the image has a size before it has loaded. */
+.opening--split .opening__title {
+  justify-self: stretch;
 }
 
 /* The name gives way before the pitch does on a short screen. */

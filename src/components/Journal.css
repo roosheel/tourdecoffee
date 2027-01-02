@@ -29,6 +29,7 @@
   flex: 1;
   gap: var(--space-1);
   overflow-x: auto;
+  overscroll-behavior-x: contain; /* a swipe past the end does not leave the page */
   scrollbar-width: none;
 }
 
@@ -40,7 +41,8 @@
   transition:
     background-color var(--duration-fast) ease-out,
     border-color var(--duration-fast) ease-out,
-    color var(--duration-fast) ease-out;
+    color var(--duration-fast) ease-out,
+    scale var(--duration-fast) var(--ease-out);
 }
 
 .run-picker__run {
@@ -55,10 +57,12 @@
   color: var(--ink);
 }
 
-.run-picker__run:hover,
-.run-picker__step:hover:not(:disabled) {
-  border-color: var(--ink);
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .run-picker__run:hover,
+  .run-picker__step:hover:not(:disabled) {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
 }
 
 .run-picker__run[aria-pressed="true"] {
@@ -170,8 +174,10 @@
   transition: scale var(--duration-fast) ease-out;
 }
 
-.bean-marker:hover svg {
-  scale: 1.4;
+@media (hover: hover) and (pointer: fine) {
+  .bean-marker:hover svg {
+    scale: 1.4;
+  }
 }
 
 .bean-marker__body {
@@ -225,6 +231,20 @@
 }
 
 /* Detail panel */
+
+/* Both labels share one cell, so the link beside them never moves. */
+.share-run {
+  display: grid;
+  justify-items: start;
+}
+
+.share-run > * {
+  grid-area: 1 / 1;
+}
+
+.share-run > [aria-hidden="true"] {
+  visibility: hidden;
+}
 
 .run-detail {
   display: flex;
@@ -304,6 +324,7 @@
   margin-top: var(--space-3);
   padding: 0;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
   list-style: none;
@@ -322,6 +343,7 @@
   padding: 0;
   background: var(--panel);
   cursor: zoom-in;
+  transition: scale var(--duration-fast) var(--ease-out);
 }
 
 .run-photos__thumb--waiting {
@@ -340,8 +362,10 @@
   transition: opacity var(--duration-fast) ease-out;
 }
 
-.run-photos__thumb:hover img {
-  opacity: 0.85;
+@media (hover: hover) and (pointer: fine) {
+  .run-photos__thumb:hover img {
+    opacity: 0.85;
+  }
 }
 
 .photo-viewer {
@@ -356,6 +380,25 @@
 
 .photo-viewer::backdrop {
   background: rgb(0 0 0 / 0.85);
+}
+
+/* The viewer covers the whole screen, so it eases in instead of snapping on. */
+.photo-viewer,
+.photo-viewer::backdrop {
+  transition:
+    opacity var(--duration) var(--ease-out),
+    scale var(--duration) var(--ease-out);
+}
+
+@starting-style {
+  .photo-viewer[open],
+  .photo-viewer[open]::backdrop {
+    opacity: 0;
+  }
+
+  .photo-viewer[open] {
+    scale: 0.97;
+  }
 }
 
 .photo-viewer__photo {

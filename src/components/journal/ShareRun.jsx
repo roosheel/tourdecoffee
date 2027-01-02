@@ -28,8 +28,13 @@ export default function ShareRun({ run }) {
 
   return (
     <p className="run-detail__links">
-      <button type="button" className="link" onClick={share}>
-        {copied ? "Link copied" : "Share this run"}
+      <button type="button" className="share-run" aria-live="polite" onClick={share}>
+        <span className="link" aria-hidden={copied}>
+          Share this run
+        </span>
+        <span className="link" aria-hidden={!copied}>
+          Link copied
+        </span>
       </button>
       <a
         className="link"

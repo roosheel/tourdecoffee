@@ -7,8 +7,8 @@
   z-index: var(--z-header);
   color: var(--ink-soft);
   transition:
-    background-color var(--duration) var(--ease),
-    box-shadow var(--duration) var(--ease);
+    background-color var(--duration-fast) ease,
+    box-shadow var(--duration-fast) ease;
 }
 
 .site-header--solid {
@@ -49,8 +49,10 @@
 }
 
 /* Spotlight: hovering one link dims its neighbours. */
-.site-nav:hover .site-nav__link:not(:hover) {
-  opacity: 0.45;
+@media (hover: hover) and (pointer: fine) {
+  .site-nav:hover .site-nav__link:not(:hover) {
+    opacity: 0.45;
+  }
 }
 
 .site-nav__cta {

@@ -1,6 +1,7 @@
 import { memo, useEffect, useMemo, useRef, useState } from "react";
 import { MapContainer, Marker, Polyline, TileLayer, Tooltip, useMap } from "react-leaflet";
 import L from "leaflet";
+import { usePrefersReducedMotion } from "../../hooks/usePrefersReducedMotion";
 import "leaflet/dist/leaflet.css";
 import SegmentedControl from "../ui/SegmentedControl";
 import { shopIcon, startIcon } from "./mapIcons";
@@ -146,6 +147,11 @@ function ActiveRoute({ route, isAnimating, onDrawn }) {
  */
 function FitRoute({ route, cardRef }) {
   const map = useMap();
+  const reducedMotion = usePrefersReducedMotion();
+  const glide = useRef(!reducedMotion);
+  useEffect(() => {
+    glide.current = !reducedMotion;
+  }, [reducedMotion]);
 
   useEffect(() => {
     if (route.length < 2) return undefined;
@@ -164,7 +170,7 @@ function FitRoute({ route, cardRef }) {
         duration: 0.5,
       });
     };
-    fit(true);
+    fit(glide.current);
 
     const { clientWidth, clientHeight } = container;
     let size = `${clientWidth}x${clientHeight}`;

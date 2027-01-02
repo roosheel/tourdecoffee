@@ -11,13 +11,19 @@
   transition-delay: 0s;
 }
 
+/* It leaves a little faster than it arrives. */
+.mobile-menu--open .mobile-menu__backdrop,
+.mobile-menu--open .mobile-menu__panel {
+  transition-duration: var(--duration-drawer);
+}
+
 .mobile-menu__backdrop {
   position: absolute;
   inset: 0;
   width: 100%;
   background: rgb(0 0 0 / 0.4);
   opacity: 0;
-  transition: opacity var(--duration) var(--ease);
+  transition: opacity var(--duration) var(--ease-out);
 }
 
 .mobile-menu--open .mobile-menu__backdrop {
@@ -33,10 +39,11 @@
   max-width: 26rem;
   padding: var(--space-7) var(--space-6) var(--space-6);
   overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--night);
   color: var(--on-night);
   translate: 100% 0;
-  transition: translate var(--duration) var(--ease);
+  transition: translate var(--duration) var(--ease-drawer);
 }
 
 .mobile-menu--open .mobile-menu__panel {

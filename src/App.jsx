@@ -10,17 +10,21 @@ const CalendarPage = lazy(() => import("./pages/CalendarPage"));
 export default function App() {
   const view = viewFromPath(window.location.pathname);
 
+  // The footer waits for the calendar, or it would start at the top and jump.
   return (
     <>
       <Navbar view={view} />
       {view === "calendar" ? (
         <Suspense fallback={<main aria-busy="true" />}>
           <CalendarPage />
+          <Footer />
         </Suspense>
       ) : (
-        <HomePage />
+        <>
+          <HomePage />
+          <Footer />
+        </>
       )}
-      <Footer />
     </>
   );
 }

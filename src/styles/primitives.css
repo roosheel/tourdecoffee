@@ -77,8 +77,10 @@
   transition: text-decoration-color var(--duration-fast) ease-out;
 }
 
-.link:hover {
-  text-decoration-color: currentColor;
+@media (hover: hover) and (pointer: fine) {
+  .link:hover {
+    text-decoration-color: currentColor;
+  }
 }
 
 .visually-hidden {
@@ -111,7 +113,8 @@
   transition:
     background-color var(--duration-fast) ease-out,
     color var(--duration-fast) ease-out,
-    border-color var(--duration-fast) ease-out;
+    border-color var(--duration-fast) ease-out,
+    scale var(--duration-fast) var(--ease-out);
 }
 
 /* On the narrowest phones a long label wraps instead of running off the screen. */
@@ -124,10 +127,18 @@
   }
 }
 
-.btn:hover {
+.btn:active {
   background: var(--ink);
   border-color: var(--ink);
   color: var(--paper);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+  }
 }
 
 .btn--small {
@@ -140,10 +151,18 @@
   color: var(--on-night);
 }
 
-.btn--on-dark:hover {
+.btn--on-dark:active {
   background: var(--on-night);
   border-color: var(--on-night);
   color: var(--night);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn--on-dark:hover {
+    background: var(--on-night);
+    border-color: var(--on-night);
+    color: var(--night);
+  }
 }
 
 /* Square icon button: previous and next ------------------------------------- */
@@ -155,15 +174,49 @@
   width: 2.5rem;
   height: 2.5rem;
   border: var(--hairline);
-  transition: border-color var(--duration-fast) ease-out;
+  transition:
+    border-color var(--duration-fast) ease-out,
+    scale var(--duration-fast) var(--ease-out);
 }
 
-.step-btn:hover:not(:disabled) {
-  border-color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .step-btn:hover:not(:disabled) {
+    border-color: var(--ink);
+  }
 }
 
 .step-btn:disabled {
   color: var(--rule);
+}
+
+/* Press: every boxed control answers the finger the moment it lands.
+   It replaces the browser's gray tap flash. --------------------------------- */
+
+.btn,
+.step-btn,
+.run-picker__run,
+.run-picker__step,
+.run-photos__thumb {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.step-btn:active:not(:disabled),
+.run-picker__run:active,
+.run-picker__step:active:not(:disabled) {
+  border-color: var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn:active,
+  .step-btn:active:not(:disabled),
+  .run-picker__run:active,
+  .run-picker__step:active:not(:disabled),
+  .run-photos__thumb:active {
+    scale: var(--press);
+  }
 }
 
 /* Search field ------------------------------------------------------------ */
@@ -190,6 +243,13 @@
   border-radius: 0;
   background: transparent;
   font-size: var(--text-body);
+}
+
+/* iPhones zoom the page into any field with text under 16px. */
+@media (pointer: coarse) {
+  .field__input {
+    font-size: 1rem;
+  }
 }
 
 .field__input::placeholder {
@@ -227,8 +287,10 @@
     border-color var(--duration-fast) ease-out;
 }
 
-.segmented__option:hover {
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .segmented__option:hover {
+    color: var(--ink);
+  }
 }
 
 .segmented__option[aria-pressed="true"] {
@@ -321,8 +383,10 @@
   transition: color var(--duration-fast) ease-out;
 }
 
-.pagination__page:hover {
-  color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .pagination__page:hover {
+    color: var(--ink);
+  }
 }
 
 .pagination__page[aria-current="page"] {
