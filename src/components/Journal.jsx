@@ -27,7 +27,7 @@ const SORTS = [
   { key: "recent", label: "Recent" },
   { key: "longest", label: "Longest" },
   { key: "shortest", label: "Shortest" },
-  ...(hasRatings ? [{ key: "rating", label: "Top rated" }] : []),
+  ...(hasRatings ? [{ key: "rating", label: "Rating" }] : []),
 ];
 
 // "recent" is the order the data arrives in, so it needs no comparator.
