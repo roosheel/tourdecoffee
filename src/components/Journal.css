@@ -459,6 +459,12 @@
   }
 }
 
+@media (max-width: 24rem) {
+  .journal__toolbar .segmented .label {
+    letter-spacing: 0.12em;
+  }
+}
+
 /* On an upright screen the width sets the photo's size, so it is not boxed in. */
 @media (max-aspect-ratio: 3 / 4) {
   .photo-viewer__photo {
