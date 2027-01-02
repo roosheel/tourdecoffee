@@ -27,8 +27,10 @@
   transition: color var(--duration-fast) ease-out;
 }
 
-.site-footer__links a:hover {
-  color: var(--accent-ink);
+@media (hover: hover) and (pointer: fine) {
+  .site-footer__links a:hover {
+    color: var(--accent-ink);
+  }
 }
 
 .site-footer__legal {

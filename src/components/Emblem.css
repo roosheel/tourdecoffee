@@ -43,6 +43,10 @@
   text-align: left;
 }
 
+.tally--loading {
+  visibility: hidden;
+}
+
 /* Name, dotted leader, value: the way a till receipt sets a line. */
 .tally__row {
   display: flex;

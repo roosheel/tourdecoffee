@@ -79,8 +79,10 @@
   inset: 0;
 }
 
-.calendar__run:hover {
-  color: var(--accent-ink);
+@media (hover: hover) and (pointer: fine) {
+  .calendar__run:hover {
+    color: var(--accent-ink);
+  }
 }
 
 .calendar__run-name {
@@ -165,8 +167,10 @@
   transition: color var(--duration-fast) ease-out;
 }
 
-.month-runs__run:hover {
-  color: var(--accent-ink);
+@media (hover: hover) and (pointer: fine) {
+  .month-runs__run:hover {
+    color: var(--accent-ink);
+  }
 }
 
 .month-runs__day,

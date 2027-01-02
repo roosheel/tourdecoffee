@@ -6,14 +6,14 @@ import Pagination from "./ui/Pagination";
 import Stars from "./ui/Stars";
 import { cx } from "../lib/cx";
 import { shopName } from "../lib/runs";
-import { coffeeLog } from "../data";
+import { runs } from "../data";
 import { shops as allShops } from "../shops";
 import "./CoffeeLog.css";
 
 const PAGE_SIZES = [10, 20, 30].map((size) => ({ key: size, label: String(size) }));
 
 // Sorting by rating is offered once any stop has a rating.
-const hasRatings = coffeeLog.some((shop) => shop.s > 0);
+const hasRatings = runs.some((shop) => shop.stars > 0);
 
 const SORTS = [
   { key: "recent", label: "Recent" },
@@ -24,32 +24,32 @@ const SORTS = [
 
 // "recent" is the order the data arrives in, so it needs no comparator.
 const COMPARATORS = {
-  name: (a, b) => shopName(a.n).localeCompare(shopName(b.n)),
-  distance: (a, b) => b.d - a.d,
-  rating: (a, b) => b.s - a.s,
+  name: (a, b) => shopName(a.name).localeCompare(shopName(b.name)),
+  distance: (a, b) => b.distance - a.distance,
+  rating: (a, b) => b.stars - a.stars,
 };
 
-const hasReviews = coffeeLog.some((shop) => shop.t);
+const hasReviews = runs.some((shop) => shop.note);
 
-const entryKey = (shop) => `${shop.n}|${shop.dt}`;
+const shortDate = (date) => date.replace(/, \d{4}$/, "");
 
 function matches(shop, query) {
-  return shop.n.toLowerCase().includes(query) || Boolean(shop.h?.toLowerCase().includes(query));
+  return shop.name.toLowerCase().includes(query) || Boolean(shop.hood?.toLowerCase().includes(query));
 }
 
 function LogEntry({ shop, expanded, onToggle }) {
   const summary = (
     <>
-      <span className="log-entry__name">{shopName(shop.n)}</span>
-      {shop.h && <span className="log-entry__hood">{shop.h}</span>}
-      <Stars value={shop.s} />
-      <span className="log-entry__distance">{shop.d} mi</span>
-      <span className="log-entry__date">{shop.dt}</span>
+      <span className="log-entry__name">{shopName(shop.name)}</span>
+      {shop.hood && <span className="log-entry__hood">{shop.hood}</span>}
+      <Stars value={shop.stars} />
+      <span className="log-entry__distance">{shop.distance} mi</span>
+      <span className="log-entry__date">{shortDate(shop.date)}</span>
     </>
   );
 
   // Only entries with a review open.
-  if (!shop.t) {
+  if (!shop.note) {
     return (
       <li className="log-entry">
         <div className="log-entry__summary">{summary}</div>
@@ -68,7 +68,7 @@ function LogEntry({ shop, expanded, onToggle }) {
         {summary}
       </button>
       <div className="log-entry__review" inert={!expanded}>
-        <blockquote>&ldquo;{shop.t}&rdquo;</blockquote>
+        <blockquote>&ldquo;{shop.note}&rdquo;</blockquote>
       </div>
     </li>
   );
@@ -83,7 +83,7 @@ export default function CoffeeLog() {
 
   const shops = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const found = q ? coffeeLog.filter((shop) => matches(shop, q)) : [...coffeeLog];
+    const found = q ? runs.filter((shop) => matches(shop, q)) : [...runs];
     const compare = COMPARATORS[sortBy];
     return compare ? found.sort(compare) : found;
   }, [query, sortBy]);
@@ -108,7 +108,7 @@ export default function CoffeeLog() {
     <section id="log" className="section coffee-log">
       <div className="container">
         <SectionHeader title="Coffee log">
-          {coffeeLog.length} stops at {allShops.length} shops.
+          {runs.length} stops at {allShops.length} shops.
           {hasReviews && " Select a shop with a review to read it."}
         </SectionHeader>
 
@@ -144,7 +144,7 @@ export default function CoffeeLog() {
         ) : (
           <ul className="coffee-log__entries">
             {visible.map((shop) => {
-              const key = entryKey(shop);
+              const key = shop.id;
               return (
                 <LogEntry
                   key={key}

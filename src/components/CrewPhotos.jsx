@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { useSlideshow } from "../hooks/useSlideshow";
 import { cx } from "../lib/cx";
 import { CREW_PHOTOS } from "../content/site";
@@ -7,24 +8,27 @@ import "./CrewPhotos.css";
  * The crew photos, filling whatever frame they are put in.
  * Crossfades when there are several.
  */
-export default function CrewPhotos() {
+function CrewPhotos() {
   const [current, setCurrent] = useSlideshow(CREW_PHOTOS.length);
 
   return (
     <div className="crew-photos">
       {CREW_PHOTOS.map((photo, i) => (
-        <img
-          key={photo.src}
-          className={cx("crew-photos__photo", i === current && "crew-photos__photo--current")}
-          src={photo.src}
-          alt={photo.alt}
-          aria-hidden={i !== current}
-          style={{ objectPosition: photo.position }}
-          // The first photo is the first thing on the page; the rest can wait.
-          loading={i === 0 ? "eager" : "lazy"}
-          fetchPriority={i === 0 ? "high" : "auto"}
-          decoding="async"
-        />
+        <picture key={photo.src}>
+          {photo.avif && <source srcSet={photo.avif} type="image/avif" />}
+          <img
+            className={cx("crew-photos__photo", i === current && "crew-photos__photo--current")}
+            // The first photo is the first thing on the page; the rest can wait.
+            // These come before src, which starts the download.
+            loading={i === 0 ? "eager" : "lazy"}
+            fetchPriority={i === 0 ? "high" : "auto"}
+            decoding="async"
+            src={photo.src}
+            alt={photo.alt}
+            aria-hidden={i !== current}
+            style={{ objectPosition: photo.position }}
+          />
+        </picture>
       ))}
 
       {CREW_PHOTOS.length > 1 && (
@@ -44,3 +48,6 @@ export default function CrewPhotos() {
     </div>
   );
 }
+
+// The opening renders as the drawing advances; the photos do not change with it.
+export default memo(CrewPhotos);

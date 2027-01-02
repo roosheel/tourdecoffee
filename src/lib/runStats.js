@@ -1,5 +1,3 @@
-import { groupRunsByShop } from "./shops.js";
-
 const TOP_N = 5;
 
 /** Seconds as "52 min", or "1 hr 4 min" from an hour up. */
@@ -10,13 +8,13 @@ export function formatDuration(seconds) {
 }
 
 /**
- * Records and rankings for the stats section, derived from the run list.
+ * Records and rankings for the stats section, derived from the run list and
+ * the same runs grouped by shop.
  * Totals (runs, miles, shops) are shown elsewhere and are not repeated here.
  */
-export function summarizeRuns(runs) {
+export function summarizeRuns(runs, shops) {
   const totalMiles = runs.reduce((sum, run) => sum + run.distance, 0);
   const totalTime = runs.reduce((sum, run) => sum + run.movingTime, 0);
-  const shops = groupRunsByShop(runs);
 
   const hoodCounts = new Map();
   for (const run of runs) {

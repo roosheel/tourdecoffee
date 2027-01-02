@@ -66,9 +66,12 @@
   --z-map-overlay: 1000; /* above Leaflet's own panes */
 
   /* Motion */
-  --ease: cubic-bezier(0.55, 0, 0.1, 1);
-  --duration-fast: 150ms;
-  --duration: 350ms;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);    /* arriving, leaving, and presses */
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1); /* the mobile menu */
+  --press: 0.97;           /* how far a control shrinks under a finger */
+  --duration-fast: 150ms;  /* presses, hovers and color changes */
+  --duration: 250ms;       /* things appearing and disappearing */
+  --duration-drawer: 350ms;
   --duration-slow: 1200ms;
 }
 

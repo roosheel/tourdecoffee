@@ -68,6 +68,12 @@ a {
   color: inherit;
 }
 
+/* A tap acts at once instead of waiting to see if it is a double tap. */
+a,
+button {
+  touch-action: manipulation;
+}
+
 button,
 input {
   font: inherit;

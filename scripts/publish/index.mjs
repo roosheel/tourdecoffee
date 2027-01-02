@@ -13,7 +13,7 @@
 // Nothing here is committed. The daily Strava sync redeploys the site, so
 // a new run gets its page, images and its line on the poster by itself.
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { loadClub, ROOT } from "./club-data.mjs";
 import { withPageMeta } from "./pages.mjs";
 import { toPng } from "./render.mjs";
@@ -61,10 +61,15 @@ write(
   }),
 );
 
+// The app reads a compact copy of the routes, so the full file is not published.
+rmSync(`${DIST}routes.json`, { force: true });
+
 // --- Calendar page -----------------------------------------------------------
+// It has no crew photo, so it does not preload one.
+const calendarHtml = appHtml.replace(/\s*<link rel="preload" as="image"[^>]*>/, "");
 write(
   `${CALENDAR_PATH}index.html`,
-  withPageMeta(appHtml, {
+  withPageMeta(calendarHtml, {
     title: `Calendar | ${CLUB_NAME}`,
     description: `${describeWeek(SCHEDULE)}, at the Apple Store on 5th Ave. All ${totals.runs} completed runs are on the day they were run.`,
     url: `${SITE_URL}${CALENDAR_PATH}`,

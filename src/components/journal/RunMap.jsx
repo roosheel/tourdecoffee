@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { memo, useEffect, useMemo, useRef, useState } from "react";
 import { MapContainer, Marker, Polyline, TileLayer, Tooltip, useMap } from "react-leaflet";
 import L from "leaflet";
+import { usePrefersReducedMotion } from "../../hooks/usePrefersReducedMotion";
 import "leaflet/dist/leaflet.css";
 import SegmentedControl from "../ui/SegmentedControl";
 import { shopIcon, startIcon } from "./mapIcons";
@@ -21,6 +22,85 @@ const DRAW_FRAMES = 90;
 const FRAME_MS = 16;
 // Space kept clear around the selected route, in pixels.
 const FIT_MARGIN = 40;
+// Leaflet rebuilds a marker when it is given a new icon, so each is made once.
+const RESTING_ICON = shopIcon(false);
+const ACTIVE_ICON = shopIcon(true);
+const TOOLTIP_OFFSET = [0, -12];
+const ROUTES_PER_FRAME = 6;
+
+/**
+ * Every run's route but the selected one, drawn faintly. There are hundreds
+ * and nobody selects them, so they skip React and mouse events. They are added
+ * a few per frame, because adding them all at once makes scrolling stutter.
+ */
+function PastRoutes({ run, runs, routeOf, visible }) {
+  const map = useMap();
+  const linesRef = useRef(null);
+
+  useEffect(() => {
+    if (!visible || routeOf(runs[0]).length === 0) return undefined;
+
+    const group = L.layerGroup().addTo(map);
+    const lines = new Map();
+    linesRef.current = { group, lines };
+    let next = 0;
+    let frame = 0;
+
+    const addSome = () => {
+      for (const end = next + ROUTES_PER_FRAME; next < Math.min(end, runs.length); next++) {
+        const line = L.polyline(routeOf(runs[next]), {
+          className: "route route--past",
+          interactive: false,
+        });
+        lines.set(runs[next], line);
+        if (runs[next] !== linesRef.current.selected) {
+          group.addLayer(line);
+          line.bringToBack();
+        }
+      }
+      if (next < runs.length) frame = requestAnimationFrame(addSome);
+    };
+    frame = requestAnimationFrame(addSome);
+
+    return () => {
+      cancelAnimationFrame(frame);
+      linesRef.current = null;
+      group.remove();
+    };
+  }, [map, runs, routeOf, visible]);
+
+  // The selected run has its own line on top, so its faint one steps aside.
+  useEffect(() => {
+    const drawn = linesRef.current;
+    if (!drawn) return undefined;
+    drawn.selected = run;
+    const line = drawn.lines.get(run);
+    if (line) drawn.group.removeLayer(line);
+    return () => {
+      const own = drawn.lines.get(run);
+      if (!own || linesRef.current !== drawn) return;
+      drawn.group.addLayer(own);
+      own.bringToBack();
+    };
+  }, [run, routeOf, visible]);
+
+  return null;
+}
+
+const ShopMarker = memo(function ShopMarker({ shop, isActive, onSelect }) {
+  const eventHandlers = useMemo(() => ({ click: () => onSelect(shop) }), [shop, onSelect]);
+  return (
+    <Marker
+      position={shop.coords}
+      icon={isActive ? ACTIVE_ICON : RESTING_ICON}
+      eventHandlers={eventHandlers}
+    >
+      <Tooltip direction="top" offset={TOOLTIP_OFFSET} opacity={1}>
+        {shop.runs.map((visit) => `#${visit.id}`).join(", ")}
+      </Tooltip>
+    </Marker>
+  );
+});
 
 /** The selected route. When `isAnimating` it draws itself point by point. */
 function ActiveRoute({ route, isAnimating, onDrawn }) {
@@ -67,6 +147,11 @@ function ActiveRoute({ route, isAnimating, onDrawn }) {
  */
 function FitRoute({ route, cardRef }) {
   const map = useMap();
+  const reducedMotion = usePrefersReducedMotion();
+  const glide = useRef(!reducedMotion);
+  useEffect(() => {
+    glide.current = !reducedMotion;
+  }, [reducedMotion]);
 
   useEffect(() => {
     if (route.length < 2) return undefined;
@@ -85,7 +170,7 @@ function FitRoute({ route, cardRef }) {
         duration: 0.5,
       });
     };
-    fit(true);
+    fit(glide.current);
 
     const { clientWidth, clientHeight } = container;
     let size = `${clientWidth}x${clientHeight}`;
@@ -153,15 +238,13 @@ export default function RunMap({ run, runs, shops, routeOf, onSelectShop }) {
         zoom={13}
         zoomControl={false}
       >
-        <TileLayer url={TILES.url} attribution={TILES.attribution} className={TILES.className} />
+        {/* The tiles wait for the route, so only those around it are downloaded. */}
+        {route.length > 0 && (
+          <TileLayer url={TILES.url} attribution={TILES.attribution} className={TILES.className} />
+        )}
         <FitRoute route={route} cardRef={cardRef} />
 
-        {routeMode === "all" &&
-          runs
-            .filter((other) => other !== run)
-            .map((other) => (
-              <Polyline key={other.id} className="route route--past" positions={routeOf(other)} />
-            ))}
+        <PastRoutes run={run} runs={runs} routeOf={routeOf} visible={routeMode === "all"} />
 
         {routeMode !== "hidden" && (
           <ActiveRoute
@@ -173,16 +256,12 @@ export default function RunMap({ run, runs, shops, routeOf, onSelectShop }) {
         )}
 
         {shops.map((shop) => (
-          <Marker
+          <ShopMarker
             key={shop.runs[0].id}
-            position={shop.coords}
-            icon={shopIcon(shop.runs.includes(run))}
-            eventHandlers={{ click: () => onSelectShop(shop) }}
-          >
-            <Tooltip direction="top" offset={[0, -12]} opacity={1}>
-              {shop.runs.map((visit) => `#${visit.id}`).join(", ")}
-            </Tooltip>
-          </Marker>
+            shop={shop}
+            isActive={shop.runs.includes(run)}
+            onSelect={onSelectShop}
+          />
         ))}
         <Marker position={MEETING_POINT} icon={startIcon} interactive={false} />
       </MapContainer>

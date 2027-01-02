@@ -37,8 +37,10 @@
   transition: color var(--duration-fast) ease-out;
 }
 
-.log-entry__summary--toggle:hover {
-  color: var(--accent-ink);
+@media (hover: hover) and (pointer: fine) {
+  .log-entry__summary--toggle:hover {
+    color: var(--accent-ink);
+  }
 }
 
 .log-entry__name {
@@ -72,7 +74,7 @@
 .log-entry__review {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows var(--duration) var(--ease);
+  transition: grid-template-rows var(--duration) var(--ease-out);
 }
 
 .log-entry--expanded .log-entry__review {

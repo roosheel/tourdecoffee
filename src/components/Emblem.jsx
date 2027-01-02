@@ -1,4 +1,6 @@
+import { memo } from "react";
 import { MEETING_SPOT } from "../content/site";
+import { cx } from "../lib/cx";
 import "./Emblem.css";
 
 const percent = (value, of) => `${(value / of) * 100}%`;
@@ -9,7 +11,7 @@ const percent = (value, of) => `${(value / of) * 100}%`;
  * `originRef` is attached to the ring on the meeting point, for a caller
  * that needs to know where it is on screen.
  */
-export function EmblemDrawing({ emblem, canvasRef, originRef }) {
+export const EmblemDrawing = memo(function EmblemDrawing({ emblem, canvasRef, originRef }) {
   // Hold the drawing's shape before the data arrives, so nothing jumps.
   if (!emblem) return <div className="emblem emblem--loading" aria-hidden="true" />;
 
@@ -39,7 +41,12 @@ export function EmblemDrawing({ emblem, canvasRef, originRef }) {
       </span>
     </div>
   );
-}
+});
+
+const NO_RUNS = {
+  totals: { runs: 0, miles: 0, firstDate: "Jan 00, 0000", lastDate: "Jan 00, 0000" },
+  lines: [{ miles: 0, date: "Jan 00, 0000" }],
+};
 
 /**
  * Runs, miles and date. While the emblem is drawing they count up with it;
@@ -47,14 +54,13 @@ export function EmblemDrawing({ emblem, canvasRef, originRef }) {
  * explains the drawing.
  */
 export function EmblemTally({ emblem, line, status, note = false }) {
-  if (!emblem) return null;
-
-  const { totals, lines } = emblem;
+  // Until the data arrives the same lines hold the tally's place, unseen.
+  const { totals, lines } = emblem ?? NO_RUNS;
   const current = lines[line];
   const done = status === "done";
 
   return (
-    <div className="tally">
+    <div className={cx("tally", !emblem && "tally--loading")} aria-hidden={!emblem}>
       <dl>
         <div className="tally__row">
           <dt>Runs</dt>
