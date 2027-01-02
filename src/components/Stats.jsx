@@ -3,9 +3,10 @@ import Stars from "./ui/Stars";
 import { summarizeRuns } from "../lib/runStats";
 import { shopName } from "../lib/runs";
 import { runs } from "../data";
+import { shops } from "../shops";
 import "./Stats.css";
 
-const summary = summarizeRuns(runs);
+const summary = summarizeRuns(runs, shops);
 
 function Panel({ title, children }) {
   return (

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useRef } from "react";
+import { memo, useCallback, useEffect, useLayoutEffect, useRef } from "react";
 import CrewPhotos from "./CrewPhotos";
 import { EmblemDrawing, EmblemTally } from "./Emblem";
 import NextRun from "./NextRun";
@@ -9,7 +9,7 @@ import { useScrollProgress } from "../hooks/useScrollProgress";
 import { cx } from "../lib/cx";
 import { beatProgress, coverRadius, DRAW_BEAT, IRIS_BEAT, irisRadius } from "../lib/opening";
 import { LINKS } from "../content/site";
-import wordmark from "../assets/tdc-title.png";
+import wordmark from "../assets/tdc-title.webp";
 import "./Opening.css";
 
 // The stage is pinned only when motion is welcome and one screen can hold
@@ -22,7 +22,7 @@ const SPLIT = "(min-width: 80rem) and (min-height: 45rem)";
 const ZOOM = 0.1;
 
 /** What the club is, when it next meets and where to join. */
-function Pitch() {
+const Pitch = memo(function Pitch() {
   return (
     <div className="pitch">
       <p className="label">NYC run club, est. 2024</p>
@@ -42,7 +42,7 @@ function Pitch() {
       </div>
     </div>
   );
-}
+});
 
 /**
  * The top of the home page. The crew photo comes first. Scrolling closes an

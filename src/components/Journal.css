@@ -324,6 +324,11 @@
   cursor: zoom-in;
 }
 
+.run-photos__thumb--waiting {
+  width: calc((100% - var(--space-2)) / 2);
+  background: none;
+}
+
 .run-photos__thumb:focus-visible {
   outline-offset: -3px; /* the strip clips anything outside it */
 }

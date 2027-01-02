@@ -5,7 +5,7 @@ import { useScrolled } from "../hooks/useScrolled";
 import { cx } from "../lib/cx";
 import { menuHref, sectionHref } from "../lib/routes";
 import { LINKS, MENU_ITEMS } from "../content/site";
-import cupLogo from "../assets/tdc-logo.png";
+import cupLogo from "../assets/tdc-logo-small.webp";
 import "./Navbar.css";
 
 const MENU_ID = "site-menu";
@@ -58,7 +58,7 @@ export default function Navbar({ view }) {
         <nav className="site-header__bar" aria-label="Primary">
           <NavList side="left" view={view} />
           <a className="site-header__brand" href={sectionHref("top", view, BASE)} aria-label="Tour de Coffee, home">
-            <img src={cupLogo} alt="" width={480} height={480} />
+            <img src={cupLogo} alt="" width={204} height={204} />
           </a>
           <NavList side="right" view={view} />
           <button

@@ -28,6 +28,7 @@ import { readFileSync, writeFileSync, existsSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 import { execSync } from "child_process";
+import { decodePolyline } from "../src/lib/polyline.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
@@ -70,40 +71,6 @@ function loadEnv() {
   }
 }
 
-/** Decode a Google-encoded polyline string into [[lat, lng], …]. */
-function decodePolyline(encoded) {
-  const coords = [];
-  let index = 0;
-  let lat = 0;
-  let lng = 0;
-  while (index < encoded.length) {
-    let b;
-    let shift = 0;
-    let result = 0;
-    do {
-      b = encoded.charCodeAt(index++) - 63;
-      result |= (b & 0x1f) << shift;
-      shift += 5;
-    } while (b >= 0x20);
-    lat += result & 1 ? ~(result >> 1) : result >> 1;
-
-    shift = 0;
-    result = 0;
-    do {
-      b = encoded.charCodeAt(index++) - 63;
-      result |= (b & 0x1f) << shift;
-      shift += 5;
-    } while (b >= 0x20);
-    lng += result & 1 ? ~(result >> 1) : result >> 1;
-
-    coords.push([
-      Math.round((lat / 1e5) * 1e6) / 1e6,
-      Math.round((lng / 1e5) * 1e6) / 1e6,
-    ]);
-  }
-  return coords;
-}
-
 /** Format an ISO date string like "Feb 14, 2026". */
 function formatDate(iso) {
   const d = new Date(iso);
@@ -112,16 +79,6 @@ function formatDate(iso) {
     "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
   ];
   return `${months[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`;
-}
-
-/** Short date without year, e.g. "Feb 14". */
-function shortDate(iso) {
-  const d = new Date(iso);
-  const months = [
-    "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-    "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
-  ];
-  return `${months[d.getMonth()]} ${d.getDate()}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -365,25 +322,12 @@ async function main() {
       note: ann.note || "",
       shopCoords,
       route,
-      photos: ann.photos || 0,
       ig: ann.ig || "",
       website: ann.website || "",
     };
   });
 
-  // 6. Derive coffeeLog
-  const coffeeLog = runs.map((r) => ({
-    n: r.name,
-    h: r.hood,
-    d: r.distance,
-    s: r.stars,
-    t: r.note,
-    dt: shortDate(
-      runActivities.find((a) => a.id === r.stravaId).start_date_local
-    ),
-  }));
-
-  // 7. Write src/data.js (metadata) + src/routes.json (heavy route geometry).
+  // 6. Write src/data.js (metadata) + public/routes.json (heavy route geometry).
   // Route polylines are hundreds of KB each; keeping them out of the JS module
   // means data.js stays small and the map's geometry is fetched lazily by the
   // Journal component instead of shipping in the initial bundle.
@@ -403,9 +347,6 @@ async function main() {
 
 // Run data synced from Strava (route geometry is in routes.json, keyed by id)
 export const runs = ${JSON.stringify(runsMeta, null, 2)};
-
-// Coffee log (derived from runs)
-export const coffeeLog = ${JSON.stringify(coffeeLog, null, 2)};
 `;
 
   // The stamp is the first line. When everything after it is unchanged, the
@@ -418,10 +359,10 @@ export const coffeeLog = ${JSON.stringify(coffeeLog, null, 2)};
     console.log(`Wrote ${runs.length} runs to src/data.js`);
   }
 
-  // 8. Photos
+  // 7. Photos
   syncPhotos(token, runActivities);
 
-  // 9. Scaffold annotations for new runs
+  // 8. Scaffold annotations for new runs
   let newCount = 0;
   for (const r of runs) {
     const key = String(r.stravaId);

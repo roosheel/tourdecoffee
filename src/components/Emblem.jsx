@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { MEETING_SPOT } from "../content/site";
 import "./Emblem.css";
 
@@ -9,7 +10,7 @@ const percent = (value, of) => `${(value / of) * 100}%`;
  * `originRef` is attached to the ring on the meeting point, for a caller
  * that needs to know where it is on screen.
  */
-export function EmblemDrawing({ emblem, canvasRef, originRef }) {
+export const EmblemDrawing = memo(function EmblemDrawing({ emblem, canvasRef, originRef }) {
   // Hold the drawing's shape before the data arrives, so nothing jumps.
   if (!emblem) return <div className="emblem emblem--loading" aria-hidden="true" />;
 
@@ -39,7 +40,7 @@ export function EmblemDrawing({ emblem, canvasRef, originRef }) {
       </span>
     </div>
   );
-}
+});
 
 /**
  * Runs, miles and date. While the emblem is drawing they count up with it;

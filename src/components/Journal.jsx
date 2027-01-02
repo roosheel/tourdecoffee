@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import SectionHeader from "./ui/SectionHeader";
 import SearchField from "./ui/SearchField";
 import SegmentedControl from "./ui/SegmentedControl";
@@ -8,6 +8,7 @@ import RunDetail from "./journal/RunDetail";
 import RunPhotos from "./journal/RunPhotos";
 import { useRoutes } from "./journal/useRoutes";
 import { usePhotos } from "./journal/usePhotos";
+import { useNear } from "../hooks/useNear";
 import { runIdFromPath, runPath } from "../lib/runs";
 import { runs } from "../data";
 import { shops } from "../shops";
@@ -47,8 +48,12 @@ export default function Journal() {
   const [sortBy, setSortBy] = useState("recent");
   const [selectedId, setSelectedId] = useState(runFromAddress);
   const sectionRef = useRef(null);
-  const routeOf = useRoutes();
-  const photosOf = usePhotos();
+  // The routes, and with them the map tiles, and the photos are downloaded when
+  // the section is near. Building the map itself is slow but needs no download,
+  // so that happens with the section, before anyone is scrolling past it.
+  const near = useNear(sectionRef);
+  const routeOf = useRoutes(near);
+  const photosOf = usePhotos(near);
 
   // A visitor who followed a link to one run lands on the journal, not at the top of the page.
   useEffect(() => {
@@ -100,6 +105,12 @@ export default function Journal() {
 
   const isListed = (candidate) => listed.includes(candidate);
 
+  // Stays the same function from render to render, so the map's markers can
+  // skip rendering when only the selected run changes.
+  const selectShopRef = useRef(null);
+  selectShopRef.current = (picked) => select((picked.runs.find(isListed) ?? listed[0]).id);
+  const selectShop = useCallback((picked) => selectShopRef.current(picked), []);
+
   return (
     <section id="journal" className="section journal" ref={sectionRef}>
       <div className="container">
@@ -134,7 +145,7 @@ export default function Journal() {
                 runs={runs}
                 shops={shops}
                 routeOf={routeOf}
-                onSelectShop={(picked) => select((picked.runs.find(isListed) ?? listed[0]).id)}
+                onSelectShop={selectShop}
               />
               <div className="journal__side">
                 <RunDetail

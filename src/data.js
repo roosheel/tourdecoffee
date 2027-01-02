@@ -20,7 +20,6 @@ export const runs = [
       40.71063,
       -73.95387
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -38,7 +37,6 @@ export const runs = [
       40.741,
       -73.9862
     ],
-    "photos": 0,
     "ig": "tattebakery",
     "website": "https://tattebakery.com"
   },
@@ -56,7 +54,6 @@ export const runs = [
       40.75187,
       -73.97512
     ],
-    "photos": 0,
     "ig": "watchhouse",
     "website": "https://watchhouse.com"
   },
@@ -74,7 +71,6 @@ export const runs = [
       40.71426,
       -73.99548
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.bazucoffee.com/"
   },
@@ -92,7 +88,6 @@ export const runs = [
       40.75788,
       -73.93223
     ],
-    "photos": 0,
     "ig": "littleflowercafe",
     "website": "https://littleflower.nyc/"
   },
@@ -110,7 +105,6 @@ export const runs = [
       40.76223,
       -73.96791
     ],
-    "photos": 0,
     "ig": "groundcentral",
     "website": "https://www.groundcentral.com/"
   },
@@ -128,7 +122,6 @@ export const runs = [
       40.71231,
       -73.93619
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://amant.org/visit/cafe-bookstore"
   },
@@ -146,7 +139,6 @@ export const runs = [
       40.7227,
       -74.0043
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -164,7 +156,6 @@ export const runs = [
       40.73055,
       -73.9831
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -182,7 +173,6 @@ export const runs = [
       40.75623,
       -73.97277
     ],
-    "photos": 0,
     "ig": "somedaysbakery",
     "website": "https://www.somedaysbakery.com"
   },
@@ -200,7 +190,6 @@ export const runs = [
       40.72396,
       -73.99132
     ],
-    "photos": 0,
     "ig": "poeticacoffee",
     "website": "https://www.poeticacoffee.com"
   },
@@ -218,7 +207,6 @@ export const runs = [
       40.71409,
       -73.99872
     ],
-    "photos": 0,
     "ig": "papersonscafe",
     "website": "https://www.papersonscafe.com"
   },
@@ -236,7 +224,6 @@ export const runs = [
       40.72145,
       -73.9929
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -254,7 +241,6 @@ export const runs = [
       40.75452,
       -73.98148
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://bunnybrocoffee.com/"
   },
@@ -272,7 +258,6 @@ export const runs = [
       40.672,
       -73.9611
     ],
-    "photos": 0,
     "ig": "villager_ny",
     "website": ""
   },
@@ -290,7 +275,6 @@ export const runs = [
       40.80407,
       -73.94838
     ],
-    "photos": 0,
     "ig": "kaafinyc",
     "website": "https://www.kaafiny.com/"
   },
@@ -308,7 +292,6 @@ export const runs = [
       40.75394,
       -73.972
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://10000coffee.com"
   },
@@ -326,7 +309,6 @@ export const runs = [
       40.75902,
       -73.83197
     ],
-    "photos": 0,
     "ig": "naisnow.usa",
     "website": ""
   },
@@ -344,7 +326,6 @@ export const runs = [
       40.761,
       -73.96902
     ],
-    "photos": 0,
     "ig": "watchhouse",
     "website": "https://watchhouse.com"
   },
@@ -362,7 +343,6 @@ export const runs = [
       40.75993,
       -73.9707
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.thebakeryroomnyc.com"
   },
@@ -380,7 +360,6 @@ export const runs = [
       40.7459,
       -73.95315
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.overflowcoffee.nyc"
   },
@@ -398,7 +377,6 @@ export const runs = [
       40.74499,
       -74.00715
     ],
-    "photos": 0,
     "ig": "lacabracoffee",
     "website": "https://us.lacabra.com/"
   },
@@ -416,7 +394,6 @@ export const runs = [
       40.7768,
       -73.97941
     ],
-    "photos": 0,
     "ig": "solidstatecoffeenyc",
     "website": "https://solidstatecoffee.com/"
   },
@@ -434,7 +411,6 @@ export const runs = [
       40.70795,
       -74.01369
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -452,7 +428,6 @@ export const runs = [
       40.78403,
       -73.95867
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.heavenlyrest.org/"
   },
@@ -470,7 +445,6 @@ export const runs = [
       40.72617,
       -73.99183
     ],
-    "photos": 0,
     "ig": "buddybuddy",
     "website": "https://us.buddybuddy.co/"
   },
@@ -488,7 +462,6 @@ export const runs = [
       40.71074,
       -74.00975
     ],
-    "photos": 0,
     "ig": "noplatescoffee",
     "website": "https://noplates.coffee"
   },
@@ -506,7 +479,6 @@ export const runs = [
       40.72392,
       -73.99598
     ],
-    "photos": 0,
     "ig": "lacabracoffee",
     "website": "https://us.lacabra.com/"
   },
@@ -524,7 +496,6 @@ export const runs = [
       40.71498,
       -73.99202
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://legaz.cafe"
   },
@@ -542,7 +513,6 @@ export const runs = [
       40.72655,
       -73.98848
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -560,7 +530,6 @@ export const runs = [
       40.71232,
       -73.99471
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -578,7 +547,6 @@ export const runs = [
       40.72384,
       -73.98995
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -596,7 +564,6 @@ export const runs = [
       40.73237,
       -73.955
     ],
-    "photos": 0,
     "ig": "radiobakerynyc",
     "website": "https://www.radiobakery.nyc/"
   },
@@ -614,7 +581,6 @@ export const runs = [
       40.7858,
       -73.95521
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -632,7 +598,6 @@ export const runs = [
       40.72541,
       -74.00213
     ],
-    "photos": 0,
     "ig": "dripdropcafe",
     "website": ""
   },
@@ -650,7 +615,6 @@ export const runs = [
       40.72024,
       -73.99509
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.cafeintegral.com/"
   },
@@ -668,7 +632,6 @@ export const runs = [
       40.71618,
       -73.95964
     ],
-    "photos": 0,
     "ig": "nickandsonsbakery",
     "website": "https://www.nickandsonsbakery.com"
   },
@@ -686,7 +649,6 @@ export const runs = [
       40.72022,
       -74.00116
     ],
-    "photos": 0,
     "ig": "manjulcoffee",
     "website": "https://manjul.co/"
   },
@@ -704,7 +666,6 @@ export const runs = [
       40.7893,
       -73.97548
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.lafarinecafe.com"
   },
@@ -722,7 +683,6 @@ export const runs = [
       40.71997,
       -73.99537
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -740,7 +700,6 @@ export const runs = [
       40.77483,
       -73.95438
     ],
-    "photos": 0,
     "ig": "hutchandwaldo",
     "website": ""
   },
@@ -758,7 +717,6 @@ export const runs = [
       40.7718,
       -73.96577
     ],
-    "photos": 0,
     "ig": "ralphscoffee",
     "website": "https://www.ralphlauren.com/ralphs-coffee-feat"
   },
@@ -776,7 +734,6 @@ export const runs = [
       40.7212,
       -73.99856
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -794,7 +751,6 @@ export const runs = [
       40.79412,
       -73.94104
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -812,7 +768,6 @@ export const runs = [
       40.71069,
       -73.95402
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -830,7 +785,6 @@ export const runs = [
       40.72801,
       -73.99115
     ],
-    "photos": 0,
     "ig": "libraebakery",
     "website": "https://www.libraebakery.com/"
   },
@@ -848,7 +802,6 @@ export const runs = [
       40.71421,
       -73.99717
     ],
-    "photos": 0,
     "ig": "cafediemnyc",
     "website": ""
   },
@@ -866,7 +819,6 @@ export const runs = [
       40.73423,
       -73.98988
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -884,7 +836,6 @@ export const runs = [
       40.73897,
       -73.98939
     ],
-    "photos": 0,
     "ig": "devocionusa",
     "website": "https://www.devocion.com/"
   },
@@ -902,7 +853,6 @@ export const runs = [
       40.76332,
       -73.94561
     ],
-    "photos": 0,
     "ig": "littleflowercafe",
     "website": "https://littleflower.nyc/"
   },
@@ -920,7 +870,6 @@ export const runs = [
       40.77438,
       -73.9557
     ],
-    "photos": 0,
     "ig": "787coffee",
     "website": "https://www.787coffee.com/"
   },
@@ -938,7 +887,6 @@ export const runs = [
       40.74264,
       -73.99256
     ],
-    "photos": 0,
     "ig": "tattebakery",
     "website": "https://tattebakery.com"
   },
@@ -956,7 +904,6 @@ export const runs = [
       40.71961,
       -73.98476
     ],
-    "photos": 0,
     "ig": "taikii__cafe_les",
     "website": ""
   },
@@ -974,7 +921,6 @@ export const runs = [
       40.75064,
       -73.97148
     ],
-    "photos": 0,
     "ig": "remi.nyc",
     "website": ""
   },
@@ -992,7 +938,6 @@ export const runs = [
       40.73185,
       -74.00383
     ],
-    "photos": 0,
     "ig": "asano.nyc",
     "website": ""
   },
@@ -1010,7 +955,6 @@ export const runs = [
       40.72927,
       -73.98195
     ],
-    "photos": 0,
     "ig": "smorbakery.nyc",
     "website": "https://www.smorbakerynyc.com/"
   },
@@ -1028,7 +972,6 @@ export const runs = [
       40.72419,
       -73.99599
     ],
-    "photos": 0,
     "ig": "lacabracoffee",
     "website": "https://us.lacabra.com/"
   },
@@ -1046,7 +989,6 @@ export const runs = [
       40.73487,
       -74.00007
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.lappartement4f.com"
   },
@@ -1064,7 +1006,6 @@ export const runs = [
       40.7475,
       -73.98987
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1082,7 +1023,6 @@ export const runs = [
       40.74444,
       -73.98882
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1100,7 +1040,6 @@ export const runs = [
       40.80519,
       -73.96626
     ],
-    "photos": 0,
     "ig": "qahwah_house",
     "website": "https://qahwahhouse.com/"
   },
@@ -1118,7 +1057,6 @@ export const runs = [
       40.76395,
       -73.96455
     ],
-    "photos": 0,
     "ig": "bluebottlecoffee",
     "website": "https://bluebottlecoffee.com/"
   },
@@ -1136,7 +1074,6 @@ export const runs = [
       40.67951,
       -73.96809
     ],
-    "photos": 0,
     "ig": "canyoncoffee",
     "website": "https://canyoncoffee.co/"
   },
@@ -1154,7 +1091,6 @@ export const runs = [
       40.72859,
       -73.98785
     ],
-    "photos": 0,
     "ig": "poeticacoffee",
     "website": "https://www.poeticacoffee.com"
   },
@@ -1172,7 +1108,6 @@ export const runs = [
       40.69149,
       -73.99762
     ],
-    "photos": 0,
     "ig": "diljanbakery",
     "website": ""
   },
@@ -1190,7 +1125,6 @@ export const runs = [
       40.71296,
       -73.99532
     ],
-    "photos": 0,
     "ig": "dreamers.nyc",
     "website": ""
   },
@@ -1208,7 +1142,6 @@ export const runs = [
       40.70966,
       -74.00661
     ],
-    "photos": 0,
     "ig": "voyagerespresso",
     "website": "https://voyagerespresso.com"
   },
@@ -1226,7 +1159,6 @@ export const runs = [
       40.76285,
       -73.94915
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1244,7 +1176,6 @@ export const runs = [
       40.76017,
       -73.97738
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1262,7 +1193,6 @@ export const runs = [
       40.78663,
       -73.9725
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1280,7 +1210,6 @@ export const runs = [
       40.72145,
       -73.99298
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1298,7 +1227,6 @@ export const runs = [
       40.76796,
       -73.96395
     ],
-    "photos": 0,
     "ig": "malta_coffeenyc",
     "website": ""
   },
@@ -1316,7 +1244,6 @@ export const runs = [
       40.74369,
       -73.99442
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1334,7 +1261,6 @@ export const runs = [
       40.80463,
       -73.95128
     ],
-    "photos": 0,
     "ig": "themonkeycup",
     "website": "https://www.themonkeycup.com/"
   },
@@ -1352,7 +1278,6 @@ export const runs = [
       40.72555,
       -74.00215
     ],
-    "photos": 0,
     "ig": "ansacoffeenyc",
     "website": "https://www.ansa.coffee"
   },
@@ -1370,7 +1295,6 @@ export const runs = [
       40.73056,
       -74.0068
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1388,7 +1312,6 @@ export const runs = [
       40.71826,
       -74.00193
     ],
-    "photos": 0,
     "ig": "sawadacoffee",
     "website": ""
   },
@@ -1406,7 +1329,6 @@ export const runs = [
       40.72915,
       -73.99005
     ],
-    "photos": 0,
     "ig": "hanisbakerynyc",
     "website": "https://www.hanisnyc.com/"
   },
@@ -1424,7 +1346,6 @@ export const runs = [
       40.71412,
       -73.95514
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1442,7 +1363,6 @@ export const runs = [
       40.69562,
       -73.90903
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1460,7 +1380,6 @@ export const runs = [
       40.75939,
       -73.97749
     ],
-    "photos": 0,
     "ig": "watchhouse",
     "website": "https://watchhouse.com"
   },
@@ -1478,7 +1397,6 @@ export const runs = [
       40.73999,
       -73.98629
     ],
-    "photos": 0,
     "ig": "somedaysbakery",
     "website": "https://www.somedaysbakery.com"
   },
@@ -1496,7 +1414,6 @@ export const runs = [
       40.70554,
       -73.93196
     ],
-    "photos": 0,
     "ig": "seycoffee",
     "website": "https://www.seycoffee.com/"
   },
@@ -1514,7 +1431,6 @@ export const runs = [
       40.72547,
       -73.99464
     ],
-    "photos": 0,
     "ig": "gasolinealleycoffee",
     "website": "https://www.gasolinealleycoffee.com"
   },
@@ -1532,7 +1448,6 @@ export const runs = [
       40.72277,
       -74.00467
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://nowornevercoffee.com"
   },
@@ -1550,7 +1465,6 @@ export const runs = [
       40.72184,
       -73.99455
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1568,7 +1482,6 @@ export const runs = [
       40.74141,
       -73.99343
     ],
-    "photos": 0,
     "ig": "foreigner.nyc",
     "website": "https://foreigner.nyc"
   },
@@ -1586,7 +1499,6 @@ export const runs = [
       40.75536,
       -73.98547
     ],
-    "photos": 0,
     "ig": "birdandbranchnyc",
     "website": "https://birdandbranch.com/"
   },
@@ -1604,7 +1516,6 @@ export const runs = [
       40.71752,
       -74.01063
     ],
-    "photos": 0,
     "ig": "tobysestatecoffee",
     "website": "https://tobysestate.com"
   },
@@ -1622,7 +1533,6 @@ export const runs = [
       40.71973,
       -73.99634
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.milkweedstudio.co"
   },
@@ -1640,7 +1550,6 @@ export const runs = [
       40.73233,
       -73.95503
     ],
-    "photos": 0,
     "ig": "radiobakerynyc",
     "website": "https://www.radiobakery.nyc/"
   },
@@ -1658,7 +1567,6 @@ export const runs = [
       40.73428,
       -74.00295
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.stjardimnyc.com"
   },
@@ -1676,7 +1584,6 @@ export const runs = [
       40.76134,
       -73.97382
     ],
-    "photos": 0,
     "ig": "blackfoxcoffeeco",
     "website": "https://blackfoxcoffee.com"
   },
@@ -1694,7 +1601,6 @@ export const runs = [
       40.7597,
       -73.96242
     ],
-    "photos": 0,
     "ig": "",
     "website": "http://www.saycoffee.us"
   },
@@ -1712,7 +1618,6 @@ export const runs = [
       40.70933,
       -74.00667
     ],
-    "photos": 0,
     "ig": "remi.nyc",
     "website": "https://www.reminyc.com/"
   },
@@ -1730,7 +1635,6 @@ export const runs = [
       40.7321,
       -74.00384
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1748,7 +1652,6 @@ export const runs = [
       40.73099,
       -73.99024
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://irvingfarmcoffee.com"
   },
@@ -1766,7 +1669,6 @@ export const runs = [
       40.72718,
       -73.98632
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.abraconyc.com/"
   },
@@ -1784,7 +1686,6 @@ export const runs = [
       40.71683,
       -73.94466
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1802,7 +1703,6 @@ export const runs = [
       40.72408,
       -73.9959
     ],
-    "photos": 0,
     "ig": "lacabracoffee",
     "website": "https://us.lacabra.com/"
   },
@@ -1820,7 +1720,6 @@ export const runs = [
       40.82943,
       -73.94469
     ],
-    "photos": 0,
     "ig": "manhattanvillecoffee",
     "website": "https://www.manhattanvillecoffee.com"
   },
@@ -1838,7 +1737,6 @@ export const runs = [
       40.68894,
       -73.99212
     ],
-    "photos": 0,
     "ig": "stumptowncoffee",
     "website": "https://www.stumptowncoffee.com"
   },
@@ -1856,7 +1754,6 @@ export const runs = [
       40.75987,
       -73.97765
     ],
-    "photos": 0,
     "ig": "watchhouse",
     "website": "https://watchhouse.com"
   },
@@ -1874,7 +1771,6 @@ export const runs = [
       40.70552,
       -73.93244
     ],
-    "photos": 0,
     "ig": "seycoffee",
     "website": "https://www.seycoffee.com/"
   },
@@ -1892,7 +1788,6 @@ export const runs = [
       40.73566,
       -74.00731
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1910,7 +1805,6 @@ export const runs = [
       40.73383,
       -73.95526
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1928,7 +1822,6 @@ export const runs = [
       40.7305,
       -73.9593
     ],
-    "photos": 0,
     "ig": "rhythmzeronyc",
     "website": ""
   },
@@ -1946,7 +1839,6 @@ export const runs = [
       40.74775,
       -73.99046
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -1964,7 +1856,6 @@ export const runs = [
       40.73479,
       -73.99968
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://www.lappartement4f.com"
   },
@@ -1982,7 +1873,6 @@ export const runs = [
       40.71232,
       -73.99474
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -2000,7 +1890,6 @@ export const runs = [
       40.72355,
       -73.99133
     ],
-    "photos": 0,
     "ig": "supermoonbakehouse",
     "website": "https://www.supermoonbakehouse.com/"
   },
@@ -2018,7 +1907,6 @@ export const runs = [
       40.69769,
       -73.99367
     ],
-    "photos": 0,
     "ig": "ferranebakery",
     "website": "https://ferranebakery.com/"
   },
@@ -2036,7 +1924,6 @@ export const runs = [
       40.71696,
       -73.98619
     ],
-    "photos": 0,
     "ig": "georgies_les",
     "website": "https://www.georgies.cafe/"
   },
@@ -2054,7 +1941,6 @@ export const runs = [
       40.71814,
       -73.99908
     ],
-    "photos": 0,
     "ig": "spongiescafe",
     "website": ""
   },
@@ -2072,7 +1958,6 @@ export const runs = [
       40.72496,
       -73.99525
     ],
-    "photos": 0,
     "ig": "stonecoffeecompany",
     "website": "https://stonestreetcoffee.com/"
   },
@@ -2090,7 +1975,6 @@ export const runs = [
       40.776,
       -73.95512
     ],
-    "photos": 0,
     "ig": "artaracoffee",
     "website": "https://artaracoffee.com/"
   },
@@ -2108,7 +1992,6 @@ export const runs = [
       40.76394,
       -73.96475
     ],
-    "photos": 0,
     "ig": "cositascafenyc",
     "website": "https://www.cositascafenyc.com/"
   },
@@ -2126,7 +2009,6 @@ export const runs = [
       40.75271,
       -73.9897
     ],
-    "photos": 0,
     "ig": "zeppolabakery",
     "website": "https://zeppolabakery.com/"
   },
@@ -2144,7 +2026,6 @@ export const runs = [
       40.73451,
       -73.99023
     ],
-    "photos": 0,
     "ig": "notasbitter",
     "website": "https://www.notasbitter.com/"
   },
@@ -2162,7 +2043,6 @@ export const runs = [
       40.7262,
       -73.99817
     ],
-    "photos": 0,
     "ig": "cafehabibti",
     "website": "https://www.cafehabibti.com/"
   },
@@ -2180,7 +2060,6 @@ export const runs = [
       40.7622,
       -73.94978
     ],
-    "photos": 0,
     "ig": "chateaulewoof",
     "website": "https://www.chateaulewoof.com/"
   },
@@ -2198,7 +2077,6 @@ export const runs = [
       40.75296,
       -73.98717
     ],
-    "photos": 0,
     "ig": "salswee",
     "website": "https://salswee.com/"
   },
@@ -2216,7 +2094,6 @@ export const runs = [
       40.68602,
       -73.97267
     ],
-    "photos": 0,
     "ig": "theabakerynyc",
     "website": "https://www.theabakerynyc.com/"
   },
@@ -2234,7 +2111,6 @@ export const runs = [
       40.72464,
       -73.99232
     ],
-    "photos": 0,
     "ig": "darkmattercoffee",
     "website": "https://www.darkmattercoffee.com/"
   },
@@ -2252,7 +2128,6 @@ export const runs = [
       40.75907,
       -73.99031
     ],
-    "photos": 0,
     "ig": "stkildacoffeenyc",
     "website": "https://www.stkildacoffee.com/"
   },
@@ -2270,7 +2145,6 @@ export const runs = [
       40.72428,
       -73.99577
     ],
-    "photos": 0,
     "ig": "lacabracoffee",
     "website": "https://us.lacabra.com/"
   },
@@ -2288,7 +2162,6 @@ export const runs = [
       40.74208,
       -73.91923
     ],
-    "photos": 0,
     "ig": "fromkora",
     "website": "https://fromkora.com/"
   },
@@ -2306,7 +2179,6 @@ export const runs = [
       40.73354,
       -74.00453
     ],
-    "photos": 0,
     "ig": "donotfeedalligators",
     "website": "https://donotfeedalligators.com/"
   },
@@ -2324,7 +2196,6 @@ export const runs = [
       40.73705,
       -73.98861
     ],
-    "photos": 0,
     "ig": "la_tazza_doro_nyc",
     "website": "https://www.latazzadoro.us/"
   },
@@ -2342,7 +2213,6 @@ export const runs = [
       40.71964,
       -74.00072
     ],
-    "photos": 0,
     "ig": "manjulcoffee",
     "website": "https://manjul.co/"
   },
@@ -2360,7 +2230,6 @@ export const runs = [
       40.75471,
       -73.98597
     ],
-    "photos": 0,
     "ig": "rosettabakery",
     "website": "https://www.rosettabakery.com/"
   },
@@ -2378,7 +2247,6 @@ export const runs = [
       40.7601,
       -73.93709
     ],
-    "photos": 0,
     "ig": "littleflowercafe",
     "website": "https://littleflower.nyc/"
   },
@@ -2396,7 +2264,6 @@ export const runs = [
       40.77077,
       -73.92025
     ],
-    "photos": 0,
     "ig": "versecafenyc",
     "website": "https://www.versenyc.co/"
   },
@@ -2414,7 +2281,6 @@ export const runs = [
       40.71802,
       -73.95797
     ],
-    "photos": 0,
     "ig": "kijitorabrooklyn",
     "website": "https://www.kijitorabrooklyn.com/"
   },
@@ -2432,7 +2298,6 @@ export const runs = [
       40.7281,
       -73.99086
     ],
-    "photos": 0,
     "ig": "libraebakery",
     "website": "https://www.libraebakery.com/"
   },
@@ -2450,7 +2315,6 @@ export const runs = [
       40.78045,
       -73.98205
     ],
-    "photos": 0,
     "ig": "slatecafenyc",
     "website": "https://www.slatecafe.com/"
   },
@@ -2468,7 +2332,6 @@ export const runs = [
       40.70557,
       -73.93242
     ],
-    "photos": 0,
     "ig": "seycoffee",
     "website": "https://www.seycoffee.com/"
   },
@@ -2486,7 +2349,6 @@ export const runs = [
       40.77403,
       -73.96674
     ],
-    "photos": 0,
     "ig": "lepainquotidienus",
     "website": "https://www.lepainquotidien.com/us/en"
   },
@@ -2504,7 +2366,6 @@ export const runs = [
       40.76954,
       -73.9607
     ],
-    "photos": 0,
     "ig": "julienboulangerie",
     "website": "https://www.julienboulangerie.com/"
   },
@@ -2522,7 +2383,6 @@ export const runs = [
       40.74495,
       -73.97859
     ],
-    "photos": 0,
     "ig": "the_gold_coffee_official",
     "website": "https://goldcoffee.us/"
   },
@@ -2540,7 +2400,6 @@ export const runs = [
       40.72066,
       -73.99584
     ],
-    "photos": 0,
     "ig": "gem.nyc",
     "website": "https://www.gemhomenyc.com/"
   },
@@ -2558,7 +2417,6 @@ export const runs = [
       40.77684,
       -73.97967
     ],
-    "photos": 0,
     "ig": "solidstatecoffeenyc",
     "website": "https://solidstatecoffee.com/"
   },
@@ -2576,7 +2434,6 @@ export const runs = [
       40.76176,
       -73.97903
     ],
-    "photos": 0,
     "ig": "lecafecoffee",
     "website": "https://lecafecoffee.com/"
   },
@@ -2594,7 +2451,6 @@ export const runs = [
       40.71477,
       -73.99145
     ],
-    "photos": 0,
     "ig": "elbowludlow",
     "website": "https://www.elbowbread.shop/"
   },
@@ -2612,7 +2468,6 @@ export const runs = [
       40.74761,
       -74.00374
     ],
-    "photos": 0,
     "ig": "cafeambrosianewyork",
     "website": ""
   },
@@ -2630,7 +2485,6 @@ export const runs = [
       40.75405,
       -73.97419
     ],
-    "photos": 0,
     "ig": "daedaycoffee",
     "website": "https://www.daeday.com/"
   },
@@ -2648,7 +2502,6 @@ export const runs = [
       40.7537,
       -73.96945
     ],
-    "photos": 0,
     "ig": "remi.nyc",
     "website": "https://www.reminyc.com/"
   },
@@ -2666,7 +2519,6 @@ export const runs = [
       40.76881,
       -73.95415
     ],
-    "photos": 0,
     "ig": "ines.nyc",
     "website": "https://www.inesnyc.com/"
   },
@@ -2684,7 +2536,6 @@ export const runs = [
       40.75339,
       -73.98708
     ],
-    "photos": 0,
     "ig": "salswee",
     "website": "https://salswee.com/"
   },
@@ -2702,7 +2553,6 @@ export const runs = [
       40.71439,
       -73.99047
     ],
-    "photos": 0,
     "ig": "littlecanal",
     "website": "https://www.littlecanal.com/"
   },
@@ -2720,7 +2570,6 @@ export const runs = [
       40.71543,
       -73.96464
     ],
-    "photos": 0,
     "ig": "marucoffeela",
     "website": "https://www.marucoffee.com/"
   },
@@ -2738,7 +2587,6 @@ export const runs = [
       40.76089,
       -73.9818
     ],
-    "photos": 0,
     "ig": "lamipierreus",
     "website": "https://www.lamipierre.com/"
   },
@@ -2756,7 +2604,6 @@ export const runs = [
       40.72378,
       -73.99824
     ],
-    "photos": 0,
     "ig": "capitalonecafe",
     "website": "https://www.capitalone.com/local/"
   },
@@ -2774,7 +2621,6 @@ export const runs = [
       40.72682,
       -73.98535
     ],
-    "photos": 0,
     "ig": "maryosirishpub",
     "website": "https://maryos.nyc/"
   },
@@ -2792,7 +2638,6 @@ export const runs = [
       40.73349,
       -74.003
     ],
-    "photos": 0,
     "ig": "mamalinyc",
     "website": "https://mamalinyc.com/"
   },
@@ -2810,7 +2655,6 @@ export const runs = [
       40.73457,
       -73.98616
     ],
-    "photos": 0,
     "ig": "cupsoulcafe",
     "website": "https://www.cupsoul.com/"
   },
@@ -2828,7 +2672,6 @@ export const runs = [
       40.81549,
       -73.92476
     ],
-    "photos": 0,
     "ig": "mottleykitchen",
     "website": "https://www.mottleykitchen.com/"
   },
@@ -2846,7 +2689,6 @@ export const runs = [
       40.73234,
       -73.95503
     ],
-    "photos": 0,
     "ig": "radiobakerynyc",
     "website": "https://www.radiobakery.nyc/"
   },
@@ -2864,7 +2706,6 @@ export const runs = [
       40.73235,
       -74.00179
     ],
-    "photos": 0,
     "ig": "amano_cafe",
     "website": "https://www.amano-cafe.com/"
   },
@@ -2882,7 +2723,6 @@ export const runs = [
       40.76381,
       -73.978
     ],
-    "photos": 0,
     "ig": "afficionado_coffee",
     "website": "https://www.afficionadocoffee.com/"
   },
@@ -2900,7 +2740,6 @@ export const runs = [
       40.7192,
       -73.9956
     ],
-    "photos": 0,
     "ig": "parkatkims",
     "website": ""
   },
@@ -2918,7 +2757,6 @@ export const runs = [
       40.76106,
       -73.96713
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -2936,7 +2774,6 @@ export const runs = [
       40.7648,
       -73.96631
     ],
-    "photos": 0,
     "ig": "caffearonne",
     "website": "https://www.caffearonne.com/"
   },
@@ -2954,7 +2791,6 @@ export const runs = [
       40.73222,
       -73.98879
     ],
-    "photos": 0,
     "ig": "vineapple71",
     "website": "https://www.vineapple.cafe/"
   },
@@ -2972,7 +2808,6 @@ export const runs = [
       40.73268,
       -73.99392
     ],
-    "photos": 0,
     "ig": "papadamournyc",
     "website": "https://www.papadamourny.com/"
   },
@@ -2990,7 +2825,6 @@ export const runs = [
       40.76193,
       -73.97381
     ],
-    "photos": 0,
     "ig": "uptaconyc",
     "website": "https://www.uptaco.nyc"
   },
@@ -3008,7 +2842,6 @@ export const runs = [
       40.72435,
       -74.0059
     ],
-    "photos": 0,
     "ig": "dripcoffeenyc",
     "website": "https://www.dripcoffeenyc.com/"
   },
@@ -3026,7 +2859,6 @@ export const runs = [
       40.76503,
       -73.98202
     ],
-    "photos": 0,
     "ig": "smorbakery.nyc",
     "website": "https://www.smorbakerynyc.com/"
   },
@@ -3044,7 +2876,6 @@ export const runs = [
       40.73273,
       -73.99972
     ],
-    "photos": 0,
     "ig": "saltwaternyc",
     "website": "https://www.saltwaternyc.com/"
   },
@@ -3062,7 +2893,6 @@ export const runs = [
       40.70384,
       -73.98686
     ],
-    "photos": 0,
     "ig": "fontainhas_dumbo",
     "website": "https://www.fontainhasnyc.com/"
   },
@@ -3080,7 +2910,6 @@ export const runs = [
       40.7251,
       -74.00293
     ],
-    "photos": 0,
     "ig": "dominiqueanselbakery",
     "website": "https://www.dominiqueansel.com/"
   },
@@ -3098,7 +2927,6 @@ export const runs = [
       40.77937,
       -73.98344
     ],
-    "photos": 0,
     "ig": "pickybaristany",
     "website": "https://pickybarista.com/"
   },
@@ -3116,7 +2944,6 @@ export const runs = [
       40.7665,
       -73.90872
     ],
-    "photos": 0,
     "ig": "benchflourbakers",
     "website": "https://benchflournyc.com/"
   },
@@ -3134,7 +2961,6 @@ export const runs = [
       40.74579,
       -73.99054
     ],
-    "photos": 0,
     "ig": "luckin_coffeeus",
     "website": "https://www.luckincoffee.us"
   },
@@ -3152,7 +2978,6 @@ export const runs = [
       40.75199,
       -73.97511
     ],
-    "photos": 0,
     "ig": "watchhouse",
     "website": "https://watchhouse.com"
   },
@@ -3170,7 +2995,6 @@ export const runs = [
       40.70627,
       -73.92094
     ],
-    "photos": 0,
     "ig": "lacabracoffee",
     "website": "https://us.lacabra.com/"
   },
@@ -3188,7 +3012,6 @@ export const runs = [
       40.73112,
       -73.98598
     ],
-    "photos": 0,
     "ig": "plantshednyc",
     "website": "https://www.plantshed.com"
   },
@@ -3206,7 +3029,6 @@ export const runs = [
       40.76295,
       -73.97368
     ],
-    "photos": 0,
     "ig": "watchhouse",
     "website": "https://watchhouse.com"
   },
@@ -3224,7 +3046,6 @@ export const runs = [
       40.75671,
       -73.97491
     ],
-    "photos": 0,
     "ig": "felixroastingco",
     "website": "https://felixroastingco.com"
   },
@@ -3242,7 +3063,6 @@ export const runs = [
       40.82133,
       -73.94463
     ],
-    "photos": 0,
     "ig": "manhattanvillecoffee",
     "website": "https://www.manhattanvillecoffee.com"
   },
@@ -3260,7 +3080,6 @@ export const runs = [
       40.72323,
       -73.95138
     ],
-    "photos": 0,
     "ig": "nickandsonsbakery",
     "website": "https://www.nickandsonsbakery.com"
   },
@@ -3278,7 +3097,6 @@ export const runs = [
       40.73345,
       -73.98785
     ],
-    "photos": 0,
     "ig": "geminacoffeeshop",
     "website": ""
   },
@@ -3296,7 +3114,6 @@ export const runs = [
       40.71872,
       -74.00247
     ],
-    "photos": 0,
     "ig": "bluebottle",
     "website": "https://bluebottlecoffee.com"
   },
@@ -3314,7 +3131,6 @@ export const runs = [
       40.71232,
       -73.99421
     ],
-    "photos": 0,
     "ig": "banhbylauren",
     "website": "https://banhbylauren.com"
   },
@@ -3332,7 +3148,6 @@ export const runs = [
       40.76156,
       -73.974
     ],
-    "photos": 0,
     "ig": "blackfoxcoffeeco",
     "website": "https://blackfoxcoffee.com"
   },
@@ -3350,7 +3165,6 @@ export const runs = [
       40.72009,
       -73.99602
     ],
-    "photos": 0,
     "ig": "kore.coffee",
     "website": "http://korecoffee.nyc"
   },
@@ -3368,7 +3182,6 @@ export const runs = [
       40.75062,
       -73.98692
     ],
-    "photos": 0,
     "ig": "ciniconyc",
     "website": "https://cinicocoffee.com"
   },
@@ -3386,7 +3199,6 @@ export const runs = [
       40.68741,
       -74.00005
     ],
-    "photos": 0,
     "ig": "laurelbakerynyc",
     "website": "https://www.laurelbakery.com"
   },
@@ -3404,7 +3216,6 @@ export const runs = [
       40.75977,
       -73.9805
     ],
-    "photos": 0,
     "ig": "groundsupportcafe",
     "website": "https://www.groundsupportnyc.com"
   },
@@ -3422,7 +3233,6 @@ export const runs = [
       40.75747,
       -73.95416
     ],
-    "photos": 0,
     "ig": "",
     "website": "https://thecafe.tech.cornell.edu"
   },
@@ -3440,7 +3250,6 @@ export const runs = [
       40.74626,
       -73.9568
     ],
-    "photos": 0,
     "ig": "somedaysbakery",
     "website": "https://www.somedaysbakery.com/"
   },
@@ -3458,7 +3267,6 @@ export const runs = [
       40.7176,
       -73.94128
     ],
-    "photos": 0,
     "ig": "larryscaphe",
     "website": "https://www.larryscaphe.com/"
   },
@@ -3476,7 +3284,6 @@ export const runs = [
       40.76521,
       -73.97739
     ],
-    "photos": 0,
     "ig": "whitenoisecoffeeco",
     "website": "https://whitenoisecoffee.com/"
   },
@@ -3494,7 +3301,6 @@ export const runs = [
       40.76377,
       -73.96494
     ],
-    "photos": 0,
     "ig": "auxmerveilleuxdefrednyc",
     "website": "https://www.marvelousbyfred.com/"
   },
@@ -3512,7 +3318,6 @@ export const runs = [
       40.76009,
       -73.9613
     ],
-    "photos": 0,
     "ig": "kaafinyc",
     "website": "https://www.kaafiny.com/"
   },
@@ -3530,7 +3335,6 @@ export const runs = [
       40.73297,
       -74.00036
     ],
-    "photos": 0,
     "ig": "vibrant_coffee_nyc",
     "website": ""
   },
@@ -3548,7 +3352,6 @@ export const runs = [
       40.75965,
       -73.98055
     ],
-    "photos": 0,
     "ig": "georgies_les",
     "website": "https://www.georgies.cafe/"
   },
@@ -3566,7 +3369,6 @@ export const runs = [
       40.76085,
       -73.96484
     ],
-    "photos": 0,
     "ig": "arabicausa",
     "website": "https://arabicacoffeeus.com/"
   },
@@ -3584,7 +3386,6 @@ export const runs = [
       40.75805,
       -73.99292
     ],
-    "photos": 0,
     "ig": "qamariacoffee",
     "website": "https://www.qamariacoffee.com/"
   },
@@ -3602,7 +3403,6 @@ export const runs = [
       40.75747,
       -73.97132
     ],
-    "photos": 0,
     "ig": "cafejoyeuxus",
     "website": "https://us.cafejoyeux.com/"
   },
@@ -3620,7 +3420,6 @@ export const runs = [
       40.71974,
       -74.00092
     ],
-    "photos": 0,
     "ig": "manjulcoffee",
     "website": "https://manjul.co/"
   },
@@ -3638,7 +3437,6 @@ export const runs = [
       40.76312,
       -73.94883
     ],
-    "photos": 0,
     "ig": "underpressurecoffeenyc",
     "website": "https://www.underpressurecoffee.com/"
   },
@@ -3656,7 +3454,6 @@ export const runs = [
       40.79306,
       -73.96754
     ],
-    "photos": 0,
     "ig": "birchcoffee",
     "website": "https://www.birchcoffee.com/"
   },
@@ -3674,7 +3471,6 @@ export const runs = [
       40.73114,
       -73.95434
     ],
-    "photos": 0,
     "ig": "redroverbk",
     "website": "https://www.redrover.nyc"
   },
@@ -3692,7 +3488,6 @@ export const runs = [
       40.75305,
       -73.98562
     ],
-    "photos": 0,
     "ig": "hanisbakerynyc",
     "website": "https://www.hanisnyc.com/"
   },
@@ -3710,7 +3505,6 @@ export const runs = [
       40.72407,
       -73.99601
     ],
-    "photos": 0,
     "ig": "lacabracoffee",
     "website": "https://us.lacabra.com/"
   },
@@ -3728,7 +3522,6 @@ export const runs = [
       40.76018,
       -73.99089
     ],
-    "photos": 0,
     "ig": "birdandbranchnyc",
     "website": "https://birdandbranch.com/"
   },
@@ -3746,7 +3539,6 @@ export const runs = [
       40.76477,
       -73.96659
     ],
-    "photos": 0,
     "ig": "felixroastingco",
     "website": "https://felixroastingco.com"
   },
@@ -3764,7 +3556,6 @@ export const runs = [
       40.72486,
       -73.99502
     ],
-    "photos": 0,
     "ig": "",
     "website": ""
   },
@@ -3782,7 +3573,6 @@ export const runs = [
       40.80459,
       -73.95556
     ],
-    "photos": 0,
     "ig": "themonkeycup",
     "website": "https://www.themonkeycup.com/"
   },
@@ -3800,7 +3590,6 @@ export const runs = [
       40.7587,
       -73.97886
     ],
-    "photos": 0,
     "ig": "dailyprov",
     "website": "https://www.dailyprovisions.co/"
   },
@@ -3818,7 +3607,6 @@ export const runs = [
       40.71979,
       -73.98739
     ],
-    "photos": 0,
     "ig": "supermoonbakehouse",
     "website": "https://www.supermoonbakehouse.com/"
   },
@@ -3836,7 +3624,6 @@ export const runs = [
       40.72005,
       -73.9461
     ],
-    "photos": 0,
     "ig": "cafemsmn",
     "website": ""
   },
@@ -3854,7 +3641,6 @@ export const runs = [
       40.8052,
       -73.96624
     ],
-    "photos": 0,
     "ig": "qahwah_house",
     "website": "https://qahwahhouse.com/"
   },
@@ -3872,7 +3658,6 @@ export const runs = [
       40.71795,
       -73.99912
     ],
-    "photos": 0,
     "ig": "spongiescafe",
     "website": ""
   },
@@ -3890,7 +3675,6 @@ export const runs = [
       40.80356,
       -73.96363
     ],
-    "photos": 0,
     "ig": "hungarianpastryshopnyc",
     "website": "https://www.hungarianpastryshop.com/"
   },
@@ -3908,7 +3692,6 @@ export const runs = [
       40.75638,
       -73.98213
     ],
-    "photos": 0,
     "ig": "groundcentral",
     "website": "https://www.groundcentral.com/"
   },
@@ -3926,7 +3709,6 @@ export const runs = [
       40.76398,
       -73.96453
     ],
-    "photos": 0,
     "ig": "gregoryscoffee",
     "website": "https://gregoryscoffee.com/"
   },
@@ -3944,7 +3726,6 @@ export const runs = [
       40.66796,
       -73.98727
     ],
-    "photos": 0,
     "ig": "sipnplaynyc",
     "website": "https://www.sipnplaynyc.com/"
   },
@@ -3962,7 +3743,6 @@ export const runs = [
       40.76114,
       -73.96425
     ],
-    "photos": 0,
     "ig": "charlottecafeofficial",
     "website": "https://www.charlottecafe.com/"
   },
@@ -3980,7 +3760,6 @@ export const runs = [
       40.77667,
       -73.95275
     ],
-    "photos": 0,
     "ig": "madamebonte",
     "website": "https://www.madamebonte.com/"
   },
@@ -3998,7 +3777,6 @@ export const runs = [
       40.7199,
       -74.0085
     ],
-    "photos": 0,
     "ig": "bubbys",
     "website": "https://www.bubbys.com/"
   },
@@ -4016,1796 +3794,7 @@ export const runs = [
       40.78085,
       -73.98018
     ],
-    "photos": 0,
     "ig": "sotecoffeeroasters",
     "website": "https://sotecoffeeroasters.com/"
-  }
-];
-
-// Coffee log (derived from runs)
-export const coffeeLog = [
-  {
-    "n": "Tour de Coffee: Harbour Kafe",
-    "h": "",
-    "d": 5.8,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 23"
-  },
-  {
-    "n": "Tour de Coffee: Tatte Bakery & Cafe | Gramercy",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 21"
-  },
-  {
-    "n": "Tour de Coffee: WatchHouse Chrysler Building",
-    "h": "",
-    "d": 3.8,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 14"
-  },
-  {
-    "n": "Tour de Coffee: BAZU! by Superwow Coffee",
-    "h": "",
-    "d": 4,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 11"
-  },
-  {
-    "n": "Tour de Coffee: Little Flower Cafe",
-    "h": "",
-    "d": 3.7,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 9"
-  },
-  {
-    "n": "Tour de Coffee: Ground Central Coffee Company",
-    "h": "",
-    "d": 4.5,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 7"
-  },
-  {
-    "n": "Tour de Coffee: Kis Café & Books",
-    "h": "",
-    "d": 5.4,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 6"
-  },
-  {
-    "n": "Tour de Coffee: LOKL Cafe SoHo",
-    "h": "",
-    "d": 5.6,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 2"
-  },
-  {
-    "n": "Tour de Coffee: Acro 🌧️",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 30"
-  },
-  {
-    "n": "Tour de Coffee: Somedays Bakery - Midtown",
-    "h": "",
-    "d": 3.5,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 25"
-  },
-  {
-    "n": "Tour de Coffee: Poetica Coffee",
-    "h": "",
-    "d": 4.2,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 23"
-  },
-  {
-    "n": "Tour de Coffee: Paper Sons Cafe",
-    "h": "",
-    "d": 3.9,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 20"
-  },
-  {
-    "n": "Tour de Coffee: Embriago Coffee",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 18"
-  },
-  {
-    "n": "Tour de Coffee: Bunny&Bro Coffee",
-    "h": "",
-    "d": 3.4,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 16"
-  },
-  {
-    "n": "Tour de Coffee: Villager",
-    "h": "",
-    "d": 8.4,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 15"
-  },
-  {
-    "n": "Tour de Coffee: Kaafi by Chaiguy",
-    "h": "",
-    "d": 5.6,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 11"
-  },
-  {
-    "n": "Tour de Coffee: Ten Thousand Coffee",
-    "h": "",
-    "d": 3.1,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 9"
-  },
-  {
-    "n": "Tour de Coffee: NaiSnow Tea and Bakery (Flushing)",
-    "h": "",
-    "d": 10.2,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 8"
-  },
-  {
-    "n": "Tour de Coffee: WatchHouse Midtown East",
-    "h": "",
-    "d": 3.3,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 4"
-  },
-  {
-    "n": "Tour de Coffee: The Bakery Room",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 28"
-  },
-  {
-    "n": "Tour de Coffee: Overflow Coffee",
-    "h": "",
-    "d": 2.8,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 26"
-  },
-  {
-    "n": "Tour de Coffee: La Cabra",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 23"
-  },
-  {
-    "n": "Tour de Coffee: Solid State Coffee",
-    "h": "",
-    "d": 10.7,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 21"
-  },
-  {
-    "n": "Tour de Coffee: REGULAR NYC",
-    "h": "",
-    "d": 4.8,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 19"
-  },
-  {
-    "n": "Tour de Coffee: Church of Heavenly Rest Café",
-    "h": "",
-    "d": 6,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 18"
-  },
-  {
-    "n": "Tour de Coffee: BUDDY BUDDY · Nut Butter Coffee Bar",
-    "h": "",
-    "d": 3.4,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 16"
-  },
-  {
-    "n": "Tour de Coffee: No Plates Coffee",
-    "h": "",
-    "d": 4.4,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 14"
-  },
-  {
-    "n": "Tour de Coffee: La Cabra",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 12"
-  },
-  {
-    "n": "Tour de Coffee: le gaz",
-    "h": "",
-    "d": 4.7,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 9"
-  },
-  {
-    "n": "Tour de Coffee: FIFTH SQUARE",
-    "h": "",
-    "d": 7.6,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 7"
-  },
-  {
-    "n": "Tour de Coffee: The Mandarin",
-    "h": "",
-    "d": 5.2,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 5"
-  },
-  {
-    "n": "Tour de Coffee: Moon Coffee Lab",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 2"
-  },
-  {
-    "n": "Tour de Coffee: Radio bakery",
-    "h": "",
-    "d": 5.4,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 30"
-  },
-  {
-    "n": "Tour de Coffee: Da Capo Aperitivo e Caffè",
-    "h": "",
-    "d": 4.1,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 28"
-  },
-  {
-    "n": "Tour de Coffee: Drip Drop Café",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 27"
-  },
-  {
-    "n": "Tour de Coffee: Café Integral",
-    "h": "",
-    "d": 3.6,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 25"
-  },
-  {
-    "n": "Tour de Coffee: Nick + Sons Bakery",
-    "h": "",
-    "d": 5,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 23"
-  },
-  {
-    "n": "Tour de Coffee: Manjul Coffee & Clothing",
-    "h": "",
-    "d": 4.4,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 21"
-  },
-  {
-    "n": "Tour de Coffee: La Farine Pâtisserie et Café",
-    "h": "",
-    "d": 3.3,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 18"
-  },
-  {
-    "n": "Tour de Coffee: on Broome",
-    "h": "",
-    "d": 7.4,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 16"
-  },
-  {
-    "n": "Tour de Coffee: Hutch and Waldo",
-    "h": "",
-    "d": 5.3,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 14"
-  },
-  {
-    "n": "Tour de Coffee: Ralph's Coffee",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 11"
-  },
-  {
-    "n": "Tour de Coffee: Fast Times",
-    "h": "",
-    "d": 7.8,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 9"
-  },
-  {
-    "n": "Tour de Coffee: Dell'Aria - Italian Love for Coffee",
-    "h": "",
-    "d": 4.2,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 7"
-  },
-  {
-    "n": "Tour de Coffee: Harbour Kafe",
-    "h": "",
-    "d": 6.4,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 6"
-  },
-  {
-    "n": "Tour de Coffee: Librae Bakery",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 4"
-  },
-  {
-    "n": "Tour de Coffee: Cafe Diem NYC",
-    "h": "",
-    "d": 6.9,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 2"
-  },
-  {
-    "n": "Tour de Coffee: Red Beard Coffee & Bakery",
-    "h": "",
-    "d": 4.4,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 31"
-  },
-  {
-    "n": "Tour de Coffee: Devoción",
-    "h": "",
-    "d": 3.3,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 28"
-  },
-  {
-    "n": "Tour de Coffee: Little Flower Cafe 🌺",
-    "h": "",
-    "d": 4.4,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 26"
-  },
-  {
-    "n": "Tour de Coffee: 787 Coffee",
-    "h": "",
-    "d": 3.4,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 24"
-  },
-  {
-    "n": "Tour de Coffee: Tatte Bakery & Cafe | Gramercy",
-    "h": "",
-    "d": 4.1,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 21"
-  },
-  {
-    "n": "Tour de Coffee: Taikii Cafe",
-    "h": "",
-    "d": 5.2,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 19"
-  },
-  {
-    "n": "Tour de Coffee: Remi43 Flower & Coffee 🌧️",
-    "h": "",
-    "d": 3.7,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 17"
-  },
-  {
-    "n": "Tour de Coffee: Asano x Petit Dough",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 14"
-  },
-  {
-    "n": "Tour de Coffee: Smør Bakery",
-    "h": "",
-    "d": 7.6,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 12"
-  },
-  {
-    "n": "Tour de Coffee: La Cabra",
-    "h": "",
-    "d": 3.1,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 10"
-  },
-  {
-    "n": "Tour de Coffee: L’Appartement 4F",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 7"
-  },
-  {
-    "n": "Tour de Coffee: King's Street Coffee",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 5"
-  },
-  {
-    "n": "Tour de Coffee: Espresso Bar ,,Tiger”",
-    "h": "",
-    "d": 5,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 29"
-  },
-  {
-    "n": "Tour de Coffee: Qahwah House - Broadway",
-    "h": "",
-    "d": 3.7,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 27"
-  },
-  {
-    "n": "Tour de Coffee: Blue Bottle Coffee",
-    "h": "",
-    "d": 5,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 26"
-  },
-  {
-    "n": "Tour de Coffee: Canyon Coffee",
-    "h": "",
-    "d": 6.9,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 22"
-  },
-  {
-    "n": "Tour de Coffee: Poetica Coffee",
-    "h": "",
-    "d": 4.6,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 20"
-  },
-  {
-    "n": "Tour de Coffee: Diljān Bakery",
-    "h": "",
-    "d": 6.3,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 19"
-  },
-  {
-    "n": "Tour de Coffee: Dreamers Coffee House",
-    "h": "",
-    "d": 7.2,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 15"
-  },
-  {
-    "n": "Tour de Coffee: Voyager Espresso",
-    "h": "",
-    "d": 5.4,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 13"
-  },
-  {
-    "n": "Tour de Coffee: Harbour Kafe",
-    "h": "",
-    "d": 10.7,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 12"
-  },
-  {
-    "n": "Tour de Coffee turns 2 —-> WatchHouse 5th Ave.",
-    "h": "",
-    "d": 3.3,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 8"
-  },
-  {
-    "n": "Tour de Coffee: Lily's Roasters",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 6"
-  },
-  {
-    "n": "Tour de Coffee: Embriago Coffee",
-    "h": "",
-    "d": 3.7,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 1"
-  },
-  {
-    "n": "Tour de Coffee: Malta Coffee",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 29"
-  },
-  {
-    "n": "Tour de Coffee: Monoblend Coffee",
-    "h": "",
-    "d": 4.2,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 24"
-  },
-  {
-    "n": "Tour de Coffee: The Monkey Cup",
-    "h": "",
-    "d": 3.5,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 22"
-  },
-  {
-    "n": "Tour de Coffee: ansā Micro Coffee Roastery",
-    "h": "",
-    "d": 9.1,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 17"
-  },
-  {
-    "n": "Tour de Coffee: Merriweather Coffee + Kitchen",
-    "h": "",
-    "d": 3.3,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 15"
-  },
-  {
-    "n": "Tour de Coffee: Sawada Coffee",
-    "h": "",
-    "d": 5.8,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 14"
-  },
-  {
-    "n": "Tour de Coffee: Hani’s bakery + café",
-    "h": "",
-    "d": 4.8,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 10"
-  },
-  {
-    "n": "Tour de Coffee: Myhouse Coffee",
-    "h": "",
-    "d": 5.2,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 8"
-  },
-  {
-    "n": "Tour de Coffee: Saint Michel: Cafe and Art",
-    "h": "",
-    "d": 7.1,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 7"
-  },
-  {
-    "n": "Tour de Coffee: WatchHouse (Global Running Day with Shokz 🎧)",
-    "h": "",
-    "d": 2.8,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 3"
-  },
-  {
-    "n": "Tour de Coffee: Somedays Bakery - Flatiron",
-    "h": "",
-    "d": 3.7,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 1"
-  },
-  {
-    "n": "Tour de Coffee: SEY Coffee",
-    "h": "",
-    "d": 6.7,
-    "s": 0,
-    "t": "",
-    "dt": "May 31"
-  },
-  {
-    "n": "Tour de Coffee: Gasoline Alley Coffee",
-    "h": "",
-    "d": 4.9,
-    "s": 0,
-    "t": "",
-    "dt": "May 27"
-  },
-  {
-    "n": "Tour de Coffee: Now or Never Coffee",
-    "h": "",
-    "d": 4,
-    "s": 0,
-    "t": "",
-    "dt": "May 25"
-  },
-  {
-    "n": "Tour de Coffee: Caffe Paradiso",
-    "h": "",
-    "d": 3.9,
-    "s": 0,
-    "t": "",
-    "dt": "May 24"
-  },
-  {
-    "n": "Tour de Coffee: Foreigner NYC",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "May 20"
-  },
-  {
-    "n": "Tour de Coffee: Bird & Branch Coffee Roasters",
-    "h": "",
-    "d": 3.1,
-    "s": 0,
-    "t": "",
-    "dt": "May 18"
-  },
-  {
-    "n": "Tour de Coffee: Toby’s Estate Coffee",
-    "h": "",
-    "d": 4.1,
-    "s": 0,
-    "t": "",
-    "dt": "May 13"
-  },
-  {
-    "n": "Tour de Coffee: Milkweed Studio",
-    "h": "",
-    "d": 7.9,
-    "s": 0,
-    "t": "",
-    "dt": "May 11"
-  },
-  {
-    "n": "Tour de Coffee: Radio Bakery",
-    "h": "",
-    "d": 5.2,
-    "s": 0,
-    "t": "",
-    "dt": "May 6"
-  },
-  {
-    "n": "Tour de Coffee: St Jardim",
-    "h": "",
-    "d": 5.3,
-    "s": 0,
-    "t": "",
-    "dt": "May 4"
-  },
-  {
-    "n": "Tour de Coffee: Black Fox Coffee",
-    "h": "",
-    "d": 4.4,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 29"
-  },
-  {
-    "n": "Tour de Coffee: Say Coffee",
-    "h": "",
-    "d": 4.1,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 27"
-  },
-  {
-    "n": "Tour de Coffee: Remi Flower & Coffee",
-    "h": "",
-    "d": 4.1,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 22"
-  },
-  {
-    "n": "Tour de Coffee: St. George Boulangerie + MDS talk",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 15"
-  },
-  {
-    "n": "Tour de Coffee: Irving Farm Coffee",
-    "h": "",
-    "d": 5.8,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 13"
-  },
-  {
-    "n": "Tour de Coffee: Abraço",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 12"
-  },
-  {
-    "n": "Tour de Coffee: Land To Sea",
-    "h": "",
-    "d": 7,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 8"
-  },
-  {
-    "n": "Tour de Coffee: La Cabra",
-    "h": "",
-    "d": 4.9,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 6"
-  },
-  {
-    "n": "Tour de Coffee: Manhattanville Coffee",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 5"
-  },
-  {
-    "n": "Tour de Coffee: Stumptown Coffee Roasters",
-    "h": "",
-    "d": 1.1,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 1"
-  },
-  {
-    "n": "Tour de Coffee: WatchHouse 5th Ave.",
-    "h": "",
-    "d": 5.1,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 30"
-  },
-  {
-    "n": "Tour de Coffee: SEY Coffee",
-    "h": "",
-    "d": 6,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 29"
-  },
-  {
-    "n": "Tour de Coffee: Tuckshop NYC 🌧️",
-    "h": "",
-    "d": 4.2,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 23"
-  },
-  {
-    "n": "Tour de Coffee: The Blue Light Speak Cheesy",
-    "h": "",
-    "d": 7.7,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 22"
-  },
-  {
-    "n": "Tour de Coffee: RHYTHM ZERO | GREENPOINT",
-    "h": "",
-    "d": 1.4,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 16"
-  },
-  {
-    "n": "Tour de Coffee: King's Street Coffee",
-    "h": "",
-    "d": 3.4,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 11"
-  },
-  {
-    "n": "Tour de Coffee: L’Appartement 4F",
-    "h": "",
-    "d": 2.5,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 9"
-  },
-  {
-    "n": "Tour de Coffee: The Mandarin",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 4"
-  },
-  {
-    "n": "Tour de Coffee: Supermoon Bakehouse",
-    "h": "",
-    "d": 4.9,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 1"
-  },
-  {
-    "n": "Tour de Coffee: Ferrane Bakery",
-    "h": "",
-    "d": 6.4,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 25"
-  },
-  {
-    "n": "Tour de Coffee x Bombas: Georgie’s Cafe & Bar",
-    "h": "",
-    "d": 5.4,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 22"
-  },
-  {
-    "n": "Tour de Coffee: Spongies Cafe",
-    "h": "",
-    "d": 4.8,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 18"
-  },
-  {
-    "n": "Tour de Coffee: Stone Street Café",
-    "h": "",
-    "d": 5.7,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 16"
-  },
-  {
-    "n": "Tour de Coffee: Artara Coffee (Cambodian)",
-    "h": "",
-    "d": 4.7,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 9"
-  },
-  {
-    "n": "Tour de Coffee: Cositas Café",
-    "h": "",
-    "d": 4,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 2"
-  },
-  {
-    "n": "Tour de Coffee: Zeppola Bakery",
-    "h": "",
-    "d": 4,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 21"
-  },
-  {
-    "n": "Tour de Coffee: Not As Bitter",
-    "h": "",
-    "d": 5.8,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 19"
-  },
-  {
-    "n": "Tour de Coffee: Café Habibti",
-    "h": "",
-    "d": 5.7,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 18"
-  },
-  {
-    "n": "Tour de Coffee: Château le Woof",
-    "h": "",
-    "d": 5.2,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 14"
-  },
-  {
-    "n": "Tour de Coffee: SALSWEE",
-    "h": "",
-    "d": 3.6,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 7"
-  },
-  {
-    "n": "Tour de Coffee: Thea",
-    "h": "",
-    "d": 6.3,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 5"
-  },
-  {
-    "n": "Tour de Coffee: Dark Matter Coffee - Adios Amigos",
-    "h": "",
-    "d": 3.7,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 15"
-  },
-  {
-    "n": "Tour de Coffee: St Kilda Coffee",
-    "h": "",
-    "d": 4.9,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 10"
-  },
-  {
-    "n": "Tour de Coffee: La Cabra 🐐",
-    "h": "",
-    "d": 3.5,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 8"
-  },
-  {
-    "n": "Tour de Coffee: Kora",
-    "h": "",
-    "d": 3.5,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 7"
-  },
-  {
-    "n": "Tour de Coffee: Do Not Feed Alligators 🐊",
-    "h": "",
-    "d": 5.7,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 3"
-  },
-  {
-    "n": "Tour de Coffee: La Tazza D'Oro NYC",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "Dec 1"
-  },
-  {
-    "n": "Tour de Coffee: Manjul Coffee & Clothing",
-    "h": "",
-    "d": 4.2,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 26"
-  },
-  {
-    "n": "Tour de Coffee: Rosetta Bakery",
-    "h": "",
-    "d": 5.3,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 24"
-  },
-  {
-    "n": "Tour de Coffee: Little Flower Cafe 🌧️",
-    "h": "",
-    "d": 4.2,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 19"
-  },
-  {
-    "n": "Tour de Coffee: Verse",
-    "h": "",
-    "d": 5.3,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 17"
-  },
-  {
-    "n": "Tour de Coffee: KIJITORA",
-    "h": "",
-    "d": 5.4,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 16"
-  },
-  {
-    "n": "Tour de Coffee: Librae Bakery",
-    "h": "",
-    "d": 5.6,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 12"
-  },
-  {
-    "n": "Tour de Coffee: Slate Cafe Upper West Side",
-    "h": "",
-    "d": 5.8,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 10"
-  },
-  {
-    "n": "Tour de Coffee: SEY Coffee",
-    "h": "",
-    "d": 5.7,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 9"
-  },
-  {
-    "n": "Tour de Coffee: LPQ",
-    "h": "",
-    "d": 2.6,
-    "s": 0,
-    "t": "",
-    "dt": "Nov 5"
-  },
-  {
-    "n": "Tour de Coffee: Julien Boulangerie",
-    "h": "",
-    "d": 3.1,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 29"
-  },
-  {
-    "n": "Tour de Coffee: Gold coffee",
-    "h": "",
-    "d": 3,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 27"
-  },
-  {
-    "n": "Tour de Coffee: Gem Home",
-    "h": "",
-    "d": 5.6,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 26"
-  },
-  {
-    "n": "Tour de Coffee: Solid State Coffee",
-    "h": "",
-    "d": 5.7,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 22"
-  },
-  {
-    "n": "Tour de Coffee: Le Cafe Coffee",
-    "h": "",
-    "d": 3.6,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 20"
-  },
-  {
-    "n": "Tour de Coffee: Elbow Bread",
-    "h": "",
-    "d": 5.6,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 19"
-  },
-  {
-    "n": "Tour de Coffee: Cafe Ambrosia New York",
-    "h": "",
-    "d": 3.4,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 15"
-  },
-  {
-    "n": "Tour de Coffee: dae day coffee 🌧️",
-    "h": "",
-    "d": 3.5,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 13"
-  },
-  {
-    "n": "Tour de Coffee: Remi Flower & Coffee",
-    "h": "",
-    "d": 3.3,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 8"
-  },
-  {
-    "n": "Tour de Coffee: Inès",
-    "h": "",
-    "d": 5.2,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 6"
-  },
-  {
-    "n": "Tour de Coffee: SALSWEE",
-    "h": "",
-    "d": 2.5,
-    "s": 0,
-    "t": "",
-    "dt": "Oct 1"
-  },
-  {
-    "n": "Tour de Coffee: Little Canal",
-    "h": "",
-    "d": 6.9,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 29"
-  },
-  {
-    "n": "Tour de Coffee: Maru Coffee",
-    "h": "",
-    "d": 6.8,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 28"
-  },
-  {
-    "n": "Tour de Coffee: L'Ami Pierre - French Bakery",
-    "h": "",
-    "d": 3.5,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 24"
-  },
-  {
-    "n": "Tour de Coffee: Capital One Café",
-    "h": "",
-    "d": 4.8,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 22"
-  },
-  {
-    "n": "Tour de Coffee: Mary O's Irish Soda Bread Shop",
-    "h": "",
-    "d": 4.6,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 21"
-  },
-  {
-    "n": "Tour de Coffee: MAMALI NYC",
-    "h": "",
-    "d": 5.3,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 17"
-  },
-  {
-    "n": "Tour de Coffee: CupSoul Cafe",
-    "h": "",
-    "d": 5.1,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 15"
-  },
-  {
-    "n": "Tour de Coffee: Mottley Kitchen (+ Bronx 10 miler cheering 📣)",
-    "h": "",
-    "d": 3.6,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 14"
-  },
-  {
-    "n": "Tour de Coffee: Radio Bakery",
-    "h": "",
-    "d": 5.4,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 10"
-  },
-  {
-    "n": "Tour de Coffee: Amano Cafe",
-    "h": "",
-    "d": 6.1,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 8"
-  },
-  {
-    "n": "Tour de Coffee: Afficionado Coffee Roasters",
-    "h": "",
-    "d": 7.2,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 3"
-  },
-  {
-    "n": "Tour de Coffee: PARK at KIMS",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "Sep 1"
-  },
-  {
-    "n": "Tour de Coffee: McDonald’s",
-    "h": "",
-    "d": 3.2,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 31"
-  },
-  {
-    "n": "Tour de Coffee: Caffe Aronne",
-    "h": "",
-    "d": 4.1,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 27"
-  },
-  {
-    "n": "Tour de Coffee: Vineapple (running part)",
-    "h": "",
-    "d": 3,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 25"
-  },
-  {
-    "n": "Tour de Coffee: Papa d’Amour",
-    "h": "",
-    "d": 5.1,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 24"
-  },
-  {
-    "n": "Tour de Coffee: Uptaco - Breakfast Tacos & More",
-    "h": "",
-    "d": 5.1,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 20"
-  },
-  {
-    "n": "Tour de Coffee: drip coffee makers",
-    "h": "",
-    "d": 4,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 18"
-  },
-  {
-    "n": "Tour de Coffee: Smør Bakery",
-    "h": "",
-    "d": 2.5,
-    "s": 0,
-    "t": "",
-    "dt": "Aug 4"
-  },
-  {
-    "n": "Tour de Coffee: Saltwater Coffee",
-    "h": "",
-    "d": 3.8,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 30"
-  },
-  {
-    "n": "Tour de Coffee: fontainhas",
-    "h": "",
-    "d": 5.9,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 28"
-  },
-  {
-    "n": "Tour de Coffee: Dominique Ansel Bakery",
-    "h": "",
-    "d": 5.2,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 27"
-  },
-  {
-    "n": "Tour de Coffee: Picky Barista",
-    "h": "",
-    "d": 4.3,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 21"
-  },
-  {
-    "n": "Tour de Coffee: Bench Flour Bakers",
-    "h": "",
-    "d": 2.8,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 20"
-  },
-  {
-    "n": "Tour de Coffee: Luckin Coffee",
-    "h": "",
-    "d": 4,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 16"
-  },
-  {
-    "n": "Tour de Coffee: WatchHouse Chrysler Building",
-    "h": "",
-    "d": 4.5,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 14"
-  },
-  {
-    "n": "Tour de Coffee: La Cabra Roastery",
-    "h": "",
-    "d": 6.3,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 13"
-  },
-  {
-    "n": "Tour de Coffee: PlantShed Cafe",
-    "h": "",
-    "d": 3.8,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 9"
-  },
-  {
-    "n": "Tour de Coffee: WatchHouse (1st Birthday of the club)",
-    "h": "",
-    "d": 3.1,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 7"
-  },
-  {
-    "n": "Tour de Coffee: Felix Roasting Co.",
-    "h": "",
-    "d": 1,
-    "s": 0,
-    "t": "",
-    "dt": "Jul 2"
-  },
-  {
-    "n": "Tour de Coffee: Manhattanville Coffee",
-    "h": "",
-    "d": 1.6,
-    "s": 0,
-    "t": "",
-    "dt": "Jun 30"
-  },
-  {
-    "n": "Tour de Coffee: Nick + Sons Bakery",
-    "h": "",
-    "d": 4.5,
-    "s": 0,
-    "t": "",
-    "dt": "May 11"
-  },
-  {
-    "n": "Tour de Coffee: Gemina Coffee Shop",
-    "h": "",
-    "d": 4.4,
-    "s": 0,
-    "t": "",
-    "dt": "May 7"
-  },
-  {
-    "n": "Tour de Coffee: Blue Bottle x Marimekko",
-    "h": "",
-    "d": 4.7,
-    "s": 0,
-    "t": "",
-    "dt": "May 5"
-  },
-  {
-    "n": "Tour de Coffee: Bánh by Lauren",
-    "h": "",
-    "d": 6.1,
-    "s": 0,
-    "t": "",
-    "dt": "May 4"
-  },
-  {
-    "n": "Tour de Coffee: Black Fox Coffee",
-    "h": "",
-    "d": 6.2,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 30"
-  },
-  {
-    "n": "Tour de Coffee: Koré Coffee",
-    "h": "",
-    "d": 8.3,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 28"
-  },
-  {
-    "n": "Tour de Coffee: Cinico Coffee Company",
-    "h": "",
-    "d": 7.1,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 21"
-  },
-  {
-    "n": "Tour de Coffee: Laurel Bakery",
-    "h": "",
-    "d": 7,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 20"
-  },
-  {
-    "n": "Tour de Coffee: Ground Support Cafe",
-    "h": "",
-    "d": 9.1,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 16"
-  },
-  {
-    "n": "Tour de Coffee: The Cafe at Cornell Tech",
-    "h": "",
-    "d": 6.8,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 14"
-  },
-  {
-    "n": "Tour de Coffee: Somedays Bakery LIC",
-    "h": "",
-    "d": 5.4,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 9"
-  },
-  {
-    "n": "Tour de Coffee: Larry's Ca Phe",
-    "h": "",
-    "d": 5.2,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 7"
-  },
-  {
-    "n": "Tour de Coffee: White Noise Coffee",
-    "h": "",
-    "d": 6,
-    "s": 0,
-    "t": "",
-    "dt": "Apr 2"
-  },
-  {
-    "n": "Tour de Coffee: Aux Merveilleux de Fred",
-    "h": "",
-    "d": 7.7,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 31"
-  },
-  {
-    "n": "Tour de Coffee: Kaafi by Chaiguy",
-    "h": "",
-    "d": 8.9,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 26"
-  },
-  {
-    "n": "Tour de Coffee: Vibrant Coffee",
-    "h": "",
-    "d": 3.7,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 24"
-  },
-  {
-    "n": "Tour de Coffee: Georgie’s Cafe & Bar",
-    "h": "",
-    "d": 15,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 23"
-  },
-  {
-    "n": "Tour de Coffee: % Arabica",
-    "h": "",
-    "d": 8,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 19"
-  },
-  {
-    "n": "Tour de Coffee: Qamaria Yemeni Coffee Co.",
-    "h": "",
-    "d": 4.1,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 17"
-  },
-  {
-    "n": "Tour de Coffee: Café Joyeux",
-    "h": "",
-    "d": 4.4,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 12"
-  },
-  {
-    "n": "Tour de Coffee: Manjul Coffee & Clothing",
-    "h": "",
-    "d": 4.4,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 10"
-  },
-  {
-    "n": "Tour de Coffee: Under Pressure Coffee",
-    "h": "",
-    "d": 10,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 5"
-  },
-  {
-    "n": "Tour de Coffee: Birch Coffee",
-    "h": "",
-    "d": 5.1,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 3"
-  },
-  {
-    "n": "Tour de Coffee: Red Rover",
-    "h": "",
-    "d": 3.9,
-    "s": 0,
-    "t": "",
-    "dt": "Mar 2"
-  },
-  {
-    "n": "Tour de Coffee: Hani’s bakery + café",
-    "h": "",
-    "d": 10,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 26"
-  },
-  {
-    "n": "Tour de Coffee: La Cabra",
-    "h": "",
-    "d": 3.5,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 24"
-  },
-  {
-    "n": "Tour de Coffee: Bird & Branch Coffee Roasters",
-    "h": "",
-    "d": 3.8,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 19"
-  },
-  {
-    "n": "Tour de Coffee: Felix Roasting Co.",
-    "h": "",
-    "d": 8.1,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 17"
-  },
-  {
-    "n": "Tour de Coffee: “Sunday Morning” 🌧️",
-    "h": "",
-    "d": 5.5,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 16"
-  },
-  {
-    "n": "Tour de Coffee: The Monkey Cup",
-    "h": "",
-    "d": 4.7,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 12"
-  },
-  {
-    "n": "Tour de Coffee: Daily Provisions – Rockefeller Center",
-    "h": "",
-    "d": 4,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 10"
-  },
-  {
-    "n": "Tour de Coffee: Supermoon Bakehouse",
-    "h": "",
-    "d": 4.2,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 9"
-  },
-  {
-    "n": "Tour de Coffee: Cafe MSMN",
-    "h": "",
-    "d": 8,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 5"
-  },
-  {
-    "n": "Tour de Coffee: Qahwah House - Broadway",
-    "h": "",
-    "d": 5.9,
-    "s": 0,
-    "t": "",
-    "dt": "Feb 3"
-  },
-  {
-    "n": "Tour de Coffee: Spongies Cafe",
-    "h": "",
-    "d": 5.4,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 29"
-  },
-  {
-    "n": "Tour de Coffee: The Hungarian Pastry Shop",
-    "h": "",
-    "d": 6.4,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 27"
-  },
-  {
-    "n": "Tour de Coffee: Ground Central Coffee Company",
-    "h": "",
-    "d": 3.3,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 22"
-  },
-  {
-    "n": "Tour de Coffee: Gregorys Coffee",
-    "h": "",
-    "d": 4.7,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 20"
-  },
-  {
-    "n": "Tour de Coffee: Sip & Play",
-    "h": "",
-    "d": 8.5,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 19"
-  },
-  {
-    "n": "Tour de Coffee: Charlotte Cafe",
-    "h": "",
-    "d": 5.9,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 15"
-  },
-  {
-    "n": "Tour de Coffee: Madame Bonté Café",
-    "h": "",
-    "d": 6.8,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 13"
-  },
-  {
-    "n": "Tour de Coffee: Bubby’s",
-    "h": "",
-    "d": 5.7,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 12"
-  },
-  {
-    "n": "Tour de Coffee: Sote Coffee Roasters",
-    "h": "",
-    "d": 3.7,
-    "s": 0,
-    "t": "",
-    "dt": "Jan 8"
   }
 ];

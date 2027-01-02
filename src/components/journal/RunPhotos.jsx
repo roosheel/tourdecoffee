@@ -15,6 +15,18 @@ export default function RunPhotos({ run, photos }) {
     if (isOpen) dialogRef.current?.showModal();
   }, [isOpen]);
 
+  // Hold the carousel's place until the links arrive, so nothing below it jumps.
+  if (!photos) {
+    return (
+      <div className="run-photos" aria-hidden="true">
+        <div className="run-photos__header" />
+        <div className="run-photos__strip">
+          <div className="run-photos__thumb run-photos__thumb--waiting" />
+        </div>
+      </div>
+    );
+  }
+
   // A photo deleted on Strava stops loading, so it is dropped from the strip.
   const shown = photos.filter((url) => !broken.includes(url));
   if (shown.length === 0) return null;
