@@ -1,5 +1,4 @@
 import SectionHeader from "./ui/SectionHeader";
-import Stars from "./ui/Stars";
 import { summarizeRuns } from "../lib/runStats";
 import { shopName } from "../lib/runs";
 import { runs } from "../data";
@@ -51,16 +50,6 @@ export default function Stats() {
               </Row>
             ))}
           </Panel>
-
-          {summary.topRated.length > 0 && (
-            <Panel title="Top rated">
-              {summary.topRated.map((run) => (
-                <Row key={run.id} name={shopName(run.name)}>
-                  <Stars value={run.stars} size={11} />
-                </Row>
-              ))}
-            </Panel>
-          )}
 
           {summary.topHoods.length > 0 && (
             <Panel title="Top neighborhoods">

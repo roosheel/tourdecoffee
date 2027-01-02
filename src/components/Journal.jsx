@@ -21,7 +21,7 @@ const runFromAddress = () => {
 };
 
 // Sorting by rating is offered once any run has a rating.
-const hasRatings = runs.some((run) => run.stars > 0);
+const hasRatings = runs.some((run) => run.rating > 0);
 
 const SORTS = [
   { key: "recent", label: "Recent" },
@@ -34,7 +34,7 @@ const SORTS = [
 const COMPARATORS = {
   longest: (a, b) => b.distance - a.distance,
   shortest: (a, b) => a.distance - b.distance,
-  rating: (a, b) => b.stars - a.stars,
+  rating: (a, b) => b.rating - a.rating,
 };
 
 function matches(run, query) {

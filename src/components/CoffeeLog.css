@@ -61,6 +61,10 @@
   white-space: nowrap;
 }
 
+.log-entry .cup-rating {
+  align-self: center;
+}
+
 /* Keep the columns in place when hood or rating is missing. */
 .log-entry__distance {
   grid-column: 4;
@@ -105,8 +109,18 @@
     white-space: normal;
   }
 
-  .log-entry__name:has(+ .log-entry__hood) {
+  .log-entry__name:has(+ .log-entry__hood),
+  .log-entry__name:has(~ .cup-rating) {
     grid-row: 1;
+  }
+
+  .log-entry .cup-rating {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .log-entry__hood ~ .cup-rating {
+    grid-row: 3;
   }
 
   .log-entry__distance {

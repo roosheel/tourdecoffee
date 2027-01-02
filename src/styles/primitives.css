@@ -298,17 +298,49 @@
   color: var(--ink);
 }
 
-/* Star rating ------------------------------------------------------------- */
+/* Cup rating: five of the club's cups, and the number out of ten ---------- */
 
-.stars {
+.cup-rating {
   display: inline-flex;
+  align-items: center;
   gap: 2px;
-  color: var(--rule);
+  white-space: nowrap;
 }
 
-.stars__star--on {
-  color: var(--accent);
-  fill: currentColor;
+.cup-rating__number {
+  min-width: 3ch; /* "10" and "8.7" keep the cups lined up */
+  margin-left: var(--space-1);
+  font-size: var(--text-small);
+  line-height: 1;
+}
+
+.cup {
+  flex-shrink: 0;
+}
+
+.cup__fill {
+  fill: var(--cup);
+}
+
+.cup__label {
+  fill: var(--paper);
+}
+
+.cup__outline,
+.cup__rim {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.cup__rim {
+  fill: var(--paper);
+}
+
+.cup--empty .cup__outline,
+.cup--empty .cup__rim {
+  stroke: var(--cup-empty);
 }
 
 /* Figures: a row of large numerals with a name under each ------------------ */

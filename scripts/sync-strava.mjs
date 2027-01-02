@@ -20,7 +20,7 @@
  * environment variables (that is how the scheduled GitHub Actions job passes
  * them; see .github/workflows/sync-strava.yml). The refresh token must carry
  * the `activity:read_all` scope — plain `read` cannot list activities.
- * Coffee-shop metadata (name, hood, stars, note) lives in src/annotations.json
+ * Coffee-shop metadata (name, hood, rating out of 10, note) lives in src/annotations.json
  * and is merged in automatically — edit that file, not data.js.
  */
 
@@ -318,7 +318,7 @@ async function main() {
       hood: ann.hood || "",
       distance: distanceMiles,
       movingTime: activity.moving_time, // seconds, without stops
-      stars: ann.stars || 0,
+      rating: ann.rating || 0,
       note: ann.note || "",
       shopCoords,
       route,
@@ -370,7 +370,7 @@ export const runs = ${JSON.stringify(runsMeta, null, 2)};
       annotations[key] = {
         name: r.name,
         hood: "",
-        stars: 0,
+        rating: 0,
         note: "",
         photos: 0,
         ig: "",

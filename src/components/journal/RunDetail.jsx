@@ -1,5 +1,5 @@
 import { MapPin } from "lucide-react";
-import Stars from "../ui/Stars";
+import CupRating from "../ui/CupRating";
 import ShareRun from "./ShareRun";
 import { shopName } from "../../lib/runs";
 
@@ -15,7 +15,7 @@ export default function RunDetail({ run, totalRuns, shop, otherVisits, onSelectR
             <MapPin size={13} aria-hidden="true" /> {run.hood}
           </p>
         )}
-        <Stars value={run.stars} size={15} />
+        <CupRating value={run.rating} size={22} scale />
       </header>
 
       <dl className="run-detail__facts">
