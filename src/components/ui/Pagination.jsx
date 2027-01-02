@@ -1,4 +1,5 @@
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { pageSlots } from "../../lib/pagination";
 
 /** `page` is zero-based. Renders nothing when there is a single page. */
 export default function Pagination({ page, totalPages, onChange, label }) {
@@ -15,18 +16,24 @@ export default function Pagination({ page, totalPages, onChange, label }) {
         <ChevronLeft size={14} aria-hidden="true" /> Prev
       </button>
       <div className="pagination__pages">
-        {Array.from({ length: totalPages }, (_, i) => (
-          <button
-            key={i}
-            type="button"
-            className="pagination__page"
-            aria-current={page === i ? "page" : undefined}
-            aria-label={`Page ${i + 1}`}
-            onClick={() => onChange(i)}
-          >
-            {i + 1}
-          </button>
-        ))}
+        {pageSlots(page, totalPages).map((slot, i) =>
+          slot === null ? (
+            <span key={`gap-${i}`} className="pagination__gap" aria-hidden="true">
+              &hellip;
+            </span>
+          ) : (
+            <button
+              key={slot}
+              type="button"
+              className="pagination__page"
+              aria-current={page === slot ? "page" : undefined}
+              aria-label={`Page ${slot + 1}`}
+              onClick={() => onChange(slot)}
+            >
+              {slot + 1}
+            </button>
+          )
+        )}
       </div>
       <button
         type="button"

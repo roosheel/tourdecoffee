@@ -426,6 +426,21 @@
   color: var(--ink);
 }
 
+.pagination__gap {
+  min-width: 2rem;
+  color: var(--muted);
+  line-height: 2rem;
+  text-align: center;
+}
+
+/* On a phone the numbers get their own line, above Prev and Next. */
+@media (max-width: 30rem) {
+  .pagination__pages {
+    order: -1;
+    flex-basis: 100%;
+  }
+}
+
 .pagination__step {
   display: inline-flex;
   align-items: center;
