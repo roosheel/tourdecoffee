@@ -11,7 +11,7 @@ test("durations read in minutes, then hours and minutes", () => {
 
 test("the summary averages distance and time and finds the longest run", () => {
   const run = (id, distance, movingTime) => ({
-    id, distance, movingTime, name: `Tour de Coffee: Shop ${id}`, hood: "", stars: 0, shopCoords: [40.7 + id, -74],
+    id, distance, movingTime, name: `Tour de Coffee: Shop ${id}`, hood: "", shopCoords: [40.7 + id, -74],
   });
   const runs = [run(3, 4, 2400), run(2, 8, 4800), run(1, 3, 1800)];
   const summary = summarizeRuns(runs, groupRunsByShop(runs));

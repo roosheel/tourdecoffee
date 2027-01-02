@@ -29,10 +29,6 @@ export function summarizeRuns(runs, shops) {
       .map((shop) => ({ name: shop.name, count: shop.runs.length }))
       .sort((a, b) => b.count - a.count)
       .slice(0, TOP_N),
-    topRated: runs
-      .filter((run) => run.stars > 0)
-      .sort((a, b) => b.stars - a.stars)
-      .slice(0, TOP_N),
     topHoods: [...hoodCounts.entries()]
       .sort((a, b) => b[1] - a[1])
       .slice(0, TOP_N)

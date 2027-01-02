@@ -1,4 +1,4 @@
-// Auto-synced from Strava — last updated 2026-12-30T14:01:08.287Z
+// Auto-synced from Strava — last updated 2027-01-02T16:18:10.657Z
 // Manual annotations: edit src/annotations.json and re-run `npm run sync`
 // Route geometry lives in public/routes.json (loaded lazily by the map).
 // Club facts that are not Strava data (schedule, links, meeting point)
@@ -14,7 +14,7 @@ export const runs = [
     "hood": "",
     "distance": 5.8,
     "movingTime": 3480,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71063,
@@ -31,7 +31,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 2162,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.741,
@@ -48,7 +48,7 @@ export const runs = [
     "hood": "",
     "distance": 3.8,
     "movingTime": 2266,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75187,
@@ -65,7 +65,7 @@ export const runs = [
     "hood": "",
     "distance": 4,
     "movingTime": 2392,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71426,
@@ -82,7 +82,7 @@ export const runs = [
     "hood": "",
     "distance": 3.7,
     "movingTime": 2225,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75788,
@@ -99,7 +99,7 @@ export const runs = [
     "hood": "",
     "distance": 4.5,
     "movingTime": 2719,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76223,
@@ -116,7 +116,7 @@ export const runs = [
     "hood": "",
     "distance": 5.4,
     "movingTime": 3225,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71231,
@@ -133,7 +133,7 @@ export const runs = [
     "hood": "",
     "distance": 5.6,
     "movingTime": 3363,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7227,
@@ -150,7 +150,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 2137,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73055,
@@ -167,7 +167,7 @@ export const runs = [
     "hood": "",
     "distance": 3.5,
     "movingTime": 2107,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75623,
@@ -184,7 +184,7 @@ export const runs = [
     "hood": "",
     "distance": 4.2,
     "movingTime": 2357,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72396,
@@ -201,7 +201,7 @@ export const runs = [
     "hood": "",
     "distance": 3.9,
     "movingTime": 2289,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71409,
@@ -218,7 +218,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 3404,
-    "stars": 0,
+    "rating": 9.14,
     "note": "",
     "shopCoords": [
       40.72145,
@@ -235,7 +235,7 @@ export const runs = [
     "hood": "",
     "distance": 3.4,
     "movingTime": 2092,
-    "stars": 0,
+    "rating": 8.16,
     "note": "",
     "shopCoords": [
       40.75452,
@@ -252,7 +252,7 @@ export const runs = [
     "hood": "",
     "distance": 8.4,
     "movingTime": 4841,
-    "stars": 0,
+    "rating": 9.18,
     "note": "",
     "shopCoords": [
       40.672,
@@ -269,7 +269,7 @@ export const runs = [
     "hood": "",
     "distance": 5.6,
     "movingTime": 3385,
-    "stars": 0,
+    "rating": 9.71,
     "note": "",
     "shopCoords": [
       40.80407,
@@ -286,7 +286,7 @@ export const runs = [
     "hood": "",
     "distance": 3.1,
     "movingTime": 1970,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.75394,
@@ -303,7 +303,7 @@ export const runs = [
     "hood": "",
     "distance": 10.2,
     "movingTime": 6598,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.75902,
@@ -320,7 +320,7 @@ export const runs = [
     "hood": "",
     "distance": 3.3,
     "movingTime": 2093,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.761,
@@ -337,7 +337,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 2017,
-    "stars": 0,
+    "rating": 8.6,
     "note": "",
     "shopCoords": [
       40.75993,
@@ -354,7 +354,7 @@ export const runs = [
     "hood": "",
     "distance": 2.8,
     "movingTime": 1649,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.7459,
@@ -371,7 +371,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 1963,
-    "stars": 0,
+    "rating": 9.44,
     "note": "",
     "shopCoords": [
       40.74499,
@@ -388,7 +388,7 @@ export const runs = [
     "hood": "",
     "distance": 10.7,
     "movingTime": 6311,
-    "stars": 0,
+    "rating": 9.77,
     "note": "",
     "shopCoords": [
       40.7768,
@@ -405,7 +405,7 @@ export const runs = [
     "hood": "",
     "distance": 4.8,
     "movingTime": 2882,
-    "stars": 0,
+    "rating": 8.83,
     "note": "",
     "shopCoords": [
       40.70795,
@@ -422,7 +422,7 @@ export const runs = [
     "hood": "",
     "distance": 6,
     "movingTime": 3920,
-    "stars": 0,
+    "rating": 7.33,
     "note": "",
     "shopCoords": [
       40.78403,
@@ -439,7 +439,7 @@ export const runs = [
     "hood": "",
     "distance": 3.4,
     "movingTime": 1955,
-    "stars": 0,
+    "rating": 9.2,
     "note": "",
     "shopCoords": [
       40.72617,
@@ -456,7 +456,7 @@ export const runs = [
     "hood": "",
     "distance": 4.4,
     "movingTime": 2784,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.71074,
@@ -473,7 +473,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 1916,
-    "stars": 0,
+    "rating": 9.33,
     "note": "",
     "shopCoords": [
       40.72392,
@@ -490,7 +490,7 @@ export const runs = [
     "hood": "",
     "distance": 4.7,
     "movingTime": 2709,
-    "stars": 0,
+    "rating": 9.4,
     "note": "",
     "shopCoords": [
       40.71498,
@@ -507,7 +507,7 @@ export const runs = [
     "hood": "",
     "distance": 7.6,
     "movingTime": 4396,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.72655,
@@ -524,7 +524,7 @@ export const runs = [
     "hood": "",
     "distance": 5.2,
     "movingTime": 3264,
-    "stars": 0,
+    "rating": 9.12,
     "note": "",
     "shopCoords": [
       40.71232,
@@ -541,7 +541,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 1914,
-    "stars": 0,
+    "rating": 10,
     "note": "",
     "shopCoords": [
       40.72384,
@@ -558,7 +558,7 @@ export const runs = [
     "hood": "",
     "distance": 5.4,
     "movingTime": 3224,
-    "stars": 0,
+    "rating": 9.54,
     "note": "",
     "shopCoords": [
       40.73237,
@@ -575,7 +575,7 @@ export const runs = [
     "hood": "",
     "distance": 4.1,
     "movingTime": 2534,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.7858,
@@ -592,7 +592,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 2811,
-    "stars": 0,
+    "rating": 9.5,
     "note": "",
     "shopCoords": [
       40.72541,
@@ -609,7 +609,7 @@ export const runs = [
     "hood": "",
     "distance": 3.6,
     "movingTime": 2126,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.72024,
@@ -626,7 +626,7 @@ export const runs = [
     "hood": "",
     "distance": 5,
     "movingTime": 3259,
-    "stars": 0,
+    "rating": 8.75,
     "note": "",
     "shopCoords": [
       40.71618,
@@ -643,7 +643,7 @@ export const runs = [
     "hood": "",
     "distance": 4.4,
     "movingTime": 2526,
-    "stars": 0,
+    "rating": 9.1,
     "note": "",
     "shopCoords": [
       40.72022,
@@ -660,7 +660,7 @@ export const runs = [
     "hood": "",
     "distance": 3.3,
     "movingTime": 2118,
-    "stars": 0,
+    "rating": 9.66,
     "note": "",
     "shopCoords": [
       40.7893,
@@ -677,7 +677,7 @@ export const runs = [
     "hood": "",
     "distance": 7.4,
     "movingTime": 4495,
-    "stars": 0,
+    "rating": 8.33,
     "note": "",
     "shopCoords": [
       40.71997,
@@ -694,7 +694,7 @@ export const runs = [
     "hood": "",
     "distance": 5.3,
     "movingTime": 3143,
-    "stars": 0,
+    "rating": 8.83,
     "note": "",
     "shopCoords": [
       40.77483,
@@ -711,7 +711,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 2005,
-    "stars": 0,
+    "rating": 8.42,
     "note": "",
     "shopCoords": [
       40.7718,
@@ -728,7 +728,7 @@ export const runs = [
     "hood": "",
     "distance": 7.8,
     "movingTime": 4825,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.7212,
@@ -745,7 +745,7 @@ export const runs = [
     "hood": "",
     "distance": 4.2,
     "movingTime": 2623,
-    "stars": 0,
+    "rating": 9.57,
     "note": "",
     "shopCoords": [
       40.79412,
@@ -762,7 +762,7 @@ export const runs = [
     "hood": "",
     "distance": 6.4,
     "movingTime": 3932,
-    "stars": 0,
+    "rating": 10,
     "note": "",
     "shopCoords": [
       40.71069,
@@ -779,7 +779,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 1888,
-    "stars": 0,
+    "rating": 8.57,
     "note": "",
     "shopCoords": [
       40.72801,
@@ -796,7 +796,7 @@ export const runs = [
     "hood": "",
     "distance": 6.9,
     "movingTime": 4168,
-    "stars": 0,
+    "rating": 8.2,
     "note": "",
     "shopCoords": [
       40.71421,
@@ -813,7 +813,7 @@ export const runs = [
     "hood": "",
     "distance": 4.4,
     "movingTime": 2616,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.73423,
@@ -830,7 +830,7 @@ export const runs = [
     "hood": "",
     "distance": 3.3,
     "movingTime": 2016,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.73897,
@@ -847,7 +847,7 @@ export const runs = [
     "hood": "",
     "distance": 4.4,
     "movingTime": 2680,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.76332,
@@ -864,7 +864,7 @@ export const runs = [
     "hood": "",
     "distance": 3.4,
     "movingTime": 1981,
-    "stars": 0,
+    "rating": 8.14,
     "note": "",
     "shopCoords": [
       40.77438,
@@ -881,7 +881,7 @@ export const runs = [
     "hood": "",
     "distance": 4.1,
     "movingTime": 2451,
-    "stars": 0,
+    "rating": 9.33,
     "note": "",
     "shopCoords": [
       40.74264,
@@ -898,7 +898,7 @@ export const runs = [
     "hood": "",
     "distance": 5.2,
     "movingTime": 3249,
-    "stars": 0,
+    "rating": 8.33,
     "note": "",
     "shopCoords": [
       40.71961,
@@ -915,7 +915,7 @@ export const runs = [
     "hood": "",
     "distance": 3.7,
     "movingTime": 2434,
-    "stars": 0,
+    "rating": 8.4,
     "note": "",
     "shopCoords": [
       40.75064,
@@ -932,7 +932,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 1988,
-    "stars": 0,
+    "rating": 10,
     "note": "",
     "shopCoords": [
       40.73185,
@@ -949,7 +949,7 @@ export const runs = [
     "hood": "",
     "distance": 7.6,
     "movingTime": 4903,
-    "stars": 0,
+    "rating": 9.11,
     "note": "",
     "shopCoords": [
       40.72927,
@@ -966,7 +966,7 @@ export const runs = [
     "hood": "",
     "distance": 3.1,
     "movingTime": 1915,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.72419,
@@ -983,7 +983,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 1964,
-    "stars": 0,
+    "rating": 8.5,
     "note": "",
     "shopCoords": [
       40.73487,
@@ -1000,7 +1000,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 2109,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.7475,
@@ -1017,7 +1017,7 @@ export const runs = [
     "hood": "",
     "distance": 5,
     "movingTime": 3135,
-    "stars": 0,
+    "rating": 8.5,
     "note": "",
     "shopCoords": [
       40.74444,
@@ -1034,7 +1034,7 @@ export const runs = [
     "hood": "",
     "distance": 3.7,
     "movingTime": 2218,
-    "stars": 0,
+    "rating": 9.14,
     "note": "",
     "shopCoords": [
       40.80519,
@@ -1051,7 +1051,7 @@ export const runs = [
     "hood": "",
     "distance": 5,
     "movingTime": 4078,
-    "stars": 0,
+    "rating": 7.66,
     "note": "",
     "shopCoords": [
       40.76395,
@@ -1068,7 +1068,7 @@ export const runs = [
     "hood": "",
     "distance": 6.9,
     "movingTime": 4218,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.67951,
@@ -1085,7 +1085,7 @@ export const runs = [
     "hood": "",
     "distance": 4.6,
     "movingTime": 2951,
-    "stars": 0,
+    "rating": 8.66,
     "note": "",
     "shopCoords": [
       40.72859,
@@ -1102,7 +1102,7 @@ export const runs = [
     "hood": "",
     "distance": 6.3,
     "movingTime": 3646,
-    "stars": 0,
+    "rating": 8.62,
     "note": "",
     "shopCoords": [
       40.69149,
@@ -1119,7 +1119,7 @@ export const runs = [
     "hood": "",
     "distance": 7.2,
     "movingTime": 4459,
-    "stars": 0,
+    "rating": 8.16,
     "note": "",
     "shopCoords": [
       40.71296,
@@ -1136,7 +1136,7 @@ export const runs = [
     "hood": "",
     "distance": 5.4,
     "movingTime": 3245,
-    "stars": 0,
+    "rating": 8.75,
     "note": "",
     "shopCoords": [
       40.70966,
@@ -1153,7 +1153,7 @@ export const runs = [
     "hood": "",
     "distance": 10.7,
     "movingTime": 7030,
-    "stars": 0,
+    "rating": 10,
     "note": "",
     "shopCoords": [
       40.76285,
@@ -1170,7 +1170,7 @@ export const runs = [
     "hood": "",
     "distance": 3.3,
     "movingTime": 1969,
-    "stars": 0,
+    "rating": 9.08,
     "note": "",
     "shopCoords": [
       40.76017,
@@ -1187,7 +1187,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 2103,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.78663,
@@ -1204,7 +1204,7 @@ export const runs = [
     "hood": "",
     "distance": 3.7,
     "movingTime": 2636,
-    "stars": 0,
+    "rating": 8.6,
     "note": "",
     "shopCoords": [
       40.72145,
@@ -1221,7 +1221,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 2236,
-    "stars": 0,
+    "rating": 7.9,
     "note": "",
     "shopCoords": [
       40.76796,
@@ -1238,7 +1238,7 @@ export const runs = [
     "hood": "",
     "distance": 4.2,
     "movingTime": 2577,
-    "stars": 0,
+    "rating": 8.22,
     "note": "",
     "shopCoords": [
       40.74369,
@@ -1255,7 +1255,7 @@ export const runs = [
     "hood": "",
     "distance": 3.5,
     "movingTime": 2091,
-    "stars": 0,
+    "rating": 8.83,
     "note": "",
     "shopCoords": [
       40.80463,
@@ -1272,7 +1272,7 @@ export const runs = [
     "hood": "",
     "distance": 9.1,
     "movingTime": 5433,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.72555,
@@ -1289,7 +1289,7 @@ export const runs = [
     "hood": "",
     "distance": 3.3,
     "movingTime": 2139,
-    "stars": 0,
+    "rating": 9.12,
     "note": "",
     "shopCoords": [
       40.73056,
@@ -1306,7 +1306,7 @@ export const runs = [
     "hood": "",
     "distance": 5.8,
     "movingTime": 3692,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.71826,
@@ -1323,7 +1323,7 @@ export const runs = [
     "hood": "",
     "distance": 4.8,
     "movingTime": 3044,
-    "stars": 0,
+    "rating": 8.75,
     "note": "",
     "shopCoords": [
       40.72915,
@@ -1340,7 +1340,7 @@ export const runs = [
     "hood": "",
     "distance": 5.2,
     "movingTime": 3343,
-    "stars": 0,
+    "rating": 7,
     "note": "",
     "shopCoords": [
       40.71412,
@@ -1357,7 +1357,7 @@ export const runs = [
     "hood": "",
     "distance": 7.1,
     "movingTime": 4205,
-    "stars": 0,
+    "rating": 9.6,
     "note": "",
     "shopCoords": [
       40.69562,
@@ -1374,7 +1374,7 @@ export const runs = [
     "hood": "",
     "distance": 2.8,
     "movingTime": 2285,
-    "stars": 0,
+    "rating": 8.9,
     "note": "",
     "shopCoords": [
       40.75939,
@@ -1391,7 +1391,7 @@ export const runs = [
     "hood": "",
     "distance": 3.7,
     "movingTime": 2345,
-    "stars": 0,
+    "rating": 8.28,
     "note": "",
     "shopCoords": [
       40.73999,
@@ -1408,7 +1408,7 @@ export const runs = [
     "hood": "",
     "distance": 6.7,
     "movingTime": 4310,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.70554,
@@ -1425,7 +1425,7 @@ export const runs = [
     "hood": "",
     "distance": 4.9,
     "movingTime": 2960,
-    "stars": 0,
+    "rating": 8.7,
     "note": "",
     "shopCoords": [
       40.72547,
@@ -1442,7 +1442,7 @@ export const runs = [
     "hood": "",
     "distance": 4,
     "movingTime": 2418,
-    "stars": 0,
+    "rating": 8.1,
     "note": "",
     "shopCoords": [
       40.72277,
@@ -1459,7 +1459,7 @@ export const runs = [
     "hood": "",
     "distance": 3.9,
     "movingTime": 2578,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.72184,
@@ -1476,7 +1476,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 3443,
-    "stars": 0,
+    "rating": 7.85,
     "note": "",
     "shopCoords": [
       40.74141,
@@ -1493,7 +1493,7 @@ export const runs = [
     "hood": "",
     "distance": 3.1,
     "movingTime": 2023,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.75536,
@@ -1510,7 +1510,7 @@ export const runs = [
     "hood": "",
     "distance": 4.1,
     "movingTime": 2366,
-    "stars": 0,
+    "rating": 8.09,
     "note": "",
     "shopCoords": [
       40.71752,
@@ -1527,7 +1527,7 @@ export const runs = [
     "hood": "",
     "distance": 7.9,
     "movingTime": 4855,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.71973,
@@ -1544,7 +1544,7 @@ export const runs = [
     "hood": "",
     "distance": 5.2,
     "movingTime": 3269,
-    "stars": 0,
+    "rating": 9.33,
     "note": "",
     "shopCoords": [
       40.73233,
@@ -1561,7 +1561,7 @@ export const runs = [
     "hood": "",
     "distance": 5.3,
     "movingTime": 3363,
-    "stars": 0,
+    "rating": 8.88,
     "note": "",
     "shopCoords": [
       40.73428,
@@ -1578,7 +1578,7 @@ export const runs = [
     "hood": "",
     "distance": 4.4,
     "movingTime": 2533,
-    "stars": 0,
+    "rating": 8.66,
     "note": "",
     "shopCoords": [
       40.76134,
@@ -1595,7 +1595,7 @@ export const runs = [
     "hood": "",
     "distance": 4.1,
     "movingTime": 2571,
-    "stars": 0,
+    "rating": 7,
     "note": "",
     "shopCoords": [
       40.7597,
@@ -1612,7 +1612,7 @@ export const runs = [
     "hood": "",
     "distance": 4.1,
     "movingTime": 2629,
-    "stars": 0,
+    "rating": 8.14,
     "note": "",
     "shopCoords": [
       40.70933,
@@ -1629,7 +1629,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 1956,
-    "stars": 0,
+    "rating": 9.16,
     "note": "",
     "shopCoords": [
       40.7321,
@@ -1646,7 +1646,7 @@ export const runs = [
     "hood": "",
     "distance": 5.8,
     "movingTime": 3430,
-    "stars": 0,
+    "rating": 7.33,
     "note": "",
     "shopCoords": [
       40.73099,
@@ -1663,7 +1663,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 3554,
-    "stars": 0,
+    "rating": 9,
     "note": "",
     "shopCoords": [
       40.72718,
@@ -1680,7 +1680,7 @@ export const runs = [
     "hood": "",
     "distance": 7,
     "movingTime": 4524,
-    "stars": 0,
+    "rating": 8.25,
     "note": "",
     "shopCoords": [
       40.71683,
@@ -1697,7 +1697,7 @@ export const runs = [
     "hood": "",
     "distance": 4.9,
     "movingTime": 3270,
-    "stars": 0,
+    "rating": 9.07,
     "note": "",
     "shopCoords": [
       40.72408,
@@ -1714,7 +1714,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 3457,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.82943,
@@ -1731,7 +1731,7 @@ export const runs = [
     "hood": "",
     "distance": 1.1,
     "movingTime": 686,
-    "stars": 0,
+    "rating": 9.62,
     "note": "",
     "shopCoords": [
       40.68894,
@@ -1748,7 +1748,7 @@ export const runs = [
     "hood": "",
     "distance": 5.1,
     "movingTime": 3192,
-    "stars": 0,
+    "rating": 8.9,
     "note": "",
     "shopCoords": [
       40.75987,
@@ -1765,7 +1765,7 @@ export const runs = [
     "hood": "",
     "distance": 6,
     "movingTime": 3506,
-    "stars": 0,
+    "rating": 8.11,
     "note": "",
     "shopCoords": [
       40.70552,
@@ -1782,7 +1782,7 @@ export const runs = [
     "hood": "",
     "distance": 4.2,
     "movingTime": 2822,
-    "stars": 0,
+    "rating": 7.5,
     "note": "",
     "shopCoords": [
       40.73566,
@@ -1799,7 +1799,7 @@ export const runs = [
     "hood": "",
     "distance": 7.7,
     "movingTime": 4819,
-    "stars": 0,
+    "rating": 9.33,
     "note": "",
     "shopCoords": [
       40.73383,
@@ -1816,7 +1816,7 @@ export const runs = [
     "hood": "",
     "distance": 1.4,
     "movingTime": 1061,
-    "stars": 0,
+    "rating": 7.28,
     "note": "",
     "shopCoords": [
       40.7305,
@@ -1833,7 +1833,7 @@ export const runs = [
     "hood": "",
     "distance": 3.4,
     "movingTime": 1938,
-    "stars": 0,
+    "rating": 7.93,
     "note": "",
     "shopCoords": [
       40.74775,
@@ -1850,7 +1850,7 @@ export const runs = [
     "hood": "",
     "distance": 2.5,
     "movingTime": 1663,
-    "stars": 0,
+    "rating": 8.63,
     "note": "",
     "shopCoords": [
       40.73479,
@@ -1867,7 +1867,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 3374,
-    "stars": 0,
+    "rating": 8.66,
     "note": "",
     "shopCoords": [
       40.71232,
@@ -1884,7 +1884,7 @@ export const runs = [
     "hood": "",
     "distance": 4.9,
     "movingTime": 2979,
-    "stars": 0,
+    "rating": 7.6,
     "note": "",
     "shopCoords": [
       40.72355,
@@ -1901,7 +1901,7 @@ export const runs = [
     "hood": "",
     "distance": 6.4,
     "movingTime": 4331,
-    "stars": 0,
+    "rating": 8.4,
     "note": "",
     "shopCoords": [
       40.69769,
@@ -1918,7 +1918,7 @@ export const runs = [
     "hood": "",
     "distance": 5.4,
     "movingTime": 3688,
-    "stars": 0,
+    "rating": 8.33,
     "note": "",
     "shopCoords": [
       40.71696,
@@ -1935,7 +1935,7 @@ export const runs = [
     "hood": "",
     "distance": 4.8,
     "movingTime": 2994,
-    "stars": 0,
+    "rating": 8.15,
     "note": "",
     "shopCoords": [
       40.71814,
@@ -1952,7 +1952,7 @@ export const runs = [
     "hood": "",
     "distance": 5.7,
     "movingTime": 3709,
-    "stars": 0,
+    "rating": 7.77,
     "note": "",
     "shopCoords": [
       40.72496,
@@ -1969,7 +1969,7 @@ export const runs = [
     "hood": "",
     "distance": 4.7,
     "movingTime": 3084,
-    "stars": 0,
+    "rating": 8.66,
     "note": "",
     "shopCoords": [
       40.776,
@@ -1986,7 +1986,7 @@ export const runs = [
     "hood": "",
     "distance": 4,
     "movingTime": 2653,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.76394,
@@ -2003,7 +2003,7 @@ export const runs = [
     "hood": "",
     "distance": 4,
     "movingTime": 3106,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.75271,
@@ -2020,7 +2020,7 @@ export const runs = [
     "hood": "",
     "distance": 5.8,
     "movingTime": 3779,
-    "stars": 0,
+    "rating": 6.22,
     "note": "",
     "shopCoords": [
       40.73451,
@@ -2037,7 +2037,7 @@ export const runs = [
     "hood": "",
     "distance": 5.7,
     "movingTime": 3692,
-    "stars": 0,
+    "rating": 8,
     "note": "",
     "shopCoords": [
       40.7262,
@@ -2054,7 +2054,7 @@ export const runs = [
     "hood": "",
     "distance": 5.2,
     "movingTime": 3543,
-    "stars": 0,
+    "rating": 8.33,
     "note": "",
     "shopCoords": [
       40.7622,
@@ -2071,7 +2071,7 @@ export const runs = [
     "hood": "",
     "distance": 3.6,
     "movingTime": 2451,
-    "stars": 0,
+    "rating": 7.07,
     "note": "",
     "shopCoords": [
       40.75296,
@@ -2088,7 +2088,7 @@ export const runs = [
     "hood": "",
     "distance": 6.3,
     "movingTime": 3889,
-    "stars": 0,
+    "rating": 7.45,
     "note": "",
     "shopCoords": [
       40.68602,
@@ -2105,7 +2105,7 @@ export const runs = [
     "hood": "",
     "distance": 3.7,
     "movingTime": 2633,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72464,
@@ -2122,7 +2122,7 @@ export const runs = [
     "hood": "",
     "distance": 4.9,
     "movingTime": 3182,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75907,
@@ -2139,7 +2139,7 @@ export const runs = [
     "hood": "",
     "distance": 3.5,
     "movingTime": 2112,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72428,
@@ -2156,7 +2156,7 @@ export const runs = [
     "hood": "",
     "distance": 3.5,
     "movingTime": 2660,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.74208,
@@ -2173,7 +2173,7 @@ export const runs = [
     "hood": "",
     "distance": 5.7,
     "movingTime": 3895,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73354,
@@ -2190,7 +2190,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 3576,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73705,
@@ -2207,7 +2207,7 @@ export const runs = [
     "hood": "",
     "distance": 4.2,
     "movingTime": 2846,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71964,
@@ -2224,7 +2224,7 @@ export const runs = [
     "hood": "",
     "distance": 5.3,
     "movingTime": 3433,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75471,
@@ -2241,7 +2241,7 @@ export const runs = [
     "hood": "",
     "distance": 4.2,
     "movingTime": 2672,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7601,
@@ -2258,7 +2258,7 @@ export const runs = [
     "hood": "",
     "distance": 5.3,
     "movingTime": 3448,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.77077,
@@ -2275,7 +2275,7 @@ export const runs = [
     "hood": "",
     "distance": 5.4,
     "movingTime": 3354,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71802,
@@ -2292,7 +2292,7 @@ export const runs = [
     "hood": "",
     "distance": 5.6,
     "movingTime": 3555,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7281,
@@ -2309,7 +2309,7 @@ export const runs = [
     "hood": "",
     "distance": 5.8,
     "movingTime": 3604,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.78045,
@@ -2326,7 +2326,7 @@ export const runs = [
     "hood": "",
     "distance": 5.7,
     "movingTime": 3449,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.70557,
@@ -2343,7 +2343,7 @@ export const runs = [
     "hood": "",
     "distance": 2.6,
     "movingTime": 1698,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.77403,
@@ -2360,7 +2360,7 @@ export const runs = [
     "hood": "",
     "distance": 3.1,
     "movingTime": 1948,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76954,
@@ -2377,7 +2377,7 @@ export const runs = [
     "hood": "",
     "distance": 3,
     "movingTime": 1878,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.74495,
@@ -2394,7 +2394,7 @@ export const runs = [
     "hood": "",
     "distance": 5.6,
     "movingTime": 3151,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72066,
@@ -2411,7 +2411,7 @@ export const runs = [
     "hood": "",
     "distance": 5.7,
     "movingTime": 3596,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.77684,
@@ -2428,7 +2428,7 @@ export const runs = [
     "hood": "",
     "distance": 3.6,
     "movingTime": 2362,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76176,
@@ -2445,7 +2445,7 @@ export const runs = [
     "hood": "",
     "distance": 5.6,
     "movingTime": 3309,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71477,
@@ -2462,7 +2462,7 @@ export const runs = [
     "hood": "",
     "distance": 3.4,
     "movingTime": 2190,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.74761,
@@ -2479,7 +2479,7 @@ export const runs = [
     "hood": "",
     "distance": 3.5,
     "movingTime": 2395,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75405,
@@ -2496,7 +2496,7 @@ export const runs = [
     "hood": "",
     "distance": 3.3,
     "movingTime": 2212,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7537,
@@ -2513,7 +2513,7 @@ export const runs = [
     "hood": "",
     "distance": 5.2,
     "movingTime": 3235,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76881,
@@ -2530,7 +2530,7 @@ export const runs = [
     "hood": "",
     "distance": 2.5,
     "movingTime": 1488,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75339,
@@ -2547,7 +2547,7 @@ export const runs = [
     "hood": "",
     "distance": 6.9,
     "movingTime": 4371,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71439,
@@ -2564,7 +2564,7 @@ export const runs = [
     "hood": "",
     "distance": 6.8,
     "movingTime": 4138,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71543,
@@ -2581,7 +2581,7 @@ export const runs = [
     "hood": "",
     "distance": 3.5,
     "movingTime": 2092,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76089,
@@ -2598,7 +2598,7 @@ export const runs = [
     "hood": "",
     "distance": 4.8,
     "movingTime": 3044,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72378,
@@ -2615,7 +2615,7 @@ export const runs = [
     "hood": "",
     "distance": 4.6,
     "movingTime": 2853,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72682,
@@ -2632,7 +2632,7 @@ export const runs = [
     "hood": "",
     "distance": 5.3,
     "movingTime": 3103,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73349,
@@ -2649,7 +2649,7 @@ export const runs = [
     "hood": "",
     "distance": 5.1,
     "movingTime": 3101,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73457,
@@ -2666,7 +2666,7 @@ export const runs = [
     "hood": "",
     "distance": 3.6,
     "movingTime": 2803,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.81549,
@@ -2683,7 +2683,7 @@ export const runs = [
     "hood": "",
     "distance": 5.4,
     "movingTime": 3191,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73234,
@@ -2700,7 +2700,7 @@ export const runs = [
     "hood": "",
     "distance": 6.1,
     "movingTime": 3572,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73235,
@@ -2717,7 +2717,7 @@ export const runs = [
     "hood": "",
     "distance": 7.2,
     "movingTime": 4070,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76381,
@@ -2734,7 +2734,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 3159,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7192,
@@ -2751,7 +2751,7 @@ export const runs = [
     "hood": "",
     "distance": 3.2,
     "movingTime": 1949,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76106,
@@ -2768,7 +2768,7 @@ export const runs = [
     "hood": "",
     "distance": 4.1,
     "movingTime": 2575,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7648,
@@ -2785,7 +2785,7 @@ export const runs = [
     "hood": "",
     "distance": 3,
     "movingTime": 1799,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73222,
@@ -2802,7 +2802,7 @@ export const runs = [
     "hood": "",
     "distance": 5.1,
     "movingTime": 2713,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73268,
@@ -2819,7 +2819,7 @@ export const runs = [
     "hood": "",
     "distance": 5.1,
     "movingTime": 3072,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76193,
@@ -2836,7 +2836,7 @@ export const runs = [
     "hood": "",
     "distance": 4,
     "movingTime": 2452,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72435,
@@ -2853,7 +2853,7 @@ export const runs = [
     "hood": "",
     "distance": 2.5,
     "movingTime": 1648,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76503,
@@ -2870,7 +2870,7 @@ export const runs = [
     "hood": "",
     "distance": 3.8,
     "movingTime": 2510,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73273,
@@ -2887,7 +2887,7 @@ export const runs = [
     "hood": "",
     "distance": 5.9,
     "movingTime": 3527,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.70384,
@@ -2904,7 +2904,7 @@ export const runs = [
     "hood": "",
     "distance": 5.2,
     "movingTime": 3499,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7251,
@@ -2921,7 +2921,7 @@ export const runs = [
     "hood": "",
     "distance": 4.3,
     "movingTime": 2604,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.77937,
@@ -2938,7 +2938,7 @@ export const runs = [
     "hood": "",
     "distance": 2.8,
     "movingTime": 1780,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7665,
@@ -2955,7 +2955,7 @@ export const runs = [
     "hood": "",
     "distance": 4,
     "movingTime": 2473,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.74579,
@@ -2972,7 +2972,7 @@ export const runs = [
     "hood": "",
     "distance": 4.5,
     "movingTime": 2674,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75199,
@@ -2989,7 +2989,7 @@ export const runs = [
     "hood": "",
     "distance": 6.3,
     "movingTime": 3681,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.70627,
@@ -3006,7 +3006,7 @@ export const runs = [
     "hood": "",
     "distance": 3.8,
     "movingTime": 2277,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73112,
@@ -3023,7 +3023,7 @@ export const runs = [
     "hood": "",
     "distance": 3.1,
     "movingTime": 2005,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76295,
@@ -3040,7 +3040,7 @@ export const runs = [
     "hood": "",
     "distance": 1,
     "movingTime": 676,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75671,
@@ -3057,7 +3057,7 @@ export const runs = [
     "hood": "",
     "distance": 1.6,
     "movingTime": 1030,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.82133,
@@ -3074,7 +3074,7 @@ export const runs = [
     "hood": "",
     "distance": 4.5,
     "movingTime": 2600,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72323,
@@ -3091,7 +3091,7 @@ export const runs = [
     "hood": "",
     "distance": 4.4,
     "movingTime": 2664,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73345,
@@ -3108,7 +3108,7 @@ export const runs = [
     "hood": "",
     "distance": 4.7,
     "movingTime": 2711,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71872,
@@ -3125,7 +3125,7 @@ export const runs = [
     "hood": "",
     "distance": 6.1,
     "movingTime": 3653,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71232,
@@ -3142,7 +3142,7 @@ export const runs = [
     "hood": "",
     "distance": 6.2,
     "movingTime": 3766,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76156,
@@ -3159,7 +3159,7 @@ export const runs = [
     "hood": "",
     "distance": 8.3,
     "movingTime": 4590,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72009,
@@ -3176,7 +3176,7 @@ export const runs = [
     "hood": "",
     "distance": 7.1,
     "movingTime": 4100,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75062,
@@ -3193,7 +3193,7 @@ export const runs = [
     "hood": "",
     "distance": 7,
     "movingTime": 4667,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.68741,
@@ -3210,7 +3210,7 @@ export const runs = [
     "hood": "",
     "distance": 9.1,
     "movingTime": 5216,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75977,
@@ -3227,7 +3227,7 @@ export const runs = [
     "hood": "",
     "distance": 6.8,
     "movingTime": 3691,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75747,
@@ -3244,7 +3244,7 @@ export const runs = [
     "hood": "",
     "distance": 5.4,
     "movingTime": 3208,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.74626,
@@ -3261,7 +3261,7 @@ export const runs = [
     "hood": "",
     "distance": 5.2,
     "movingTime": 3065,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7176,
@@ -3278,7 +3278,7 @@ export const runs = [
     "hood": "",
     "distance": 6,
     "movingTime": 3396,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76521,
@@ -3295,7 +3295,7 @@ export const runs = [
     "hood": "",
     "distance": 7.7,
     "movingTime": 4569,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76377,
@@ -3312,7 +3312,7 @@ export const runs = [
     "hood": "",
     "distance": 8.9,
     "movingTime": 5212,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76009,
@@ -3329,7 +3329,7 @@ export const runs = [
     "hood": "",
     "distance": 3.7,
     "movingTime": 2163,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73297,
@@ -3346,7 +3346,7 @@ export const runs = [
     "hood": "",
     "distance": 15,
     "movingTime": 8976,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75965,
@@ -3363,7 +3363,7 @@ export const runs = [
     "hood": "",
     "distance": 8,
     "movingTime": 4527,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76085,
@@ -3380,7 +3380,7 @@ export const runs = [
     "hood": "",
     "distance": 4.1,
     "movingTime": 2717,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75805,
@@ -3397,7 +3397,7 @@ export const runs = [
     "hood": "",
     "distance": 4.4,
     "movingTime": 2570,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75747,
@@ -3414,7 +3414,7 @@ export const runs = [
     "hood": "",
     "distance": 4.4,
     "movingTime": 2484,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71974,
@@ -3431,7 +3431,7 @@ export const runs = [
     "hood": "",
     "distance": 10,
     "movingTime": 5786,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76312,
@@ -3448,7 +3448,7 @@ export const runs = [
     "hood": "",
     "distance": 5.1,
     "movingTime": 3248,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.79306,
@@ -3465,7 +3465,7 @@ export const runs = [
     "hood": "",
     "distance": 3.9,
     "movingTime": 2359,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.73114,
@@ -3482,7 +3482,7 @@ export const runs = [
     "hood": "",
     "distance": 10,
     "movingTime": 5841,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75305,
@@ -3499,7 +3499,7 @@ export const runs = [
     "hood": "",
     "distance": 3.5,
     "movingTime": 2035,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72407,
@@ -3516,7 +3516,7 @@ export const runs = [
     "hood": "",
     "distance": 3.8,
     "movingTime": 2219,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76018,
@@ -3533,7 +3533,7 @@ export const runs = [
     "hood": "",
     "distance": 8.1,
     "movingTime": 4866,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76477,
@@ -3550,7 +3550,7 @@ export const runs = [
     "hood": "",
     "distance": 5.5,
     "movingTime": 3313,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72486,
@@ -3567,7 +3567,7 @@ export const runs = [
     "hood": "",
     "distance": 4.7,
     "movingTime": 2897,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.80459,
@@ -3584,7 +3584,7 @@ export const runs = [
     "hood": "",
     "distance": 4,
     "movingTime": 2215,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7587,
@@ -3601,7 +3601,7 @@ export const runs = [
     "hood": "",
     "distance": 4.2,
     "movingTime": 2334,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71979,
@@ -3618,7 +3618,7 @@ export const runs = [
     "hood": "",
     "distance": 8,
     "movingTime": 4656,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.72005,
@@ -3635,7 +3635,7 @@ export const runs = [
     "hood": "",
     "distance": 5.9,
     "movingTime": 3533,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.8052,
@@ -3652,7 +3652,7 @@ export const runs = [
     "hood": "",
     "distance": 5.4,
     "movingTime": 2999,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.71795,
@@ -3669,7 +3669,7 @@ export const runs = [
     "hood": "",
     "distance": 6.4,
     "movingTime": 3600,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.80356,
@@ -3686,7 +3686,7 @@ export const runs = [
     "hood": "",
     "distance": 3.3,
     "movingTime": 1951,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.75638,
@@ -3703,7 +3703,7 @@ export const runs = [
     "hood": "",
     "distance": 4.7,
     "movingTime": 2942,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76398,
@@ -3720,7 +3720,7 @@ export const runs = [
     "hood": "",
     "distance": 8.5,
     "movingTime": 4852,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.66796,
@@ -3737,7 +3737,7 @@ export const runs = [
     "hood": "",
     "distance": 5.9,
     "movingTime": 3240,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.76114,
@@ -3754,7 +3754,7 @@ export const runs = [
     "hood": "",
     "distance": 6.8,
     "movingTime": 3955,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.77667,
@@ -3771,7 +3771,7 @@ export const runs = [
     "hood": "",
     "distance": 5.7,
     "movingTime": 3092,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.7199,
@@ -3788,7 +3788,7 @@ export const runs = [
     "hood": "",
     "distance": 3.7,
     "movingTime": 2101,
-    "stars": 0,
+    "rating": 0,
     "note": "",
     "shopCoords": [
       40.78085,

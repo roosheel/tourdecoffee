@@ -3,7 +3,7 @@ import SectionHeader from "./ui/SectionHeader";
 import SearchField from "./ui/SearchField";
 import SegmentedControl from "./ui/SegmentedControl";
 import Pagination from "./ui/Pagination";
-import Stars from "./ui/Stars";
+import CupRating from "./ui/CupRating";
 import { cx } from "../lib/cx";
 import { shopName } from "../lib/runs";
 import { runs } from "../data";
@@ -13,7 +13,7 @@ import "./CoffeeLog.css";
 const PAGE_SIZES = [10, 20, 30].map((size) => ({ key: size, label: String(size) }));
 
 // Sorting by rating is offered once any stop has a rating.
-const hasRatings = runs.some((shop) => shop.stars > 0);
+const hasRatings = runs.some((shop) => shop.rating > 0);
 
 const SORTS = [
   { key: "recent", label: "Recent" },
@@ -26,7 +26,7 @@ const SORTS = [
 const COMPARATORS = {
   name: (a, b) => shopName(a.name).localeCompare(shopName(b.name)),
   distance: (a, b) => b.distance - a.distance,
-  rating: (a, b) => b.stars - a.stars,
+  rating: (a, b) => b.rating - a.rating,
 };
 
 const hasReviews = runs.some((shop) => shop.note);
@@ -42,7 +42,7 @@ function LogEntry({ shop, expanded, onToggle }) {
     <>
       <span className="log-entry__name">{shopName(shop.name)}</span>
       {shop.hood && <span className="log-entry__hood">{shop.hood}</span>}
-      <Stars value={shop.stars} />
+      <CupRating value={shop.rating} />
       <span className="log-entry__distance">{shop.distance} mi</span>
       <span className="log-entry__date">{shortDate(shop.date)}</span>
     </>

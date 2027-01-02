@@ -7,7 +7,7 @@
 
 :root {
   /* Color: black type on white paper. Orange is the single accent and is
-     reserved for marks (routes, ratings, the active run), not for body text. */
+     reserved for marks (routes, the active run), not for body text. */
   --paper: #ffffff;
   --panel: #f6f6f6;
   --ink: #000000;
@@ -16,6 +16,10 @@
   --rule: #dddddd;
   --accent: #e8913a;
   --accent-ink: #a85a0c; /* orange dark enough for small text on paper */
+
+  /* The logo's cup, for ratings */
+  --cup: #45b8ea;
+  --cup-empty: #c4c4c4;
 
   /* Dark surfaces: the mobile menu and the merch band. */
   --night: #222222;
