@@ -12,10 +12,10 @@ const SETTLE_MS = 3000;
 export function useScrollToHash() {
   useEffect(() => {
     const id = decodeURIComponent(window.location.hash.slice(1));
-    const target = id ? document.getElementById(id) : null;
-    if (!target) return undefined;
+    if (!id || !document.getElementById(id)) return undefined;
 
-    const hold = () => target.scrollIntoView({ behavior: "instant" });
+    // Looked up each time: the journal's placeholder is replaced when it loads.
+    const hold = () => document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
     hold();
 
     const observer = new ResizeObserver(hold);
